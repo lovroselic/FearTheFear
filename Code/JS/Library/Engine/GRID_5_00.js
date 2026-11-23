@@ -1059,7 +1059,7 @@ const MAPDICT = {
     GOAL: 2 ** 14,                          //16384 alias RESERVED
 
     //16 bit extension
-    PILLAR: 2 ** 3,                         //8 - clashes with MASK, but i don't use masks in 3D
+    PILLAR: 2 ** 3,                         // DISCONTINUED, USE SHAPE !   8 - clashes with MASK, but i don't use masks in 3D
     WALL2: 2 ** 8,
     WALL4: 2 ** 9,
     WALL6: 2 ** 10,
@@ -1099,6 +1099,7 @@ const EXT_MAPDICT = {
     TOPDOOR2: 18,
     CLIMBWALL: 19,
     PYRAMID: 20,
+    PILLAR: 21,
 
     // unused
     UNUSED8: 2 ** 8,                // 256
@@ -1176,7 +1177,8 @@ const EXT_TO_SHAPE = {
     17: "TOPDOORWEDGE",
     18: "TOPDOOR2",
     19: "CLIMBWALL",
-    20: "PYRAMID"
+    20: "PYRAMID",
+    21: "PILLAR",
 };
 
 const WallSizeToHeight = (value) => {

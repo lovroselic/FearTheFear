@@ -55,17 +55,31 @@ DEBUG.checkPoint = function () {
     Scrollshop:
            
     Shrines (1999g):
+        KnightLore (Defense)
             
     Trainers:
             
     Coins;
 
     Entities:
+        RoyalClerk (in County manor proof that you are Princess) wants JeweledCrown, PhotoID, RoyalDecree, BrownLeatherBoots  gives GoldKey
+        EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
+        RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
+        Huntress wants WolfHead, RexHead, DeadlyCock gives
+        
+        
+        Zmija wants
     
 
     essenttial scrolls: 
            
     items:
+    BrownLeatherBoots
+    KeyMould
+    EmeraldIngots
+    JeweledCrown
+    PhotoID
+    Royaldecree
             
     keys:
     Orange -> CaveBoss
@@ -75,7 +89,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 30;
+    GAME.level = 31;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -124,9 +138,7 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        //"RareSteak", "RareSteak",
-        //"Shawl", "WoolenCap",
-        //"Gloves", "HikingBoot", "HikingBoot",
+        "WolfHead", "RexHead", "DeadlyCock",
 
     ];
 
@@ -213,7 +225,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.0",
+    VERSION: "0.20.1",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

@@ -6,10 +6,10 @@
 "use strict";
 console.log("%cMonsters for FearTheFear loaded.", "color: #888");
 
-const GATE_TYPES = ["Open", "Closed", "Gold", "Silver", "Red", "Green", "Blue", "Up", "Down", "Emerald", "Purple", "Pearl", "Cyan", "Orange", "Pink"];
-const KEY_TYPES = ["Gold", "Silver", "Red", "Green", "Blue", "Emerald", "Purple", "Pearl", "Cyan", "Orange", "Pink"];
-const KEY_TEXTURES = ["Gold", "Silver", "RedMetal", "GreenMetal", "BlueMetal", "EmeraldTexture", "PurpleMetal", "PearlTexture", "CyanMetal", "OrangeMetal", "PinkMetal"];
-const KEY_MATERIAL = ["gold", "silver", "redShine", "greenShine", "blueShine", "standard", "standard", "whiteShine", "cyanShine", "orangeShine", "pinkShine"];
+const GATE_TYPES = ["Open", "Closed", "Gold", "Silver", "Red", "Green", "Blue", "Up", "Down", "Emerald", "Purple", "Pearl", "Cyan", "Orange", "Pink", "Bronze"];
+const KEY_TYPES = ["Gold", "Silver", "Red", "Green", "Blue", "Emerald", "Purple", "Pearl", "Cyan", "Orange", "Pink", "Bronze"];
+const KEY_TEXTURES = ["Gold", "Silver", "RedMetal", "GreenMetal", "BlueMetal", "EmeraldTexture", "PurpleMetal", "PearlTexture", "CyanMetal", "OrangeMetal", "PinkMetal", "BronzeTexture"];
+const KEY_MATERIAL = ["gold", "silver", "redShine", "greenShine", "blueShine", "standard", "standard", "whiteShine", "cyanShine", "orangeShine", "pinkShine", "metal"];
 const KEY_TYPE = {};
 
 for (let [index, key] of KEY_TYPES.entries()) {
@@ -3372,6 +3372,18 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "YellowCertificate",
     },
+    RoyalDecree: {
+        name: "RoyalDecree",
+        category: "interaction_item",
+        inventorySprite: "RoyalDecree",
+        text: "This proves I am royal.",
+    },
+    PhotoId: {
+        name: "PhotoId",
+        category: "interaction_item",
+        inventorySprite: "PhotoId",
+        text: "My ID. I was still a blonde.",
+    },
 
     //weapons, armor, shields
     Ammo: {
@@ -3559,6 +3571,12 @@ const INTERACTION_ITEM = {
         inventorySprite: "Emerald",
         text: "Emerald? I can make something from it."
     },
+    EmeraldIngots: {
+        name: "EmeraldIngots",
+        category: "interaction_item",
+        inventorySprite: "EmeraldIngots",
+        text: "Emerald Ingots? Quite a huge pile."
+    },
     GoldenBracelet: {
         name: "GoldenBracelet",
         category: "interaction_item",
@@ -3647,6 +3665,27 @@ const INTERACTION_ITEM = {
         inventorySprite: "Wasp",
         text: "Stingy?"
     },
+
+    //heads
+    DeadlyCock: {
+        name: "DeadlyCock",
+        category: "interaction_item",
+        inventorySprite: "DeadlyCock",
+        text: "A head of the deadly cock."
+    },
+    RexHead: {
+        name: "RexHead",
+        category: "interaction_item",
+        inventorySprite: "RexHead",
+        text: "A head of the deadly T-Rex."
+    },
+    WolfHead: {
+        name: "WolfHead",
+        category: "interaction_item",
+        inventorySprite: "WolfHead",
+        text: "A head of the deadly Mr. Wolf."
+    },
+
 
     //bitch on beach
     Cap: {

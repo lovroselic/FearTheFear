@@ -17,6 +17,7 @@ ElementsToCompile = [
     { shapeName: "GRILLE", collisionMode: "CELL", occlusionType: "PASS", passable: false },
     { shapeName: "ROUNDBOUND", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.65, },
     { shapeName: "ROUNDBOUNDCORNER", collisionMode: "CONVEX", occlusionType: "PASS", passable: true, rayTargetBias: 0.90, },
+    { shapeName: "PILLAR", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85, },
     { shapeName: "PILLAR3", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85, },
     { shapeName: "BIGARCH", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85, },
     { shapeName: "CORNERWEDGE", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85, },
@@ -1175,6 +1176,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/PurpleMetal.webp", name: "PurpleMetal" },
     { srcName: "ObjectTextures/RedMetal.webp", name: "RedMetal" },
     { srcName: "ObjectTextures/Silver.webp", name: "Silver" },
+    { srcName: "ObjectTextures/BronzeTexture.webp", name: "BronzeTexture" },
 
     //GOld textures (included in keys)
     { srcName: "ObjectTextures/Coins2.webp", name: "Coins" },
@@ -1537,6 +1539,10 @@ LoadSprites = [
     { srcName: "EntityPictures/BlackCutieSittingInSnow.webp", name: "BlackCutieSittingInSnow" },
     { srcName: "EntityPictures/AsianSnowSitter.webp", name: "AsianSnowSitter" },
     { srcName: "EntityPictures/SnakeSlytheress3.webp", name: "SnakeSlytheress3" },
+    { srcName: "EntityPictures/EmeraldLockMistress.webp", name: "EmeraldLockMistress" },
+    { srcName: "EntityPictures/Huntress.webp", name: "Huntress" },
+    { srcName: "EntityPictures/KnightLore.webp", name: "KnightLore" },
+    { srcName: "EntityPictures/RedLockMistress.webp", name: "RedLockMistress" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1717,16 +1723,17 @@ LoadSprites = [
     { srcName: "Doors/DungeonDoor_Emerald2.webp", name: "DungeonDoor_Emerald" },
     { srcName: "Doors/DungeonDoor_Gold2.webp", name: "DungeonDoor_Gold" },
     { srcName: "Doors/DungeonDoor_Green2.webp", name: "DungeonDoor_Green" },
-    { srcName: "Doors/DungeonDoor_Open3.webp", name: "DungeonDoor_Open" },
+    { srcName: "Doors/DungeonDoor_Open4.webp", name: "DungeonDoor_Open" },
     { srcName: "Doors/DungeonDoor_Pearl2.webp", name: "DungeonDoor_Pearl" },
     { srcName: "Doors/DungeonDoor_Purple2.webp", name: "DungeonDoor_Purple" },
     { srcName: "Doors/DungeonDoor_Red2.webp", name: "DungeonDoor_Red" },
     { srcName: "Doors/DungeonDoor_Silver2.webp", name: "DungeonDoor_Silver" },
-    { srcName: "Doors/DungeonDoor_Up4.webp", name: "DungeonDoor_Up" },
-    { srcName: "Doors/DungeonDoor_Down4.webp", name: "DungeonDoor_Down" },
+    { srcName: "Doors/DungeonDoor_Up5.webp", name: "DungeonDoor_Up" },
+    { srcName: "Doors/DungeonDoor_Down5.webp", name: "DungeonDoor_Down" },
     { srcName: "Doors/DungeonDoor_Cyan.webp", name: "DungeonDoor_Cyan" },
     { srcName: "Doors/DungeonDoor_Orange.webp", name: "DungeonDoor_Orange" },
     { srcName: "Doors/DungeonDoor_Pink.webp", name: "DungeonDoor_Pink" },
+    { srcName: "Doors/DungeonDoor_Bronze.webp", name: "DungeonDoor_Bronze" },
 
     //intro
     { srcName: "Slides/FTF_slide1.webp", name: "FTF_slide1" },
@@ -1778,6 +1785,7 @@ LoadSprites = [
     { srcName: "Keys/OrangeKey.webp", name: "OrangeKey" },
     { srcName: "Keys/PinkKey.webp", name: "PinkKey" },
     { srcName: "Keys/CyanKey.webp", name: "CyanKey" },
+    { srcName: "Keys/BronzeKey.webp", name: "BronzeKey" },
 
     //paper money
     { srcName: "Items/Banknote10.webp", name: "Banknote10" },
@@ -1865,6 +1873,7 @@ LoadSprites = [
     { srcName: "Items/Diamond.webp", name: "Diamond" },
     { srcName: "Items/DumbBell.webp", name: "DumbBell" },
     { srcName: "Items/Emerald2.webp", name: "Emerald2" },
+    { srcName: "Items/EmeraldIngots.png", name: "EmeraldIngots" },
     { srcName: "Items/EmptyPainting.webp", name: "EmptyPainting" },
     { srcName: "Items/Fins.webp", name: "Fins" },
     { srcName: "Items/Fish.webp", name: "Fish" },
@@ -1962,6 +1971,12 @@ LoadSprites = [
     { srcName: "Items/WoolenCap.png", name: "WoolenCap" },
     { srcName: "Items/Gloves.png", name: "Gloves" },
     { srcName: "Items/HikingBoot.png", name: "HikingBoot" },
+
+    { srcName: "Items/DeadlyCock.webp", name: "DeadlyCock" },
+    { srcName: "Items/PhotoId.webp", name: "PhotoId" },
+    { srcName: "Items/RexHead.webp", name: "RexHead" },
+    { srcName: "Items/RoyalDecree.webp", name: "RoyalDecree" },
+    { srcName: "Items/WolfHead.webp", name: "WolfHead" },
 
     //leather fashion
     { srcName: "Items/BlackLeatherBoots2.png", name: "BlackLeatherBoots" },
@@ -2568,7 +2583,7 @@ LoadSprites = [
     { srcName: "Lairs/Lair82.webp", name: "Lair82" },
 
 
-    //directions, signs
+    //directions, signs, trophys
     { srcName: "ObjDecals/CemaTarry.webp", name: "CemaTarry" },
     { srcName: "ObjDecals/FookingForest.webp", name: "FookingForest" },
     { srcName: "ObjDecals/OldeBridge.webp", name: "OldeBridge" },
@@ -2580,8 +2595,28 @@ LoadSprites = [
     { srcName: "ObjDecals/PB_VIllage2.webp", name: "PB_VIllage2" },
     { srcName: "ObjDecals/SwampTable.webp", name: "SwampTable" },
     { srcName: "ObjDecals/AmazeingTable.webp", name: "AmazeingTable" },
+    { srcName: "ObjDecals/TheHuntressPlate.webp", name: "TheHuntressPlate" },
+    { srcName: "ObjDecals/WitchcraftPlate.webp", name: "WitchcraftPlate" },
+    { srcName: "ObjDecals/BearTrophy.webp", name: "BearTrophy" },
+    { srcName: "ObjDecals/BeerHubTable.webp", name: "BeerHubTable" },
+    { srcName: "ObjDecals/BitchesBeatchTable.webp", name: "BitchesBeatchTable" },
+    { srcName: "ObjDecals/CastleCreepTable.webp", name: "CastleCreepTable" },
+    { srcName: "ObjDecals/ColdLake.webp", name: "ColdLake" },
+    { srcName: "ObjDecals/CountyManorTable.webp", name: "CountyManorTable" },
+    { srcName: "ObjDecals/DeadlyCockTrophy.webp", name: "DeadlyCockTrophy" },
+    { srcName: "ObjDecals/DearTrophy.webp", name: "DearTrophy" },
+    { srcName: "ObjDecals/FarmuosaTable.webp", name: "FarmuosaTable" },
+    { srcName: "ObjDecals/ForbiddenForestTable.webp", name: "ForbiddenForestTable" },
+    { srcName: "ObjDecals/MinesTable.webp", name: "MinesTable" },
+    { srcName: "ObjDecals/RestAndRantTAble.webp", name: "RestAndRantTAble" },
+    { srcName: "ObjDecals/RexTrophy.webp", name: "RexTrophy" },
+    { srcName: "ObjDecals/WolfTrophy.webp", name: "WolfTrophy" },
 
     //objdecals
+    { srcName: "ObjDecals/BirchTree.webp", name: "BirchTree" },
+    { srcName: "ObjDecals/KnightStatue13.webp", name: "KnightStatue13" },
+    { srcName: "ObjDecals/KnightStatue14.webp", name: "KnightStatue14" },
+    { srcName: "ObjDecals/OakTree.webp", name: "OakTree" },
     { srcName: "ObjDecals/BearRug02.jpg", name: "BearRug02" },
     { srcName: "ObjDecals/BearRug02.webp", name: "BearRug02" },
     { srcName: "ObjDecals/BearRug03.jpg", name: "BearRug03" },

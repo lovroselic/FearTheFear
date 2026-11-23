@@ -1949,7 +1949,9 @@ const DECAL_CRESTS = [
     "BarrelWallDecal_762", "BarrelWallDecal_763", "BarrelWallDecal_764", "BarrelWallDecal_765", "BarrelWallDecal_766", "BarrelWallDecal_767", "BarrelWallDecal_768", "BarrelWallDecal_769", "BarrelWallDecal_770", "BarrelWallDecal_771",
     "CemaTarry", "FookingForest", "OldeBridge", "PraiseButtVillage", "Temple", "ButtCrackTable", "BlondieTable", "LonelyFarmTable", "PB_VIllage2", "SwampTable", "AmazeingTable",
     "BloodPuddle_929", "BloodPuddle_930", "BloodPuddle_931", "BloodPuddle_932", "BloodPuddle_933", "WaterPuddle_921", "WaterPuddle_922", "WaterPuddle_923", "WaterPuddle_924", "WaterPuddle_925", "WaterPuddle_926", "WaterPuddle_927",
-    "WaterPuddle_928",
+    "WaterPuddle_928", "WitchcraftPlate", "TheHuntressPlate", "BearTrophy", "BeerHubTable", "BitchesBeatchTable", "CastleCreepTable", "ColdLake", "CountyManorTable", "DeadlyCockTrophy", "DearTrophy", "FarmuosaTable", "ForbiddenForestTable", "MinesTable", "RestAndRantTAble",
+    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree",
+
 ].sort();
 
 //lights

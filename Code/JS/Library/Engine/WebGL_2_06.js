@@ -2377,11 +2377,12 @@ const WORLD = {
                     if (grid.z === 0) this.addCube(- 1, grid, "floor");
                     if (grid.z === maxDepth) this.addCube(grid.z + 1, grid, "ceil");
                     break;
-                case MAPDICT.PILLAR:
+                // discontinued!!!!
+                   /*  case MAPDICT.PILLAR:   // discontinued!!!!
                     this.addPillar(grid.z, grid, "wall");
                     if (grid.z === 0) this.addCube(- 1, grid, "floor");
                     if (grid.z === maxDepth) this.addCube(grid.z + 1, grid, "ceil");
-                    break;
+                    break; */
                 /**
                  * staircase grids
                  */

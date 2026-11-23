@@ -982,6 +982,16 @@ const SHAPE_PATH = (() => {
             ),
             color: "#BBB",
         },
+        [EXT_MAPDICT.PILLAR]: {
+            path: new Path2D(`
+                M ${HALF} 0
+                A ${HALF} ${HALF} 0 0 1 ${HALF} ${SIZE}
+                A ${HALF} ${HALF} 0 0 1 ${HALF} 0
+                Z
+                `
+            ),
+            color: "#863e0b",
+        },
         [EXT_MAPDICT.PILLAR3]: {
             path: new Path2D(`
                 M ${HALF} 0
