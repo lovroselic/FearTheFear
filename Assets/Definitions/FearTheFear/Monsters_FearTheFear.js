@@ -3384,6 +3384,12 @@ const INTERACTION_ITEM = {
         inventorySprite: "PhotoId",
         text: "My ID. I was still a blonde.",
     },
+    KeyMouldBlueprint: {
+        name: "KeyMouldBlueprint",
+        category: "interaction_item",
+        inventorySprite: "KeyMouldBlueprint",
+        text: "Detailed instructions how to make mould for key.",
+    },
 
     //weapons, armor, shields
     Ammo: {
@@ -3576,6 +3582,12 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "EmeraldIngots",
         text: "Emerald Ingots? Quite a huge pile."
+    },
+    RubyIngots: {
+        name: "RubyIngots",
+        category: "interaction_item",
+        inventorySprite: "RubyIngots",
+        text: "Ruby Ingots? Quite a huge pile."
     },
     GoldenBracelet: {
         name: "GoldenBracelet",
@@ -5628,6 +5640,32 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    RubyCollector: {
+        name: "RubyCollector",
+        sprite: "RubyCollector",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["Ruby", "Ruby", "Ruby"],
+        gives: "RubyIngots",
+        text: {
+            intro: `Bring me three rubies, Princess. I'll pack them into ingots. A neat stack makes it look as though your ancestors did all the stealing.`,
+            progress: `Still short, Princess. Bring the rest. I refuse to have your fortune looking as though it came with a payment plan.`,
+            conclusion: `Here. Ruby ingots. Your wealth now resembles building materials. If anyone asks, you're investing in property.`,
+        },
+    },
+    EmeraldCollector: {
+        name: "EmeraldCollector",
+        sprite: "EmeraldCollector",
+        category: 'crest',
+        voice: "FemaleHigh6",
+        wants: ["Emerald", "Emerald", "Emerald"],
+        gives: "EmeraldIngots",
+        text: {
+            intro: `Loose emeralds? Darling, wealth shouldn't rattle. Bring me three, and I'll pack them into ingots. Hoarding looks so much more respectable when everything lines up.`,
+            progress: `The pack isn't full yet. Fetch the rest. An empty space is practically poverty, and I refuse to package that.`,
+            conclusion: `There. Your emerald ingots. Neat, stackable and excellent at breaking toes. Try not to drop your net worth.`,
+        },
+    },
     AsianSnowSitter: {
         name: "AsianSnowSitter",
         sprite: "AsianSnowSitter",

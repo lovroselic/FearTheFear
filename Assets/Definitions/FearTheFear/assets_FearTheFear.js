@@ -1543,6 +1543,8 @@ LoadSprites = [
     { srcName: "EntityPictures/Huntress.webp", name: "Huntress" },
     { srcName: "EntityPictures/KnightLore.webp", name: "KnightLore" },
     { srcName: "EntityPictures/RedLockMistress.webp", name: "RedLockMistress" },
+    { srcName: "EntityPictures/EmeraldCollector.webp", name: "EmeraldCollector" },
+    { srcName: "EntityPictures/RubyCollector.webp", name: "RubyCollector" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1872,7 +1874,7 @@ LoadSprites = [
     { srcName: "Items/Dagger2.webp", name: "Dagger2" },
     { srcName: "Items/Diamond.webp", name: "Diamond" },
     { srcName: "Items/DumbBell.webp", name: "DumbBell" },
-    { srcName: "Items/Emerald2.webp", name: "Emerald2" },
+    { srcName: "Items/Emerald2.webp", name: "Emerald" },
     { srcName: "Items/EmeraldIngots.png", name: "EmeraldIngots" },
     { srcName: "Items/EmptyPainting.webp", name: "EmptyPainting" },
     { srcName: "Items/Fins.webp", name: "Fins" },
@@ -1977,6 +1979,9 @@ LoadSprites = [
     { srcName: "Items/RexHead.webp", name: "RexHead" },
     { srcName: "Items/RoyalDecree.webp", name: "RoyalDecree" },
     { srcName: "Items/WolfHead.webp", name: "WolfHead" },
+
+    { srcName: "Items/KeyMouldBlueprint.webp", name: "KeyMouldBlueprint" },
+    { srcName: "Items/RubyIngots.webp", name: "RubyIngots" },
 
     //leather fashion
     { srcName: "Items/BlackLeatherBoots2.png", name: "BlackLeatherBoots" },
@@ -2489,6 +2494,9 @@ LoadSprites = [
     { srcName: "Lights/WallCandle_918.webp", name: "WallCandle_918" },
     { srcName: "Lights/WallCandle_919.webp", name: "WallCandle_919" },
     { srcName: "Lights/WallCandle_920.webp", name: "WallCandle_920" },
+    { srcName: "Lights/Sun3.webp", name: "Sun3" },
+    { srcName: "Lights/Sun4.webp", name: "Sun4" },
+    { srcName: "Lights/Sun5.webp", name: "Sun5" },
 
     //lair
     { srcName: "Lairs/Lair01.webp", name: "Lair01" },
@@ -2611,6 +2619,7 @@ LoadSprites = [
     { srcName: "ObjDecals/RestAndRantTAble.webp", name: "RestAndRantTAble" },
     { srcName: "ObjDecals/RexTrophy.webp", name: "RexTrophy" },
     { srcName: "ObjDecals/WolfTrophy.webp", name: "WolfTrophy" },
+    { srcName: "ObjDecals/TempleSacredTitTable.webp", name: "TempleSacredTitTable" },
 
     //objdecals
     { srcName: "ObjDecals/BirchTree.webp", name: "BirchTree" },

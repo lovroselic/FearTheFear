@@ -66,7 +66,8 @@ DEBUG.checkPoint = function () {
         EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
         RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
         Huntress wants WolfHead, RexHead, DeadlyCock gives
-        
+                    DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
+        RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
         
         Zmija wants
     
@@ -76,10 +77,15 @@ DEBUG.checkPoint = function () {
     items:
     BrownLeatherBoots
     KeyMould
-    EmeraldIngots
+    KeyMouldBlueprint
+                DONE EmeraldIngots (33)
+    RubyIngots
     JeweledCrown
     PhotoID
     Royaldecree
+    "Emerald",
+    "Emerald",
+    "Emerald"
             
     keys:
     Orange -> CaveBoss
@@ -89,7 +95,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 31;
+    GAME.level = 33;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -139,6 +145,7 @@ DEBUG.checkPoint = function () {
 
     let invItems = [
         "WolfHead", "RexHead", "DeadlyCock",
+        "Ruby", "Ruby", "Ruby",
 
     ];
 
@@ -225,7 +232,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.1",
+    VERSION: "0.20.2",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

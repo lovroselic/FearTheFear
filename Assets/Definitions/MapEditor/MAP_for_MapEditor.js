@@ -1950,7 +1950,7 @@ const DECAL_CRESTS = [
     "CemaTarry", "FookingForest", "OldeBridge", "PraiseButtVillage", "Temple", "ButtCrackTable", "BlondieTable", "LonelyFarmTable", "PB_VIllage2", "SwampTable", "AmazeingTable",
     "BloodPuddle_929", "BloodPuddle_930", "BloodPuddle_931", "BloodPuddle_932", "BloodPuddle_933", "WaterPuddle_921", "WaterPuddle_922", "WaterPuddle_923", "WaterPuddle_924", "WaterPuddle_925", "WaterPuddle_926", "WaterPuddle_927",
     "WaterPuddle_928", "WitchcraftPlate", "TheHuntressPlate", "BearTrophy", "BeerHubTable", "BitchesBeatchTable", "CastleCreepTable", "ColdLake", "CountyManorTable", "DeadlyCockTrophy", "DearTrophy", "FarmuosaTable", "ForbiddenForestTable", "MinesTable", "RestAndRantTAble",
-    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree",
+    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree","TempleSacredTitTable",
 
 ].sort();
 
@@ -1992,7 +1992,7 @@ const LIGHT_DECALS = [
     "LightFireplace_757",
     "WallCandle_895", "WallCandle_896", "WallCandle_897", "WallCandle_898", "WallCandle_899", "WallCandle_900", "WallCandle_901", "WallCandle_902", "WallCandle_903", "WallCandle_904", "WallCandle_905", "WallCandle_906",
     "WallCandle_907", "WallCandle_908", "WallCandle_909", "WallCandle_910", "WallCandle_911", "WallCandle_912", "WallCandle_913", "WallCandle_914", "WallCandle_915", "WallCandle_916", "WallCandle_917", "WallCandle_918",
-    "WallCandle_919", "WallCandle_920",
+    "WallCandle_919", "WallCandle_920", "Sun3", "Sun4", "Sun5",
 ].sort();
 
 //panorama
