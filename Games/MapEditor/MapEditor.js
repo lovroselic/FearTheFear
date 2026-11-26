@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.27.2",
+    VERSION: "0.27.3",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -672,7 +672,6 @@ const GAME = {
             $("#shape_type").append(`<option value="${name}">${name}</option>`);
         }
 
-
         /** ropes */
         if (typeof SWINGING_ROPE_TYPE !== "undefined" && Object.keys(SWINGING_ROPE_TYPE).length > 0) {
             for (const rope in SWINGING_ROPE_TYPE) {
@@ -1107,6 +1106,22 @@ const GAME = {
                     case '9':
                         event.preventDefault();
                         $('#wall').prop('checked', true);
+                        break;
+                    case "ArrowLeft":
+                        event.preventDefault();
+                        $('#dir_left').prop('checked', true);
+                        break;
+                    case "ArrowRight":
+                        event.preventDefault();
+                        $('#dir_right').prop('checked', true);
+                        break;
+                    case "ArrowUp":
+                        event.preventDefault();
+                        $('#dir_up').prop('checked', true);
+                        break;
+                    case "ArrowDown":
+                        event.preventDefault();
+                        $('#dir_down').prop('checked', true);
                         break;
                 }
                 return;

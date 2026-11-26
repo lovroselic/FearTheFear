@@ -55,47 +55,60 @@ DEBUG.checkPoint = function () {
     Scrollshop:
            
     Shrines (1999g):
-        KnightLore (Defense)
+                DONE LadyGreenHeart (Health 1, 1999) (35)
             
     Trainers:
+                DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
             
-    Coins;
+    Coins:
+    CopperCoin, 
+    SilverCoin
 
     Entities:
         RoyalClerk (in County manor proof that you are Princess) wants JeweledCrown, PhotoID, RoyalDecree, BrownLeatherBoots  gives GoldKey
         EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
         RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
-        Huntress wants WolfHead, RexHead, DeadlyCock gives
+        ??Huntress wants WolfHead, RexHead, DeadlyCock gives ???????
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
-        RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
+                    DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
         
-        Zmija wants
+        ??Zmija wants "Cobra", "Python", "Viper"
     
 
     essenttial scrolls: 
            
     items:
+    (KeyMouldBlueprint)
+
     BrownLeatherBoots
     KeyMould
-    KeyMouldBlueprint
-                DONE EmeraldIngots (33)
-    RubyIngots
+    
+                DONE EmeraldIngots -> EmeraldCollector (33)
+                DONE RubyIngots -> RubyCollector (33)
     JeweledCrown
     PhotoID
     Royaldecree
     "Emerald",
     "Emerald",
     "Emerald"
+    "Ruby", 
+    "Ruby", 
+    "Ruby"
+    "Cobra", 
+    "Python", 
+    "Viper"
             
     keys:
-    Orange -> CaveBoss
+    Red: RedLockMistress
+    Emerald: EmeraldLockMistress
+    Gold: RoyalClerk
 
 
      */
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 33;
+    GAME.level = 30;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -145,7 +158,10 @@ DEBUG.checkPoint = function () {
 
     let invItems = [
         "WolfHead", "RexHead", "DeadlyCock",
-        "Ruby", "Ruby", "Ruby",
+        //"Ruby", "Ruby", "Ruby",
+        "CopperCoin", "SilverCoin", "GoldCoin",
+        "CopperCoin", "SilverCoin", "GoldCoin",
+        "Cobra", "Python", "Viper",
 
     ];
 
@@ -232,7 +248,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.2",
+    VERSION: "0.20.3",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

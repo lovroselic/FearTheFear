@@ -65,7 +65,8 @@ LoadModels = [
     "Wolf.gltf", "ButterFly.gltf", "Cat.gltf", "Goblin.gltf", "SkeleDwarf.gltf",
     "Astro.gltf", "Basilisk.gltf", "Raptor.gltf", "DinoAir.gltf", "Hulk.gltf", "GhostFace.gltf",
     "Rex.gltf", "Drax.gltf", "MissWhite.gltf", "Skeleton.gltf", "Devilla.gltf",
-    "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf"
+    "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf",
+    "Lion.gltf"
 ];
 
 LoadTextures = [
@@ -112,6 +113,7 @@ LoadTextures = [
     { srcName: "Panorama/MoodyAlpineScene3.webp", name: "MoodyAlpineScene3" },
     { srcName: "Panorama/MoodyAlpineScene4.webp", name: "MoodyAlpineScene4" },
     { srcName: "Panorama/JungleRama1.webp", name: "JungleRama1" },
+    { srcName: "Panorama/ColdLake.webp", name: "ColdLake" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -127,6 +129,8 @@ LoadTextures = [
     { srcName: "Wall/IceTexture.webp", name: "IceTexture" },
 
     //wall, floor, ceiling
+    { srcName: "Wall/ColdWater1.webp", name: "ColdWater1" },
+    { srcName: "Wall/ColdWater2.webp", name: "ColdWater2" },
     { srcName: "Wall/SnowyAlpineRockTexture.webp", name: "SnowyAlpineRockTexture" },
     { srcName: "Wall/Wood_726.webp", name: "Wood_726" },
     { srcName: "Wall/Wood_727.webp", name: "Wood_727" },
@@ -1453,6 +1457,7 @@ LoadAudio = [
     { srcName: "DragonRoar.mp3", name: "DragonRoar" },
     { srcName: "RatHurt.mp3", name: "RatHurt" },
     { srcName: "RatAttack.mp3", name: "RatAttack" },
+    { srcName: "LionRoar.mp3", name: "LionRoar" },
 ];
 
 LoadShaders = [
@@ -1545,6 +1550,8 @@ LoadSprites = [
     { srcName: "EntityPictures/RedLockMistress.webp", name: "RedLockMistress" },
     { srcName: "EntityPictures/EmeraldCollector.webp", name: "EmeraldCollector" },
     { srcName: "EntityPictures/RubyCollector.webp", name: "RubyCollector" },
+    { srcName: "EntityPictures/RoyalClerk.webp", name: "RoyalClerk" },
+    { srcName: "EntityPictures/LadyGreenHeart.webp", name: "LadyGreenHeart" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1556,6 +1563,9 @@ LoadSprites = [
     { srcName: "Items/Butterfly.webp", name: "Butterfly" },
     { srcName: "Items/Rat.png", name: "Rat" },
     { srcName: "Items/Fly.png", name: "Fly" },
+    { srcName: "Items/Cobra.webp", name: "Cobra" },
+    { srcName: "Items/Python.webp", name: "Python" },
+    { srcName: "Items/Viper.webp", name: "Viper" },
 
     //other metals
     { srcName: "Items/IronBar.webp", name: "IronBar" },
@@ -3003,6 +3013,16 @@ LoadSprites = [
     { srcName: "ObjDecals/WaterPuddle_926.webp", name: "WaterPuddle_926" },
     { srcName: "ObjDecals/WaterPuddle_927.webp", name: "WaterPuddle_927" },
     { srcName: "ObjDecals/WaterPuddle_928.webp", name: "WaterPuddle_928" },
+    { srcName: "ObjDecals/Tree_990.webp", name: "Tree_990" },
+    { srcName: "ObjDecals/Tree_991.webp", name: "Tree_991" },
+    { srcName: "ObjDecals/Tree_992.webp", name: "Tree_992" },
+    { srcName: "ObjDecals/Tree_993.webp", name: "Tree_993" },
+    { srcName: "ObjDecals/Tree_994.webp", name: "Tree_994" },
+    { srcName: "ObjDecals/Tree_995.webp", name: "Tree_995" },
+    { srcName: "ObjDecals/Tree_996.webp", name: "Tree_996" },
+    { srcName: "ObjDecals/Tree_997.webp", name: "Tree_997" },
+    { srcName: "ObjDecals/Tree_998.webp", name: "Tree_998" },
+    { srcName: "ObjDecals/Tree_999.webp", name: "Tree_999" },
 
     //pic decals
     { srcName: "PicDecals/1942_200.webp", name: "1942_200" },

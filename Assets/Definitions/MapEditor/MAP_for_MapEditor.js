@@ -96,6 +96,7 @@ const TEXTURE_LIST = [
     "ForbiddenForest_974", "ForbiddenForest_975", "ForbiddenForest_976", "ForbiddenForest_977",
     "Jungle_978", "Jungle_979", "Jungle_980", "Jungle_981", "PineForest_982", "PineForest_983", "PineForest_984", "PineForest_985", "Red_Roof",
     "MossyForest_986", "MossyForest_987", "MossyForest_988", "MossyForest_989",
+    "ColdWater1", "ColdWater2",
 ].sort();
 
 /** Decals */
@@ -1950,7 +1951,8 @@ const DECAL_CRESTS = [
     "CemaTarry", "FookingForest", "OldeBridge", "PraiseButtVillage", "Temple", "ButtCrackTable", "BlondieTable", "LonelyFarmTable", "PB_VIllage2", "SwampTable", "AmazeingTable",
     "BloodPuddle_929", "BloodPuddle_930", "BloodPuddle_931", "BloodPuddle_932", "BloodPuddle_933", "WaterPuddle_921", "WaterPuddle_922", "WaterPuddle_923", "WaterPuddle_924", "WaterPuddle_925", "WaterPuddle_926", "WaterPuddle_927",
     "WaterPuddle_928", "WitchcraftPlate", "TheHuntressPlate", "BearTrophy", "BeerHubTable", "BitchesBeatchTable", "CastleCreepTable", "ColdLake", "CountyManorTable", "DeadlyCockTrophy", "DearTrophy", "FarmuosaTable", "ForbiddenForestTable", "MinesTable", "RestAndRantTAble",
-    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree","TempleSacredTitTable",
+    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree", "TempleSacredTitTable",
+    "Tree_990", "Tree_991", "Tree_992", "Tree_993", "Tree_994", "Tree_995", "Tree_996", "Tree_997", "Tree_998", "Tree_999",
 
 ].sort();
 
@@ -2001,7 +2003,7 @@ const PANORAMA_DECALS = [
     "BrightCreepyForest1", "BrightCreepyForest2", "BrightCreepyForest3", "BrightCreepyForest4",
     "AlpineSideLakeForest_889", "AlpineSideLakeForest_890", "AlpineSideLakeForest_891", "AlpineSideLakeForest_892", "AlpineSideLakeForest_893", "AlpineSideLakeForest_894",
     "SwampSide_934", "SwampSide_935", "SwampSide_936", "SwampSide_937",
-    "MoodyAlpinePanorama1", "MoodyAlpinePanorama2", "MoodyAlpineScene3", "MoodyAlpineScene4", "JungleRama1",
+    "MoodyAlpinePanorama1", "MoodyAlpinePanorama2", "MoodyAlpineScene3", "MoodyAlpineScene4", "JungleRama1", "ColdLake",
 ].sort();
 
 //bottom

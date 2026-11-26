@@ -23,6 +23,19 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    LadyGreenHeart: {
+        name: "LadyGreenHeart",
+        sprite: "LadyGreenHeart",
+        which: "health",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "HeartSkill",
+        price: 1999,
+        level: 1,
+        text: "More health for just 1999 gold, darling. Practically charity. At two thousand, I'd have to call it extortion.",
+        introduce: true,
+        voice: "Female3",
+    },
     MountainHeartPrincess: {
         name: "MountainHeartPrincess",
         sprite: "MountainHeartPrincess",
@@ -3677,6 +3690,24 @@ const INTERACTION_ITEM = {
         inventorySprite: "Wasp",
         text: "Stingy?"
     },
+    Cobra: {
+        name: "Cobra",
+        category: "interaction_item",
+        inventorySprite: "Cobra",
+        text: "Such a nice reptile pet."
+    },
+    Python: {
+        name: "Python",
+        category: "interaction_item",
+        inventorySprite: "Python",
+        text: "Such a nice reptile pet."
+    },
+    Viper: {
+        name: "Viper",
+        category: "interaction_item",
+        inventorySprite: "Viper",
+        text: "Such a nice reptile pet."
+    },
 
     //heads
     DeadlyCock: {
@@ -4691,6 +4722,27 @@ const MONSTER_TYPE = {
         missile: Blue3D_Bouncer,
         missileType: COMMON_ITEM_TYPE.BlueBounceball,
         shoot3D: true,
+    },
+    Lion: {
+        name: "Lion",
+        model: "LION",
+        scale: 1.0 / 2 ** 6,
+        rotateToNorth: -Math.PI/2,
+        midHeight: 0.55, //0.5
+        deathType: "BloodExplosion",
+        inventory: null,
+        mana: 0,
+        health: 30,
+        attack: 35,
+        magic: 0,
+        defense: 12,
+        xp: 50,
+        directMagicDamage: false,
+        attackSound: "LionRoar",
+        hurtSound: "MonsterHurt3",
+        behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
+        moveSpeed: 1.125,
+        material: MATERIAL.standard,
     },
     Wolf: {
         name: "Wolf",
@@ -6085,6 +6137,20 @@ const INTERACTION_ENTITY = {
 };
 
 const INTERACTION_SHRINE = {
+    KnightLore: {
+        name: "KnightLore",
+        sprite: "KnightLore",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        wants: ["CopperCoin", "SilverCoin"],
+        gives: "Defense",
+        level: 1,
+        text: {
+            intro: `See this armour, Princess? That's what a healthy respect for sharp objects looks like. A copper coin and a silver coin, and I'll teach you proper defence.`,
+            progress: `The fee is still incomplete, Princess. Fetch the rest. Gaps belong in your enemy's armour.`,
+            conclusion: `There. Your defence has improved. Dodging is excellent. Armour is for when you aren't.`,
+        },
+    },
     TeeCha: {
         name: "TeeCha",
         sprite: "TeeCha",
