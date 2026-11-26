@@ -72,7 +72,7 @@ DEBUG.checkPoint = function () {
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
         
-        ??Zmija wants "Cobra", "Python", "Viper"
+        ??Zmija wants "BabyCobra", "BabyPython", "BabyViper",
     
 
     essenttial scrolls: 
@@ -94,9 +94,9 @@ DEBUG.checkPoint = function () {
     "Ruby", 
     "Ruby", 
     "Ruby"
-    "Cobra", 
-    "Python", 
-    "Viper"
+    "BabyCobra", 
+    "BabyPython", 
+    "BabyViper"
             
     keys:
     Red: RedLockMistress
@@ -161,7 +161,7 @@ DEBUG.checkPoint = function () {
         //"Ruby", "Ruby", "Ruby",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
-        "Cobra", "Python", "Viper",
+        "BabyCobra", "BabyPython", "BabyViper",
 
     ];
 
@@ -248,7 +248,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.3",
+    VERSION: "0.20.4",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

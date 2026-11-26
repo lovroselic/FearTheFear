@@ -66,7 +66,7 @@ LoadModels = [
     "Astro.gltf", "Basilisk.gltf", "Raptor.gltf", "DinoAir.gltf", "Hulk.gltf", "GhostFace.gltf",
     "Rex.gltf", "Drax.gltf", "MissWhite.gltf", "Skeleton.gltf", "Devilla.gltf",
     "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf",
-    "Lion.gltf"
+    "Lion.gltf", "Serpent.gltf",
 ];
 
 LoadTextures = [
@@ -1387,6 +1387,9 @@ LoadTextures = [
     { srcName: "ObjectTextures/RedLatexMandy.webp", name: "RedLatexMandy" },
     { srcName: "ObjectTextures/YellowLatexMandy.webp", name: "YellowLatexMandy" },
     { srcName: "ObjectTextures/WhiteLeatherMandy.webp", name: "WhiteLeatherMandy" },
+    { srcName: "ObjectTextures/CobraColor.webp", name: "CobraColor" },
+    { srcName: "ObjectTextures/PythonColor.webp", name: "PythonColor" },
+    { srcName: "ObjectTextures/ViperColor.webp", name: "ViperColor" },
 ];
 
 LoadAudio = [
@@ -1563,9 +1566,9 @@ LoadSprites = [
     { srcName: "Items/Butterfly.webp", name: "Butterfly" },
     { srcName: "Items/Rat.png", name: "Rat" },
     { srcName: "Items/Fly.png", name: "Fly" },
-    { srcName: "Items/Cobra.webp", name: "Cobra" },
-    { srcName: "Items/Python.webp", name: "Python" },
-    { srcName: "Items/Viper.webp", name: "Viper" },
+    { srcName: "Items/Cobra.webp", name: "BabyCobra" },
+    { srcName: "Items/Python.webp", name: "BabyPython" },
+    { srcName: "Items/Viper.webp", name: "BabyViper" },
 
     //other metals
     { srcName: "Items/IronBar.webp", name: "IronBar" },
