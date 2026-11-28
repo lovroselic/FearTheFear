@@ -85,6 +85,8 @@ DEBUG.checkPoint = function () {
     
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
+    KeyMould, 
+    EmeraldIngots
     JeweledCrown
     PhotoID
     Royaldecree
@@ -96,7 +98,11 @@ DEBUG.checkPoint = function () {
     "Ruby"
     "BabyCobra", 
     "BabyPython", 
-    "BabyViper"
+    "BabyViper",
+                DONE "WolfHead", (38)
+                DONE "RexHead" (41), 
+    "DeadlyCock",
+
             
     keys:
     Red: RedLockMistress
@@ -108,7 +114,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 30;
+    GAME.level = 41;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -157,6 +163,7 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
+        "KeyMould", "RubyIngots",
         "WolfHead", "RexHead", "DeadlyCock",
         //"Ruby", "Ruby", "Ruby",
         "CopperCoin", "SilverCoin", "GoldCoin",
@@ -171,6 +178,7 @@ DEBUG.checkPoint = function () {
     }
 
     let keys = [
+        "Bronze",
         //"Orange", "Cyan", "Purple",
     ];
     for (let key of keys) {
@@ -248,7 +256,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.4",
+    VERSION: "0.20.5",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.27.3",
+    VERSION: "0.27.4",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -1073,6 +1073,10 @@ const GAME = {
                     case 'h':
                         event.preventDefault();
                         $('#hole').prop('checked', true);
+                        break;
+                    case 's':
+                        event.preventDefault();
+                        $('#start').prop('checked', true);
                         break;
 
                     case '1':

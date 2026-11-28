@@ -1951,8 +1951,10 @@ const DECAL_CRESTS = [
     "CemaTarry", "FookingForest", "OldeBridge", "PraiseButtVillage", "Temple", "ButtCrackTable", "BlondieTable", "LonelyFarmTable", "PB_VIllage2", "SwampTable", "AmazeingTable",
     "BloodPuddle_929", "BloodPuddle_930", "BloodPuddle_931", "BloodPuddle_932", "BloodPuddle_933", "WaterPuddle_921", "WaterPuddle_922", "WaterPuddle_923", "WaterPuddle_924", "WaterPuddle_925", "WaterPuddle_926", "WaterPuddle_927",
     "WaterPuddle_928", "WitchcraftPlate", "TheHuntressPlate", "BearTrophy", "BeerHubTable", "BitchesBeatchTable", "CastleCreepTable", "ColdLake", "CountyManorTable", "DeadlyCockTrophy", "DearTrophy", "FarmuosaTable", "ForbiddenForestTable", "MinesTable", "RestAndRantTAble",
-    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree", "TempleSacredTitTable",
-    "Tree_990", "Tree_991", "Tree_992", "Tree_993", "Tree_994", "Tree_995", "Tree_996", "Tree_997", "Tree_998", "Tree_999",
+    "RexTrophy", "WolfTrophy", "BirchTree", "KnightStatue13", "KnightStatue14", "OakTree", "TempleSacredTitTable", "ClearClearingTable", "WolfgangTable","SexyRexyTable",
+    "Tree_990", "Tree_991", "Tree_992", "Tree_993", "Tree_994", "Tree_995", "Tree_996", "Tree_997", "Tree_998", "Tree_999", "Tree_1000", "Tree_1001", "Tree_1002",
+    "Tree_1003", "Tree_1004", "Tree_1005", "Tree_1006", "Tree_1007", "Tree_1008", "Tree_1009", "Tree_1010", "Tree_1011", "Tree_1012", "Tree_1013", "Tree_1014",
+    "Tree_1015", "Tree_1016", "Tree_1017", "Tree_1018", "Tree_1019",
 
 ].sort();
 

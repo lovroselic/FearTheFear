@@ -155,6 +155,22 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    SexyRexy: {
+        name: "SexyRexy",
+        sprite: "SexyRexy",
+        category: 'crest',
+        voice: "FemaleVeryLow6",
+        text: `Your only way out is to defeat Sexy Rexy and take her key. Try not to admire her teeth from the inside.`,
+        interactionCategory: "oracle",
+    },
+    WolfieGang: {
+        name: "WolfieGang",
+        sprite: "WolfieGang",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        text: `The only way for you to get out of here is to defeat Wolfgang and take his key.`,
+        interactionCategory: "oracle",
+    },
     SnakeSlytheress3: {
         name: "SnakeSlytheress3",
         sprite: "SnakeSlytheress3",
@@ -3762,15 +3778,14 @@ const INTERACTION_ITEM = {
         name: "RexHead",
         category: "interaction_item",
         inventorySprite: "RexHead",
-        text: "A head of the deadly T-Rex."
+        text: "A head of the deadly Tiranosaurus Rex."
     },
     WolfHead: {
         name: "WolfHead",
         category: "interaction_item",
         inventorySprite: "WolfHead",
-        text: "A head of the deadly Mr. Wolf."
+        text: "A head of the deadly Wolfgang. But I need to escape from here first."
     },
-
 
     //bitch on beach
     Cap: {
@@ -4801,7 +4816,7 @@ const MONSTER_TYPE = {
         defense: 12,
         xp: 50,
         directMagicDamage: false,
-        attackSound: "MonsterAttack1",
+        attackSound: "SnakeAttack2",
         hurtSound: "MonsterHurt3",
         behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
         moveSpeed: 1.1,
@@ -4823,7 +4838,7 @@ const MONSTER_TYPE = {
         defense: 12,
         xp: 50,
         directMagicDamage: false,
-        attackSound: "MonsterAttack1",
+        attackSound: "SnakeAttack2",
         hurtSound: "MonsterHurt3",
         behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
         moveSpeed: 1.1,
@@ -4845,7 +4860,7 @@ const MONSTER_TYPE = {
         defense: 12,
         xp: 50,
         directMagicDamage: false,
-        attackSound: "MonsterAttack1",
+        attackSound: "SnakeAttack2",
         hurtSound: "MonsterHurt3",
         behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
         moveSpeed: 1.1,
@@ -4867,7 +4882,7 @@ const MONSTER_TYPE = {
         defense: 12,
         xp: 50,
         directMagicDamage: false,
-        attackSound: "MonsterAttack1",
+        attackSound: "SnakeAttack2",
         hurtSound: "MonsterHurt3",
         behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
         moveSpeed: 1.1,
@@ -4875,6 +4890,7 @@ const MONSTER_TYPE = {
     },
     Wolf: {
         name: "Wolf",
+        texture: "WolfColour",
         model: "Wolf",
         scale: 1.7 / 2 ** 2,
         rotateToNorth: Math.PI,
@@ -4894,9 +4910,32 @@ const MONSTER_TYPE = {
         moveSpeed: 1.1,
         material: MATERIAL.standard,
     },
+    WolfGang: {
+        name: "WolfGang",
+        texture: "GrayWolf",
+        model: "Wolf",
+        scale: 1.7 / 2 ** 2,
+        rotateToNorth: Math.PI,
+        midHeight: 0.5,
+        deathType: "BloodExplosion",
+        boss: true,
+        inventory: KEY_TYPE.Bronze,
+        mana: 0,
+        health: 30,
+        attack: 35,
+        magic: 0,
+        defense: 12,
+        xp: 50,
+        directMagicDamage: false,
+        attackSound: "MonsterAttack1",
+        hurtSound: "MonsterHurt3",
+        behaviourArguments: [6, ["wanderer"], 4, ["advancer"]],
+        moveSpeed: 1.1,
+        material: MATERIAL.standard,
+    },
     GreenWolf: {
         name: "Wolf",
-        texture: "GreenWolf",
+        texture: "EmeraldWolf",
         model: "Wolf",
         scale: 1.6 / 2 ** 2,
         rotateToNorth: Math.PI,
@@ -5440,12 +5479,40 @@ const MONSTER_TYPE = {
     },
     Rex: {
         name: "Rex",
+        texture: "TrexColor",
         model: "Rex",
         scale: 1.25 / 2 ** 9,
         rotateToNorth: Math.PI,
         midHeight: 0.5,
         deathType: "BloodExplosion",
         inventory: GOLD_ITEM_TYPE.SilverBar,
+        mana: 11,
+        health: 100,
+        attack: 100,
+        magic: 37,
+        defense: 25,
+        xp: 250,
+        caster: true,
+        attackSound: "MonsterAttack1",
+        hurtSound: "MonsterHurt",
+        behaviourArguments: [20, ["wanderer"], 15, ["shoot"]],
+        moveSpeed: 1.0,
+        shootDistance: 15,
+        stalkDistance: 8,
+        material: MATERIAL.standard,
+        missile: BouncingMissile,
+        missileType: COMMON_ITEM_TYPE.Bounceball,
+    },
+    SexyRexy: {
+        name: "SexyRexy",
+        texture: "SexyRexyColor",
+        model: "Rex",
+        scale: 1.25 / 2 ** 9,
+        rotateToNorth: Math.PI,
+        midHeight: 0.5,
+        deathType: "BloodExplosion",
+        boss: true,
+        inventory: KEY_TYPE.Bronze,
         mana: 11,
         health: 100,
         attack: 100,
@@ -5821,6 +5888,19 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    RedLockMistress: {
+        name: "RedLockMistress",
+        sprite: "RedLockMistress",
+        category: 'crest',
+        voice: "Female4",
+        wants: ["KeyMould", "RubyIngots"],
+        gives: "RedKey",
+        text: {
+            intro: `A red key? Of course, Princess. Bring me a key mould and ruby ingots. I supply the craftsmanship. You supply the expensive part.`,
+            progress: `The materials are still incomplete. Fetch the rest. Impatience is plentiful, but it makes a dreadful key.`,
+            conclusion: `Here's your red key. A small fortune, carefully shaped to fit a keyhole. Try to contain your excitement.`,
+        },
+    },
     RubyCollector: {
         name: "RubyCollector",
         sprite: "RubyCollector",
