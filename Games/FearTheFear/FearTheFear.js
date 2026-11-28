@@ -67,12 +67,12 @@ DEBUG.checkPoint = function () {
     Entities:
         RoyalClerk (in County manor proof that you are Princess) wants JeweledCrown, PhotoID, RoyalDecree, BrownLeatherBoots  gives GoldKey
         EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
-        RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
-        ??Huntress wants WolfHead, RexHead, DeadlyCock gives ???????
+                    DONE RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
+                    DONE Huntress wants WolfHead, RexHead, DeadlyCock gives BrownLeatherBoots
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
         
-        ??Zmija wants "BabyCobra", "BabyPython", "BabyViper",
+        ??Zmija wants "BabyCobra", "BabyPython", "BabyViper", gives 
     
 
     essenttial scrolls: 
@@ -80,9 +80,8 @@ DEBUG.checkPoint = function () {
     items:
     (KeyMouldBlueprint)
 
-    BrownLeatherBoots
-    KeyMould
-    
+                DONE BrownLeatherBoots Huntress (31)
+                DONE KeyMould (36)
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
     KeyMould, 
@@ -90,22 +89,22 @@ DEBUG.checkPoint = function () {
     JeweledCrown
     PhotoID
     Royaldecree
-    "Emerald",
-    "Emerald",
-    "Emerald"
-    "Ruby", 
-    "Ruby", 
-    "Ruby"
-    "BabyCobra", 
-    "BabyPython", 
-    "BabyViper",
+                DONE "Emerald", (37)
+                DONE "Emerald", (39)
+                DONE "Emerald" (40)
+                DONE "Ruby", (40)
+                DONE "Ruby", (37)
+                DONE "Ruby" (33)
+                DONE "BabyCobra", (40)
+                DONE "BabyPython", (39)
+                DONE "BabyViper", (40)
                 DONE "WolfHead", (38)
                 DONE "RexHead" (41), 
     "DeadlyCock",
 
             
     keys:
-    Red: RedLockMistress
+                DONE Red: RedLockMistress
     Emerald: EmeraldLockMistress
     Gold: RoyalClerk
 
@@ -114,7 +113,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 41;
+    GAME.level = 37;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -163,8 +162,8 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        "KeyMould", "RubyIngots",
-        "WolfHead", "RexHead", "DeadlyCock",
+        //"KeyMould", "RubyIngots",
+        //"WolfHead", "RexHead", "DeadlyCock",
         //"Ruby", "Ruby", "Ruby",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
@@ -256,7 +255,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.5",
+    VERSION: "0.20.6",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

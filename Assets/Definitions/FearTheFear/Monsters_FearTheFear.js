@@ -2018,7 +2018,28 @@ const INTERACTION_OBJECT = {
         inventorySprite: "Crown",
         text: "This is my crown. I should not take it with me on adventure. Best someone keeps it safe for me."
     },
-
+    Ruby: {
+        name: "Ruby",
+        category: "interaction_item",
+        element: "GEM",
+        scale: 1.15 / 2 ** 4,
+        glueToFloor: true,
+        texture: "RubyRed",
+        material: MATERIAL.redShine,
+        inventorySprite: "Ruby",
+        text: "Nice shiny blood red ruby."
+    },
+    Emerald: {
+        name: "Emerald",
+        category: "interaction_item",
+        element: "GEM",
+        scale: 1.15 / 2 ** 4,
+        glueToFloor: true,
+        texture: "GreenEmerald",
+        material: MATERIAL.greenShine,
+        inventorySprite: "Emerald",
+        text: "Emerald? Green and shiny."
+    },
     //skeletal
     Bone: {
         name: "Bone",
@@ -5888,6 +5909,19 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Huntress: {
+        name: "Huntress",
+        sprite: "Huntress",
+        category: 'crest',
+        voice: "Female5",
+        wants: ["WolfHead", "RexHead", "DeadlyCock"],
+        gives: "BrownLeatherBoots",
+        text: {
+            intro: `Bring me trophies from the most dangerous beasts around, Princess. Including the Deadly Cock. Most victims were still laughing at the name.`,
+            progress: `The hunt isn't finished, Princess. Fetch the remaining trophies. I'd hate for your obituary to read 'nearly managed it'.`,
+            conclusion: `You've proved your courage, Princess. Take these brown leather boots, a symbol of feminine power and dominance. Now you can put your foot down with the proper authority.`,
+        },
+    },
     RedLockMistress: {
         name: "RedLockMistress",
         sprite: "RedLockMistress",

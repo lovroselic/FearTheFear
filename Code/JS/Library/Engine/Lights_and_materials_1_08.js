@@ -118,7 +118,6 @@ const MATERIAL = {
     blueFluence: new Material(LIGHT_COLORS.lightBlue, LIGHT_COLORS.lightBlue, LIGHT_COLORS.lightBlue, 0.05),
     blueShine: new Material(LIGHT_COLORS.lightBlue, LIGHT_COLORS.lightBlue, LIGHT_COLORS.lightBlue, 0.90, 0.10, 0.99, 0.5),
     redFluence: new Material(LIGHT_COLORS.fullRed, LIGHT_COLORS.lightRed, LIGHT_COLORS.fullRed, 0.05),
-    redShine: new Material(LIGHT_COLORS.fullRed, LIGHT_COLORS.lightRed, LIGHT_COLORS.fullRed, 0.90, 0.10, 0.99, 0.5),
     emeraldShine: new Material(LIGHT_COLORS.emerald, LIGHT_COLORS.emerald, LIGHT_COLORS.emerald, 0.5, 0.10, 0.99, 0.5),
     whiteShine: new Material(LIGHT_COLORS.white, LIGHT_COLORS.white, LIGHT_COLORS.white, 0.99, 0.10, 0.99, 0.5),
     cyanShine: new Material(LIGHT_COLORS.cyan, LIGHT_COLORS.cyan, LIGHT_COLORS.cyan, 0.99, 0.10, 0.99, 0.5),
