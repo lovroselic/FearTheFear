@@ -2069,6 +2069,7 @@ const PANORAMA_DECALS = [
     "AlpineSideLakeForest_889", "AlpineSideLakeForest_890", "AlpineSideLakeForest_891", "AlpineSideLakeForest_892", "AlpineSideLakeForest_893", "AlpineSideLakeForest_894",
     "SwampSide_934", "SwampSide_935", "SwampSide_936", "SwampSide_937",
     "MoodyAlpinePanorama1", "MoodyAlpinePanorama2", "MoodyAlpineScene3", "MoodyAlpineScene4", "JungleRama1", "ColdLake",
+    "DesertAndBeach", "DesertRama1", "DesertRama2",
 ].sort();
 
 //bottom

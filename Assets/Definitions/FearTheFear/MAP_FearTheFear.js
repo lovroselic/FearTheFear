@@ -49,6 +49,8 @@ const MAP_TEXT = {
     40: ``,
     41: ``,
     42: ``,
+    43: ``,
+    44: `Setting sun to the south. That is a bit fucked.`,
 };
 
 /** Map definitions */
@@ -1400,5 +1402,28 @@ const MAP = {
         containers: '[[297,"MetalCrate53","INTERACTION_ITEM.IronOre",7],[374,"MetalCrate50","INTERACTION_ITEM.IronOre",3]]',
         doors: '[48,213]',
         triggers: '[[128,5,"SmoothWallButton",1,108]]',
+    }
+    ,
+    44: {
+        name: "The Desert",
+        data: '{"width":"21","height":"21","depth":4,"map":"ÁBAA8BAA4BAA5BABAA6ŁAA5ŁɁɁ2AA7ɁɁ3AA26BŁAA5$BAA17ŁࡁAA15ÁÁ2AA5ɁAA6ŁAŁAA6BÁAÁAA7сAA8BB2AA2BɁABAA5ÁÁ2AA3ÁÁ2BAA8сAсAA7ŁAA7ÁAA2ÁAA2ÁÁ3AA6ÁAA2ÁAA13ŁAA5ŁAA3BABAA4ÁAA2BAA6BÁAA2ÁAA4ÁAA8BÁÁ2AA23BAA2BB4ABABB2AA2BࡁA䁢BABB3ABB2ABAA2BABB3ABB3Aࡁࡁ2ÁÁ2BࡁBB2ÁÁ2BÁBB3ࡁࡁ2ABB5ABB6ÁÁ20AÁÁ37AÁÁ2AÁÁ9BAÁBB2ÁÁ62AÁAÁÁ78AÁÁ35AÁÁ6BÁÁ22AÁÁ23AÁAÁÁ7AÁÁ3AÁÁ3AÁÁ2AÁÁ5AÁÁ3BÁÁ31AÁÁ356AÁÁ51AÁÁ177AÁÁ2AÁÁ280AɁŁŁ3ɁࡁɁɁ3ŁŁ5AŁAŁŁ4AA5ŁAA7ŁAсс3ɁсɁࡁࡁ2ɁсɁࡁɁɁ5AɁɁ3ŁŁ2ɁɁ5ŁŁ5AŁࡁсࡁࡁ4сс10Ɂсс2Aсс2ɁɁ3ŁŁ2ɁAŁсAɁBсс4ࡁࡁ4BࡁBࡁBࡁࡁ2сс2ࡁBсࡁBࡁࡁ8сࡁŁсB","extendedMap":"AA1764$"}',
+        dungeonAmbience: 10,
+        sg: 2,
+        maxSpawned: 6,
+        killCountdown: 6,
+        killsRequiredToStopSpawning: 24,
+        spawnDelay: 12999,
+        wall: "Dune_0935",
+        floor: "Dune_0933",
+        ceil: "Sand14",
+        frontPanorama: "DesertRama1",
+        leftPanorama: "JungleRama1",
+        rightPanorama: "DesertAndBeach",
+        backPanorama: "DesertRama2",
+        bottomPanorama: "",
+        skyPanorama: "Sky_204",
+        start: '[30,7]',
+        decals: '[[29,7,"Jungle_978","texture"],[31,7,"Jungle_978","texture"],[29,5,"Jungle_978","texture"],[31,3,"Jungle_978","texture"]]',
+        gates: '[[9,7,"44.1","40.6","Closed"]]',
     }
 };

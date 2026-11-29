@@ -114,6 +114,9 @@ LoadTextures = [
     { srcName: "Panorama/MoodyAlpineScene4.webp", name: "MoodyAlpineScene4" },
     { srcName: "Panorama/JungleRama1.webp", name: "JungleRama1" },
     { srcName: "Panorama/ColdLake.webp", name: "ColdLake" },
+    { srcName: "Panorama/DesertAndBeach.webp", name: "DesertAndBeach" },
+    { srcName: "Panorama/DesertRama1.webp", name: "DesertRama1" },
+    { srcName: "Panorama/DesertRama2.webp", name: "DesertRama2" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },

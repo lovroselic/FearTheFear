@@ -121,7 +121,7 @@ Forgeress wants Photo, FakeId, ... gives PhotoID
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 35;
+    GAME.level = 44;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -266,7 +266,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.7",
+    VERSION: "0.20.8",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
