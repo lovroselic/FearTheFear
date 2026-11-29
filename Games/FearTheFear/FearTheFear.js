@@ -56,6 +56,7 @@ DEBUG.checkPoint = function () {
            
     Shrines (1999g):
                 DONE LadyGreenHeart (Health 1, 1999) (35)
+                DONE ManaSnake (Mana 1, 1999) (35)
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -66,29 +67,31 @@ DEBUG.checkPoint = function () {
 
     Entities:
         RoyalClerk (in County manor proof that you are Princess) wants JeweledCrown, PhotoID, RoyalDecree, BrownLeatherBoots  gives GoldKey
-        EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
+                    DONE EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
                     DONE RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
                     DONE Huntress wants WolfHead, RexHead, DeadlyCock gives BrownLeatherBoots
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
-        
-        ??Zmija wants "BabyCobra", "BabyPython", "BabyViper", gives 
+                    DONE Zmija wants "BabyCobra", "BabyPython", "BabyViper", gives KeyMouldBlueprint
     
+Mouldy wants KeyMouldBlueprint, IronOre, IronOre gives KeyMould
+Crowny wants GoldBar, "UraniumBar",  Diamond, Amethyst, Sapphire gives JeweledCrown
+Forgeress wants Photo, FakeId, ... gives PhotoID
 
     essenttial scrolls: 
            
     items:
-    (KeyMouldBlueprint)
-
+                DONE KeyMouldBlueprint Zmija (32)
                 DONE BrownLeatherBoots Huntress (31)
                 DONE KeyMould (36)
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
-    KeyMould, 
-    EmeraldIngots
+    KeyMould -< Mouldy(), 
     JeweledCrown
     PhotoID
     Royaldecree
+                DONE IronOre, (43)
+                DONE IronOre (43)
                 DONE "Emerald", (37)
                 DONE "Emerald", (39)
                 DONE "Emerald" (40)
@@ -101,11 +104,16 @@ DEBUG.checkPoint = function () {
                 DONE "WolfHead", (38)
                 DONE "RexHead" (41), 
     "DeadlyCock",
+    GoldBar,
+    UraniumBar
+     Diamond, 
+     Amethyst, 
+     Sapphire
 
             
     keys:
                 DONE Red: RedLockMistress
-    Emerald: EmeraldLockMistress
+                DONE Emerald: EmeraldLockMistress (34)
     Gold: RoyalClerk
 
 
@@ -113,7 +121,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 37;
+    GAME.level = 35;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -162,12 +170,15 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
+         "Diamond", "Amethyst", "Sapphire",
+         "GoldBar", "UraniumBar",
+        //"KeyMould", "EmeraldIngots",
         //"KeyMould", "RubyIngots",
         //"WolfHead", "RexHead", "DeadlyCock",
         //"Ruby", "Ruby", "Ruby",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
-        "BabyCobra", "BabyPython", "BabyViper",
+        //"BabyCobra", "BabyPython", "BabyViper",
 
     ];
 
@@ -177,7 +188,7 @@ DEBUG.checkPoint = function () {
     }
 
     let keys = [
-        "Bronze",
+        "Red",
         //"Orange", "Cyan", "Purple",
     ];
     for (let key of keys) {
@@ -255,7 +266,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.6",
+    VERSION: "0.20.7",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

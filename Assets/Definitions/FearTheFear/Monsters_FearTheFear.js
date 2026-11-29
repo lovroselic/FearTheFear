@@ -23,6 +23,32 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    ProfessorraAttacka: {
+        name: "ProfessorraAttacka",
+        sprite: "ProfessorraAttacka",
+        which: "attack",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "SkillKick",
+        price: 1999,
+        level: 1,
+        text: "A sword has a point, Princess. So do stiletto heels. For 1999 gold, I'll sharpen your attack technique. A little higher education in low blows.",
+        introduce: true,
+        voice: "Female6",
+    },
+    ManaSnake: {
+        name: "ManaSnake",
+        sprite: "ManaSnake",
+        which: "mana",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "ManaSkill",
+        price: 1999,
+        level: 1,
+        text: "For 1999 gold, I'll teach you to hold more mana, Princess. More deadly spells before you run dry. We wouldn't want anyone mistaking an empty reservoir for mercy.",
+        introduce: true,
+        voice: "FemaleHigh3",
+    },
     LadyGreenHeart: {
         name: "LadyGreenHeart",
         sprite: "LadyGreenHeart",
@@ -2040,6 +2066,41 @@ const INTERACTION_OBJECT = {
         inventorySprite: "Emerald",
         text: "Emerald? Green and shiny."
     },
+    Sapphire: {
+        name: "Sapphire",
+        category: "interaction_item",
+        element: "GEM",
+        scale: 1.15 / 2 ** 4,
+        glueToFloor: true,
+        texture: "SapphireTexture",
+        material: MATERIAL.greenShine,
+        inventorySprite: "Sapphire",
+        text: "Sapphire? Blue and shiny."
+    },
+    Amethyst: {
+        name: "Amethyst",
+        category: "interaction_item",
+        element: "GEM",
+        scale: 1.15 / 2 ** 4,
+        glueToFloor: true,
+        texture: "AmethystTexture",
+        material: MATERIAL.greenShine,
+        inventorySprite: "Amethyst",
+        text: "Amethyst? Purple and shiny."
+    },
+    Diamond: {
+        name: "Diamond",
+        category: "interaction_item",
+        element: "GEM",
+        scale: 1.15 / 2 ** 4,
+        glueToFloor: true,
+        texture: "DiamondTexture",
+        material: MATERIAL.greenShine,
+        inventorySprite: "Diamond",
+        text: "Diamond? Shiny."
+    },
+
+
     //skeletal
     Bone: {
         name: "Bone",
@@ -2881,6 +2942,12 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "GoldOre",
         text: "I should smelt this gold ore into a bar."
+    },
+    IronOre: {
+        name: "IronOre",
+        category: "interaction_item",
+        inventorySprite: "IronOre",
+        text: "I should smelt this iron ore into a bar or find someone who can."
     },
     GoldSteel: {
         name: "GoldSteel",
@@ -3734,6 +3801,12 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "Ruby",
         text: "Nice shiny blood red ruby."
+    },
+    Sapphire: {
+        name: "Sapphire",
+        category: "interaction_item",
+        inventorySprite: "Sapphire",
+        text: "Beautiful and precious Sapphire."
     },
 
     // royal items
@@ -5909,6 +5982,32 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Zmija: {
+        name: "Zmija",
+        sprite: "Zmija",
+        category: 'crest',
+        voice: "FemaleVeryLow3",
+        wants: ["BabyCobra", "BabyPython", "BabyViper"],
+        gives: "KeyMouldBlueprint",
+        text: {
+            intro: `My pets have slithered off into the forests and jungles. Bring them home, Princess, and I'll reward you. They're only little snakes. Most of the screaming is quite unnecessary.`,
+            progress: `My little family isn't all home yet. Keep searching, Princess. They must be hungry by now, which is rather more worrying for everyone else.`,
+            conclusion: `My pets! Here's your blueprint for a key mould. Now excuse me. We're having a family discussion about the difference between exploring and terrorising the countryside.`,
+        },
+    },
+    EmeraldLockMistress: {
+        name: "EmeraldLockMistress",
+        sprite: "EmeraldLockMistress",
+        category: 'crest',
+        voice: "FemaleHigh4",
+        wants: ["KeyMould", "EmeraldIngots"],
+        gives: "EmeraldKey",
+        text: {
+            intro: `You need an emerald key? How delightfully excessive. Bring me a key mould and emerald ingots, Princess. Apparently the lock has expensive tastes.`,
+            progress: `The materials are still incomplete, darling. Fetch the rest. A nearly finished key opens a remarkably small selection of doors. None, in fact.`,
+            conclusion: `Here's your emerald key. All the elegance of fine jewellery, with the shocking addition of a practical purpose.`,
+        },
+    },
     Huntress: {
         name: "Huntress",
         sprite: "Huntress",
