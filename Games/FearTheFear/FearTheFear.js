@@ -54,9 +54,8 @@ DEBUG.checkPoint = function () {
 
     Scrollshop:
            
-    Shrines (1999g):
-                DONE LadyGreenHeart (Health 1, 1999) (35)
-                DONE ManaSnake (Mana 1, 1999) (35)
+    Shrines (1999g, dungeon 35):
+                DONE level1, 1999 all five
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -76,7 +75,7 @@ DEBUG.checkPoint = function () {
     
 Mouldy wants KeyMouldBlueprint, IronOre, IronOre gives KeyMould
 Crowny wants GoldBar, "UraniumBar",  Diamond, Amethyst, Sapphire gives JeweledCrown
-Forgeress wants Photo, FakeId, ... gives PhotoID
+Forgeress wants Photo, Scroll, ... gives PhotoID
 
     essenttial scrolls: 
            
@@ -121,7 +120,7 @@ Forgeress wants Photo, FakeId, ... gives PhotoID
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 44;
+    GAME.level = 46;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -170,8 +169,8 @@ Forgeress wants Photo, FakeId, ... gives PhotoID
     TITLE.scrolls();
 
     let invItems = [
-         "Diamond", "Amethyst", "Sapphire",
-         "GoldBar", "UraniumBar",
+        "Diamond", "Amethyst", "Sapphire",
+        "GoldBar", "UraniumBar",
         //"KeyMould", "EmeraldIngots",
         //"KeyMould", "RubyIngots",
         //"WolfHead", "RexHead", "DeadlyCock",

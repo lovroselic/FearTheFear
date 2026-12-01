@@ -23,6 +23,32 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    RedWhipper: {
+        name: "RedWhipper",
+        sprite: "RedWhipper",
+        which: "defense",
+        category: "crest",
+        interactionCategory: "shrine",
+        inventorySprite: "SkillShield",
+        price: 1999,
+        level: 1,
+        text: "Defense? What defense? Just spank them until they develop a healthy respect for boundaries. For 1999 gold, I'll show you how.",
+        introduce: true,
+        voice: "FemHighQuick",
+    },
+    NylonWanda: {
+        name: "NylonWanda",
+        sprite: "NylonWanda",
+        which: "magic",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "SkillFireball",
+        price: 1999,
+        level: 1,
+        text: "I work wonders with outfits, Princess. For 1999 gold, I'll improve your magic too. Your fireballs should be every bit as devastating as your wardrobe.",
+        introduce: true,
+        voice: "FemaleLow3",
+    },
     ProfessorraAttacka: {
         name: "ProfessorraAttacka",
         sprite: "ProfessorraAttacka",

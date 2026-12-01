@@ -117,6 +117,13 @@ LoadTextures = [
     { srcName: "Panorama/DesertAndBeach.webp", name: "DesertAndBeach" },
     { srcName: "Panorama/DesertRama1.webp", name: "DesertRama1" },
     { srcName: "Panorama/DesertRama2.webp", name: "DesertRama2" },
+    { srcName: "Panorama/Fronbeach.webp", name: "Fronbeach" },
+    { srcName: "Panorama/LeftBeach.webp", name: "LeftBeach" },
+    { srcName: "Panorama/RightBeach.webp", name: "RightBeach" },
+    { srcName: "Panorama/Hilly1.webp", name: "Hilly1" },
+    { srcName: "Panorama/Hilly2.webp", name: "Hilly2" },
+    { srcName: "Panorama/Hilly4.webp", name: "Hilly4" },
+    { srcName: "Panorama/Hilly5.webp", name: "Hilly5" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -132,6 +139,7 @@ LoadTextures = [
     { srcName: "Wall/IceTexture.webp", name: "IceTexture" },
 
     //wall, floor, ceiling
+    { srcName: "Wall/RollingHills1.webp", name: "RollingHills1" },
     { srcName: "Wall/ColdWater1.webp", name: "ColdWater1" },
     { srcName: "Wall/ColdWater2.webp", name: "ColdWater2" },
     { srcName: "Wall/SnowyAlpineRockTexture.webp", name: "SnowyAlpineRockTexture" },
@@ -1574,6 +1582,8 @@ LoadSprites = [
     { srcName: "EntityPictures/Zmija.webp", name: "Zmija" },
     { srcName: "EntityPictures/ManaSnake.webp", name: "ManaSnake" },
     { srcName: "EntityPictures/ProfessorraAttacka.webp", name: "ProfessorraAttacka" },
+    { srcName: "EntityPictures/NylonWanda.webp", name: "NylonWanda" },
+    { srcName: "EntityPictures/RedWhipper.webp", name: "RedWhipper" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2624,6 +2634,8 @@ LoadSprites = [
 
 
     //directions, signs, trophys
+    { srcName: "ObjDecals/DarkForestTable.webp", name: "DarkForestTable" },
+    { srcName: "ObjDecals/JungleTablr.webp", name: "JungleTablr" },
     { srcName: "ObjDecals/CemaTarry.webp", name: "CemaTarry" },
     { srcName: "ObjDecals/FookingForest.webp", name: "FookingForest" },
     { srcName: "ObjDecals/OldeBridge.webp", name: "OldeBridge" },
