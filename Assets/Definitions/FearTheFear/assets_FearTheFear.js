@@ -33,6 +33,7 @@ ElementsToCompile = [
     { shapeName: "ROOFTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
     { shapeName: "BOTTOMHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
     { shapeName: "TOPHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.70 },
+    { shapeName: "TINYTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
 ];
 
 // assets 
@@ -58,7 +59,7 @@ LoadObjects = [
     "Balcony.obj", "Crennel.obj", "Arch.obj", "HalfArch.obj", "Grille.obj", "RoundBound.obj", "Pillar3.obj", "ExtrudedWedge.obj", "BigArch.obj", "CornerWedge.obj",
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
-    "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj",
+    "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
 ];
 
 LoadModels = [
@@ -132,6 +133,8 @@ LoadTextures = [
     { srcName: "Panorama/Farm1.webp", name: "Farm1" },
     { srcName: "Panorama/Farm2.webp", name: "Farm2" },
     { srcName: "Panorama/Farm3.webp", name: "Farm3" },
+    { srcName: "Panorama/PubWall1.webp", name: "PubWall1" },
+    { srcName: "Panorama/PubWall2.webp", name: "PubWall2" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -1419,6 +1422,10 @@ LoadTextures = [
     { srcName: "ObjectTextures/WolfColour.webp", name: "WolfColour" },
     { srcName: "ObjectTextures/SexyRexyColor.webp", name: "SexyRexyColor" },
     { srcName: "ObjectTextures/TrexColor.webp", name: "TrexColor" },
+    { srcName: "ObjectTextures/CatTexture.webp", name: "CatTexture" },
+    { srcName: "ObjectTextures/DeadlyCock.webp", name: "DeadlyCock" },
+    { srcName: "ObjectTextures/GreatChick.webp", name: "GreatChick" },
+    { srcName: "ObjectTextures/SheepTexture.webp", name: "SheepTexture" },
 ];
 
 LoadAudio = [
@@ -1594,6 +1601,8 @@ LoadSprites = [
     { srcName: "EntityPictures/RedWhipper.webp", name: "RedWhipper" },
     { srcName: "EntityPictures/Mouldy.webp", name: "Mouldy" },
     { srcName: "EntityPictures/Crowny.webp", name: "Crowny" },
+    { srcName: "EntityPictures/Farmuosa.webp", name: "Farmuosa" },
+    { srcName: "EntityPictures/Forgeress.webp", name: "Forgeress" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2100,6 +2109,9 @@ LoadSprites = [
     { srcName: "Items/Mushroom.webp", name: "RedMushroom" },
     { srcName: "Items/GreenMushroom.png", name: "GreenMushroom" },
     { srcName: "Items/YellowMushroom.png", name: "YellowMushroom" },
+    { srcName: "Items/Cabbage.webp", name: "Cabbage" },
+    { srcName: "Items/Carrot.webp", name: "Carrot" },
+    { srcName: "Items/Potato.webp", name: "Potato" },
 
     //books
     { srcName: "Items/YoniBook.webp", name: "YoniBook" },
@@ -2679,6 +2691,8 @@ LoadSprites = [
     { srcName: "ObjDecals/ClearClearingTable.webp", name: "ClearClearingTable" },
     { srcName: "ObjDecals/WolfgangTable.webp", name: "WolfgangTable" },
     { srcName: "ObjDecals/SexyRexyTable.webp", name: "SexyRexyTable" },
+    { srcName: "ObjDecals/BeerHubHome1.webp", name: "BeerHubHome1" },
+    { srcName: "ObjDecals/BeerHubHome2.webp", name: "BeerHubHome2" },
 
     //objdecals
     { srcName: "ObjDecals/Tree_1003.webp", name: "Tree_1003" },

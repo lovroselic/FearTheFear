@@ -2912,6 +2912,24 @@ const INTERACTION_ITEM = {
         inventorySprite: "Wine",
         text: "Red wine. Fancy a sip?"
     },
+    Cabbage: {
+        name: "Cabbage",
+        category: "interaction_item",
+        inventorySprite: "Cabbage",
+        text: "Cabbage. Disgusting."
+    },
+    Carrot: {
+        name: "Carrot",
+        category: "interaction_item",
+        inventorySprite: "Carrot",
+        text: "Carrot. Who eats vegetables?"
+    },
+    Potato: {
+        name: "Potato",
+        category: "interaction_item",
+        inventorySprite: "Potato",
+        text: "Potato. we could bake it?"
+    },
 
     //hair, face, beauty
     Comb: {
@@ -5142,6 +5160,7 @@ const MONSTER_TYPE = {
     },
     AngrySheep: {
         name: "AngrySheep",
+        texture: "SheepTexture",
         model: "Sheep",
         scale: 1.25 / 2 ** 9,
         rotateToNorth: Math.PI,
@@ -5162,6 +5181,7 @@ const MONSTER_TYPE = {
         material: MATERIAL.standard,
     },
     GreatChick: {
+        texture: "GreatChick",
         name: "GreatChick",
         model: "Chicken",
         scale: 1 / 2 ** 5,
@@ -5182,8 +5202,31 @@ const MONSTER_TYPE = {
         moveSpeed: 1.2,
         material: MATERIAL.standard,
     },
+    DeadlyCock: {
+        name: "DeadlyCock",
+        texture: "DeadlyCock",
+        model: "Chicken",
+        scale: 1 / 2 ** 5,
+        rotateToNorth: -Math.PI / 2,
+        midHeight: 0.5,
+        deathType: "BloodExplosion",
+        inventory: KEY_TYPE.Bronze,
+        mana: 0,
+        health: 10,
+        attack: 125,
+        magic: 0,
+        defense: 0,
+        xp: 65,
+        directMagicDamage: false,
+        attackSound: "MonsterAttack1",
+        hurtSound: "PainSqueek",
+        behaviourArguments: [12, ["wanderer"], 9, ["advancer"]],
+        moveSpeed: 1.3,
+        material: MATERIAL.standard,
+    },
     GreatCat: {
         name: "GreatCat",
+        texture: "CatTexture",
         model: "Cat",
         scale: 1.5 / 2 ** 7,
         rotateToNorth: Math.PI,
@@ -6020,6 +6063,19 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Farmuosa: {
+        name: "Farmuosa",
+        sprite: "Farmuosa",
+        category: 'crest',
+        voice: "FemaleHigh6",
+        wants: ["BabySheep", "Chicken", "LittlePiggy"],
+        gives: "PinkKey",
+        text: {
+            intro: `Eyes up, Princess. Want into the Cock Cage? Bring my farm pets home first. Prove you can handle the little darlings before you tackle the Deadly Cock.`,
+            progress: `The pets aren't all home yet, Princess. Keep looking. Mortal peril is no excuse for leaving chores unfinished.`,
+            conclusion: `My darlings! Here's the pink key to the Cock Cage. You've earned your chance against the Deadly Cock. Do try to keep your name out of the agricultural accident reports.`,
+        },
+    },
     Mouldy: {
         name: "Mouldy",
         sprite: "Mouldy",

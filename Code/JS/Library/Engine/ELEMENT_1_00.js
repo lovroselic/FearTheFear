@@ -1109,15 +1109,20 @@ const SHAPE_PATH = (() => {
         },
         [EXT_MAPDICT.TOPHALFROOFWEDGE]: {
             path: new Path2D(
-                `M ${SIZE / 3} ${SIZE/2}
+                `M ${SIZE / 3} ${SIZE / 2}
                 L  ${SIZE / 2} 0
-                L  ${2 * SIZE / 3} ${SIZE/2}
+                L  ${2 * SIZE / 3} ${SIZE / 2}
                 Z`
             ),
             color: "#3c1ad3",
         },
+        [EXT_MAPDICT.TINYTOP]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${SIZE} L 0 ${SIZE} Z`
+            ),
+            color: "#c1eb1b",
+        },
     };
-
 
 })();
 

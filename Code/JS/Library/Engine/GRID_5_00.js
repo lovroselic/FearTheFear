@@ -1102,8 +1102,9 @@ const EXT_MAPDICT = {
     PILLAR: 21,
     ROOFWEDGE: 22,
     ROOFTOP: 23,
-    BOTTOMHALFROOFWEDGE:24,
-    TOPHALFROOFWEDGE:25,
+    BOTTOMHALFROOFWEDGE: 24,
+    TOPHALFROOFWEDGE: 25,
+    TINYTOP: 26,
 
     // unused
     UNUSED8: 2 ** 8,                // 256
@@ -1186,7 +1187,8 @@ const EXT_TO_SHAPE = {
     22: "ROOFWEDGE",
     23: "ROOFTOP",
     24: "BOTTOMHALFROOFWEDGE",
-    25:"TOPHALFROOFWEDGE",
+    25: "TOPHALFROOFWEDGE",
+    26: "TINYTOP",
 };
 
 const WallSizeToHeight = (value) => {

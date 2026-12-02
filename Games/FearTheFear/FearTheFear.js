@@ -76,8 +76,8 @@ DEBUG.checkPoint = function () {
 
 Crowny wants "GoldBar", "UraniumBar",  "Diamond", "Amethyst", "Sapphire" gives JeweledCrown
 Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoID
-Painter wants gives PrincessPhoto
-Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
+PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
+                    DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
 
     essenttial scrolls: 
            
@@ -110,7 +110,7 @@ Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
                 DONE "BabyViper", (40)
                 DONE "WolfHead", (38)
                 DONE "RexHead" (41), 
-    "DeadlyCock",
+                DONE "DeadlyCock", (48)
     GoldBar,
     UraniumBar
      Diamond, 
@@ -129,7 +129,7 @@ Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 47;
+    GAME.level = 49;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -178,6 +178,7 @@ Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
     TITLE.scrolls();
 
     let invItems = [
+        //"BabySheep", "Chicken", "LittlePiggy",
         "PrincessPhoto", "Scroll", "Quill", "Ink",
         "Diamond", "Amethyst", "Sapphire","GoldBar", "UraniumBar",
         "CopperCoin", "SilverCoin", "GoldCoin",
@@ -192,7 +193,7 @@ Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
     }
 
     let keys = [
-        "Pink",
+        //"Pink",
         //"Orange", "Cyan", "Purple",
     ];
     for (let key of keys) {
@@ -270,7 +271,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.9",
+    VERSION: "0.20.10",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
