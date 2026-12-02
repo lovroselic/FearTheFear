@@ -1147,7 +1147,7 @@ const MAP = {
     ,
     34: {
         name: "Mines",
-        data: '{"width":"21","height":"21","depth":4,"map":"B䁢ABB2ABAA4BAA3BABB2AA16BAA17BAA10BB2AA14BAA22BAA11၂AA2BAA2BAA3BAA3BAA5BABAA11BAA8BAA5BAA2BAA6BB4AA10BB2AA21BAA14BB4ABAA5BAA5BB2AA4BB3AA3BAA2BB3AA5BAA2၂၂2AA5BB4ABABABB2AA3BAA3BAA2BABB14AA5BB6AA2BB11AA4BB2AA4BB7ABB8ABB12ÁBB5ÁAA5BB2ABABÁBB5ÁBABB3ABB38䁢BB7ABB152ÁBB13ABB255$ÁBB33ABB170ABB21ÁÁ4BB3ÁÁ6BB4ÁÁ18BB127ÁÁ2BB4ÁÁ14BB2ÁÁ2BB25AÁÁ66BB2ÁÁ80BB4ÁÁ3AA3BB6ÁÁ36၂ÁÁ16BB2ÁÁ2BB2ÁÁ6BB2ÁÁ2BB2ÁÁ28BB2ÁÁ38BB2ÁÁ30BB6ÁÁ52BB2ÁÁ32BB17AA3BA","extendedMap":"AA152㡖㡖2AA38$AA45㡔AA62㡔AA1018㡖㡖2AA3㡖AA78㡖AA151㡔㡔2AA207"}',
+        data: '{"width":"21","height":"21","depth":4,"map":"B䁢ABB2ABAA4BAA3BABB2AA16BAA17BAA10BB2AA14BAA22BAA11၂AA2BAA2BAA3BAA3BAA5BABAA11BAA8BAA5BAA2BAA6BB4AA10BB2AA21BAA14BB4ABAA5BAA5BB2AA4BB3AA3BAA2BB3AA4BAA3၂၂2AA5BB4ABABABB2AA3BAA3BAA2BABB14AA5BB6AA2BB11AA4BB2AA4BB7ABB8ABB12ÁBB5ÁAA5BB2ABABÁBB5ÁBABB3ABB38䁢BB7ABB13䂂BB92ÁBB262$ÁBB33ABB96ABB110ABB29ÁÁ4BB4ÁÁ6BB4ÁÁ18BB132ÁÁ2BB4ÁÁ14BB2ÁÁ2BB25ABÁÁ66BB2ÁÁ80BB4ÁÁ3AA3BB6ÁÁ36၂ÁÁ16BB2ÁÁ2BB2ÁÁ6BB2ÁÁ2BB2ÁÁ28BB2ÁÁ38BB2ÁÁ30BB6ÁÁ52BB2ÁÁ32BB17AA3BAB","extendedMap":"AA152㡖㡖2AA38$AA45㡔AA62㡔AA1018㡖㡖2AA3㡖AA78㡖AA151㡔㡔2AA207"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1163,10 +1163,12 @@ const MAP = {
         backPanorama: "",
         bottomPanorama: "",
         skyPanorama: "",
-        start: '[533,1]',
+        start: '[780,7]',
+        decals: '[[758,7,"WallSconce_658","crest"]]',
         lights: '[[1671,5,"DuaLLantern_021","standardYellowDim",["1.0","10.0","1.0"]],[947,5,"WallCandle_917","standardYellowDim",["1.0","10.0","1.0"]],[1542,1,"WallCandle_902","standardYellowDim",["1.0","10.0","1.0"]],[868,1,"Fireplace206","fireplace",["1.0","10.0","1.0"]],[1527,7,"FluxLight106","standardYellowDim",["1.0","10.0","1.0"]]]',
         gates: '[[504,5,"34.1","33.2","Red"],[377,3,"34.2","43.1","Down"]]',
-        entities: '[[449,7,"EmeraldLockMistress"]]',
+        entities: '[[449,7,"EmeraldLockMistress"],[863,1,"Mouldy"]]',
+        fires: '[[779,1,"Torch"]]',
     }
     ,
     35: {
@@ -1473,6 +1475,28 @@ const MAP = {
         gates: '[[3,7,"46.1","37.6","Closed"],[69,5,"46.2","40.7","Closed"],[91,3,"46.3","39.2","Closed"],[516,1,"46.4","47.1","Closed"]]',
     }
     ,
-    47: {} //farmuosa
+47 : {
+name: "Farmuosa",
+data: '{"width":"23","height":"23","depth":5,"map":"BB3AA4BAA3BB2AA19BAA7BAA7BAA15ÁÁ2AA2BB2AA8BAA2BB2AA3BAA7BAA31BAA5BB2AA3BABAA9BB2AA2BAA14BAA23䁆A䁆BAA4BAA4BAA2BAA2BAA3BB2AA11BAA4BB6ABAA22BAA3BB2AA6ÁÁ5AA3BABAA5ÁÁ7ABAA8BAA5BB7ABB5ABB2ABAA3BAA27BAA2BABAA2BAA17BAA4BB2AA3BABAA19BB2ABB3AA2BB2ABAA2BAA2BB5ABB2AA2BB2ÁBAA2BAA4BB4AA2BB10AA5BB12ÁBABB7AA6BB5AA2䁆AA12BABABABB5ÁBB2ABB9ÁBB4ABB3ABB5AA2BAA3BB4ABABB9AA2BB8AA2BB7䁢BB7AA3BB2AÁÁ9BB17ÁÁ2AÁÁ9BB21ÁÁ8BB30ÁÁ5BB28ÁÁ6BÁÁ3BB8ÁÁ8BB25ÁÁ3BB2ÁBB68ÁÁ4BB39ABB3ÁÁ6BB4ÁBB3Á$BB6ÁÁ5BB62ABB12ÁÁ7BB13ÁBÁBB50ÁÁ98BÁAA5ÁÁ53BB8ÁÁ26BB2ÁÁ72BB5ÁÁ5BB2ÁÁ6BÁÁ7BÁÁ30BB2ÁÁ77BÁÁ3AÁBÁÁ3BÁÁ281AA5ÁÁ32BB4ÁÁ4BB2ÁÁ13BÁBB3ÁÁ58BB4ABÁÁ97BB8ÁÁ9BB4ÁÁ18BÁÁ3BB11ÁÁ38AÁÁ5BÁÁ13BÁAA2ÁÁ4BÁÁ31BB9ÁBB2ÁÁ36BÁÁ139BB2ÁÁ92AÁÁ187BAA2BB2","extendedMap":"AA143ࡘ$AA1142ࡗAA49ࡗAA323㡙AA103㡙AA20⡗AA275⡗AA102㡙AA30㡙AA27ᡘAᡘᡘ4AA48㡙A㡙㡙4AA70㡙㡙5AA103㡙㡙5AA9ᡚᡚ7AA31ᡚᡚ5AA5ࡗࡗ20AA2ࡘࡘ10AA25ᡙᡙ12⡗⡗20AA2ᡙ㡚ᡙ㡚㡚6ᡙᡙ5㡚㡚5AA12"}',
+dungeonAmbience: 1,
+sg: 0,
+maxSpawned: 6,
+killCountdown: 6,
+killsRequiredToStopSpawning: 24,
+spawnDelay: 12999,
+wall: "SmallBlackBricks46",
+floor: "GrassMeadow103",
+ceil: "DarkMarble50",
+frontPanorama: "Farm1",
+leftPanorama: "Hilly5",
+rightPanorama: "Farm2",
+backPanorama: "Farm3",
+bottomPanorama: "",
+skyPanorama: "DarkSky2",
+start: '[417,7]',
+decals: '[[464,1,"DeadlyCockTable","crest"],[1962,3,"GhostWindow1","crest"],[881,3,"GhostWindow3","crest"],[927,3,"GhostWindow4","crest"],[697,3,"GhostWindow_1027","crest"],[743,3,"GhostWindow_1020","crest"],[775,7,"GhostWindow_1020","crest"],[777,7,"GhostWindow_1024","crest"],[684,1,"GhostWindow_1026","crest"],[732,5,"GhostWindow_1028","crest"],[728,3,"GhostWindow_1030","crest"],[891,5,"GhostWindow_1024","crest"],[937,5,"GhostWindow4","crest"],[953,7,"GhostWindow_1026","crest"],[957,7,"GhostWindow_1020","crest"],[865,1,"GhostWindow_1020","crest"],[861,1,"GhostWindow_1029","crest"],[653,1,"GhostWindow_1028","crest"],[791,7,"GhostWindow_1028","crest"]]',
+gates: '[[3,7,"47.1","46.4","Closed"],[483,5,"47.2","48.1","Pink"]]',
+doors: '[191,247,385]',
+}
 
 };

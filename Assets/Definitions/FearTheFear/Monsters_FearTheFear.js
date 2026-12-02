@@ -4262,6 +4262,18 @@ const INTERACTION_ITEM = {
         inventorySprite: "StarDestroyer",
         text: "A pocket sized star destroyer."
     },
+    PrincessPhoto: {
+        name: "PrincessPhoto",
+        category: "interaction_item",
+        inventorySprite: "PrincessPhoto",
+        text: "The painting of me. So much likeness."
+    },
+    Ink: {
+        name: "Ink",
+        category: "interaction_item",
+        inventorySprite: "Ink",
+        text: "Ink. Needs quill to write something."
+    },
 
     //scrolls
     SCROLL_Explode: {
@@ -6008,6 +6020,19 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Mouldy: {
+        name: "Mouldy",
+        sprite: "Mouldy",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        wants: ["KeyMouldBlueprint", "IronOre", "IronOre"],
+        gives: "KeyMould",
+        text: {
+            intro: `Need a key mould? You're in luck, Princess. Bring me a blueprint and some iron ore. With a name like Mouldy, my career options were rather limited.`,
+            progress: `I still haven't got everything, Princess. Fetch the rest. This is precision work. 'Close enough' is how we end up with decorative keys.`,
+            conclusion: `Here's your key mould, Princess. Now you can have a proper key cast. A remarkable amount of work just to avoid knocking.`,
+        },
+    },
     Zmija: {
         name: "Zmija",
         sprite: "Zmija",

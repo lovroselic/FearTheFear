@@ -1100,6 +1100,10 @@ const EXT_MAPDICT = {
     CLIMBWALL: 19,
     PYRAMID: 20,
     PILLAR: 21,
+    ROOFWEDGE: 22,
+    ROOFTOP: 23,
+    BOTTOMHALFROOFWEDGE:24,
+    TOPHALFROOFWEDGE:25,
 
     // unused
     UNUSED8: 2 ** 8,                // 256
@@ -1179,6 +1183,10 @@ const EXT_TO_SHAPE = {
     19: "CLIMBWALL",
     20: "PYRAMID",
     21: "PILLAR",
+    22: "ROOFWEDGE",
+    23: "ROOFTOP",
+    24: "BOTTOMHALFROOFWEDGE",
+    25:"TOPHALFROOFWEDGE",
 };
 
 const WallSizeToHeight = (value) => {

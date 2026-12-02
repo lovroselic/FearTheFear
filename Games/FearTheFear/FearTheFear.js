@@ -72,10 +72,12 @@ DEBUG.checkPoint = function () {
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
                     DONE Zmija wants "BabyCobra", "BabyPython", "BabyViper", gives KeyMouldBlueprint
-    
-Mouldy wants KeyMouldBlueprint, IronOre, IronOre gives KeyMould
-Crowny wants GoldBar, "UraniumBar",  Diamond, Amethyst, Sapphire gives JeweledCrown
-Forgeress wants Photo, Scroll, ... gives PhotoID
+                    DONE Mouldy wants "KeyMouldBlueprint", "IronOre", "IronOre" gives KeyMould
+
+Crowny wants "GoldBar", "UraniumBar",  "Diamond", "Amethyst", "Sapphire" gives JeweledCrown
+Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoID
+Painter wants gives PrincessPhoto
+Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
 
     essenttial scrolls: 
            
@@ -85,9 +87,15 @@ Forgeress wants Photo, Scroll, ... gives PhotoID
                 DONE KeyMould (36)
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
-    KeyMould -< Mouldy(), 
+                DONE KeyMould -< Mouldy(in Mines), 
+    "BabySheep", 
+    "Chicken", 
+    "LittlePiggy"
+    "IronOre", 
+    "IronOre"
     JeweledCrown
     PhotoID
+    "PrincessPhoto", "Scroll", "Quill", "Ink"
     Royaldecree
                 DONE IronOre, (43)
                 DONE IronOre (43)
@@ -113,6 +121,7 @@ Forgeress wants Photo, Scroll, ... gives PhotoID
     keys:
                 DONE Red: RedLockMistress
                 DONE Emerald: EmeraldLockMistress (34)
+    PinkKey: Farmuosa (47)
     Gold: RoyalClerk
 
 
@@ -120,7 +129,7 @@ Forgeress wants Photo, Scroll, ... gives PhotoID
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 46;
+    GAME.level = 47;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -169,12 +178,8 @@ Forgeress wants Photo, Scroll, ... gives PhotoID
     TITLE.scrolls();
 
     let invItems = [
-        "Diamond", "Amethyst", "Sapphire",
-        "GoldBar", "UraniumBar",
-        //"KeyMould", "EmeraldIngots",
-        //"KeyMould", "RubyIngots",
-        //"WolfHead", "RexHead", "DeadlyCock",
-        //"Ruby", "Ruby", "Ruby",
+        "PrincessPhoto", "Scroll", "Quill", "Ink",
+        "Diamond", "Amethyst", "Sapphire","GoldBar", "UraniumBar",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
         //"BabyCobra", "BabyPython", "BabyViper",
@@ -187,7 +192,7 @@ Forgeress wants Photo, Scroll, ... gives PhotoID
     }
 
     let keys = [
-        "Red",
+        "Pink",
         //"Orange", "Cyan", "Purple",
     ];
     for (let key of keys) {
@@ -265,7 +270,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.8",
+    VERSION: "0.20.9",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

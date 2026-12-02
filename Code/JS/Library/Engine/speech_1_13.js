@@ -232,7 +232,7 @@ const VOICE = {
   'StrangeFemale': {
     source: ["Hazel"],
     voice: 0,
-    setting: new VoiceSetting(0.5, 0.2, 0.9)
+    setting: new VoiceSetting(0.59, 0.2, 0.9)
   },
   'MaleQ': {
     source: ["David"],
@@ -257,7 +257,7 @@ const VOICE = {
   'FemaleHigh2': {
     source: ["Zira", "Hazel"],
     voice: 0,
-    setting: new VoiceSetting(0.4, 1.2, 1.0)
+    setting: new VoiceSetting(0.7, 1.2, 1.0)
   },
   'FemaleLow': {
     source: ["Hazel"],

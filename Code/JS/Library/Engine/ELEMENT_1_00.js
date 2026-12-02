@@ -1084,6 +1084,38 @@ const SHAPE_PATH = (() => {
             ),
             color: "#d34f32",
         },
+        [EXT_MAPDICT.ROOFWEDGE]: {
+            path: new Path2D(
+                `M ${SIZE / 2} ${SIZE / 2} L ${SIZE} ${SIZE} 
+                L 0 ${SIZE}
+                Z`
+            ),
+            color: "#32d372",
+        },
+        [EXT_MAPDICT.ROOFTOP]: {
+            path: new Path2D(
+                `M 0 ${SIZE / 2} L ${SIZE} ${SIZE / 2} Z`
+            ),
+            color: "#32d372",
+        },
+        [EXT_MAPDICT.BOTTOMHALFROOFWEDGE]: {
+            path: new Path2D(
+                `M ${SIZE / 3} ${SIZE}
+                L  ${SIZE / 2} ${2 * SIZE / 3}
+                L  ${2 * SIZE / 3} ${SIZE}
+                Z`
+            ),
+            color: "#4f32d3",
+        },
+        [EXT_MAPDICT.TOPHALFROOFWEDGE]: {
+            path: new Path2D(
+                `M ${SIZE / 3} ${SIZE/2}
+                L  ${SIZE / 2} 0
+                L  ${2 * SIZE / 3} ${SIZE/2}
+                Z`
+            ),
+            color: "#3c1ad3",
+        },
     };
 
 

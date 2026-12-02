@@ -29,6 +29,10 @@ ElementsToCompile = [
     { shapeName: "HALFROOF", collisionMode: "CELL", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85, },
     { shapeName: "CLIMBWALL", collisionMode: "CONVEX", occlusionType: "PASS", passable: true },
     { shapeName: "PYRAMID", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
+    { shapeName: "ROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.65 },
+    { shapeName: "ROOFTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
+    { shapeName: "BOTTOMHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
+    { shapeName: "TOPHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.70 },
 ];
 
 // assets 
@@ -53,7 +57,8 @@ LoadObjects = [
     "Goat.obj", "Pillar.obj", "owl.obj", "Stiletto.obj",
     "Balcony.obj", "Crennel.obj", "Arch.obj", "HalfArch.obj", "Grille.obj", "RoundBound.obj", "Pillar3.obj", "ExtrudedWedge.obj", "BigArch.obj", "CornerWedge.obj",
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
-    "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj",
+    "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
+    "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj",
 ];
 
 LoadModels = [
@@ -124,6 +129,9 @@ LoadTextures = [
     { srcName: "Panorama/Hilly2.webp", name: "Hilly2" },
     { srcName: "Panorama/Hilly4.webp", name: "Hilly4" },
     { srcName: "Panorama/Hilly5.webp", name: "Hilly5" },
+    { srcName: "Panorama/Farm1.webp", name: "Farm1" },
+    { srcName: "Panorama/Farm2.webp", name: "Farm2" },
+    { srcName: "Panorama/Farm3.webp", name: "Farm3" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -1584,6 +1592,8 @@ LoadSprites = [
     { srcName: "EntityPictures/ProfessorraAttacka.webp", name: "ProfessorraAttacka" },
     { srcName: "EntityPictures/NylonWanda.webp", name: "NylonWanda" },
     { srcName: "EntityPictures/RedWhipper.webp", name: "RedWhipper" },
+    { srcName: "EntityPictures/Mouldy.webp", name: "Mouldy" },
+    { srcName: "EntityPictures/Crowny.webp", name: "Crowny" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2024,6 +2034,8 @@ LoadSprites = [
     { srcName: "Items/RubyIngots.webp", name: "RubyIngots" },
     { srcName: "Items/IronOre.webp", name: "IronOre" },
     { srcName: "Items/Sapphire.webp", name: "Sapphire" },
+    { srcName: "Items/Ink.webp", name: "Ink" },
+    { srcName: "Items/PrincessPhoto.webp", name: "PrincessPhoto" },
 
     //leather fashion
     { srcName: "Items/BlackLeatherBoots2.png", name: "BlackLeatherBoots" },
@@ -3080,6 +3092,24 @@ LoadSprites = [
     { srcName: "ObjDecals/Tree_997.webp", name: "Tree_997" },
     { srcName: "ObjDecals/Tree_998.webp", name: "Tree_998" },
     { srcName: "ObjDecals/Tree_999.webp", name: "Tree_999" },
+    { srcName: "ObjDecals/DeadlyCockTable.webp", name: "DeadlyCockTable" },
+    { srcName: "ObjDecals/GhostWindow1.webp", name: "GhostWindow1" },
+    { srcName: "ObjDecals/GhostWindow2.webp", name: "GhostWindow2" },
+    { srcName: "ObjDecals/GhostWindow3.webp", name: "GhostWindow3" },
+    { srcName: "ObjDecals/GhostWindow4.webp", name: "GhostWindow4" },
+    { srcName: "ObjDecals/GhostWindow_1020.webp", name: "GhostWindow_1020" },
+    { srcName: "ObjDecals/GhostWindow_1021.webp", name: "GhostWindow_1021" },
+    { srcName: "ObjDecals/GhostWindow_1022.webp", name: "GhostWindow_1022" },
+    { srcName: "ObjDecals/GhostWindow_1023.webp", name: "GhostWindow_1023" },
+    { srcName: "ObjDecals/GhostWindow_1024.webp", name: "GhostWindow_1024" },
+    { srcName: "ObjDecals/GhostWindow_1025.webp", name: "GhostWindow_1025" },
+    { srcName: "ObjDecals/GhostWindow_1026.webp", name: "GhostWindow_1026" },
+    { srcName: "ObjDecals/GhostWindow_1027.webp", name: "GhostWindow_1027" },
+    { srcName: "ObjDecals/GhostWindow_1028.webp", name: "GhostWindow_1028" },
+    { srcName: "ObjDecals/GhostWindow_1029.webp", name: "GhostWindow_1029" },
+    { srcName: "ObjDecals/GhostWindow_1030.webp", name: "GhostWindow_1030" },
+    { srcName: "ObjDecals/GhostWindow_1031.webp", name: "GhostWindow_1031" },
+    { srcName: "ObjDecals/GhostWindow_1032.webp", name: "GhostWindow_1032" },
 
     //pic decals
     { srcName: "PicDecals/1942_200.webp", name: "1942_200" },
