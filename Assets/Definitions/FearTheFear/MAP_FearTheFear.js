@@ -56,6 +56,14 @@ const MAP_TEXT = {
     47: ``,
     48: ``,
     49: ``,
+    50: ``,
+    51: ``,
+    52: ``,
+    53: ``,
+    54: ``,
+    55: ``,
+    56: ``,
+    57: ``,
 };
 
 /** Map definitions */
@@ -1285,7 +1293,7 @@ const MAP = {
     ,
     39: {
         name: "Dark Forest",
-        data: '{"width":"23","height":"21","depth":1,"map":"B䁢BAA2䁢AA3BB2AA5BB2AA3BABABAA4BABABAA2BABB2AA3BABB3ABB2AA2BABB4AA2BB2ABABB2AA7BB2AA4BAA8BAA5BABAA6BAA2BB3AA2BAA2BABB2ABABABABABAA2BB2AA4BABABABB3ABB7ABABAA2BB2ABB2ABB2AA2BAA2BABB6AA4BB2AA2BABB5ABB3ABB2ABB8ABB2AA3BAA2BAA3BB2AA2BAA3BAA4BB2ABB2AA5BB2AA3BB8ABABB2ABABAA3BB4AA5BAA2BB4ABB3ABB2ABB7AA2BB4AA3BB3ABB2AA2BB2AA2BAA2BAA2BB2ABB3AA2BAA2BB2AA2BB2AA3BAA3BAA2BB6ABAA2BB2AA4BABB7ABB2ABB2AA6BB2AA3BB3AA2BB7ABABABB3ABB4ABB2AA2BAA3BABB2䁢BB6ABB13A$BB15AA2BB4","extendedMap":"AA483$"}',
+        data: '{"width":"23","height":"21","depth":1,"map":"B䁢BAA2䁢AA3BB2AA5BB2AA3BABABAA4BABABAA2BABB2AA3BABB3ABB2AA2BABB4AA2BB2ABABB2AA7BB2AA4BAA8BAA5BABAA6BAA2BB3AA2BAA2BABB2ABABABABABAA2BB2AA4BABABABB3ABB7ABABAA2BB2ABB2ABB2AA2BAA2BABB6AA4BB2AA2BABB5ABB3ABB2ABB8ABB2AA3BAA2BAA3BB2AA2BAA3BAA4BB2ABB2AA5BB2AA3BB8ABABB2ABABAA3BB4AA5BAA2BB4ABB3ABB2ABB7AA2BB4AA3BB3ABB2AA2BB2AA2BAA2BAA2BB2ABB3AA2BAA2BB2AA2BB2AA3BAA3BAA2BB6ABAA2BB2AA4BABB7ABB2ABB2AA6BB2AA3BB3AA2BB7ABABABB3ABB4ABB2AA2BAA3BABB2䁢BB5䁢A$BB4ABB22AA2BB6","extendedMap":"AA483$"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1303,7 +1311,7 @@ const MAP = {
         skyPanorama: "",
         start: '[47,5]',
         decals: '[[70,5,"ClearClearingTable","crest"],[39,7,"BeerHubTable","crest"],[450,1,"CountyManorTable","crest"],[438,5,"FarmuosaTable","crest"],[251,3,"CastleCreepTable","crest"],[47,4,"Cobblestone_0824","texture"],[48,4,"Cobblestone_0824","texture"],[49,4,"Cobblestone_0824","texture"],[72,4,"Cobblestone_0824","texture"],[95,4,"Cobblestone_0824","texture"],[118,4,"Cobblestone_0824","texture"],[119,4,"Cobblestone_0824","texture"],[120,4,"Cobblestone_0824","texture"],[143,4,"Cobblestone_0824","texture"],[166,4,"Cobblestone_0824","texture"],[189,4,"Cobblestone_0824","texture"],[190,4,"Cobblestone_0824","texture"],[191,4,"Cobblestone_0824","texture"],[214,4,"Cobblestone_0824","texture"],[237,4,"Cobblestone_0824","texture"],[238,4,"Cobblestone_0824","texture"],[239,4,"Cobblestone_0824","texture"],[240,4,"Cobblestone_0824","texture"],[241,4,"Cobblestone_0824","texture"],[242,4,"Cobblestone_0824","texture"],[243,4,"Cobblestone_0824","texture"],[244,4,"Cobblestone_0824","texture"],[245,4,"Cobblestone_0824","texture"],[268,4,"Cobblestone_0824","texture"],[291,4,"Cobblestone_0824","texture"],[292,4,"Cobblestone_0824","texture"],[293,4,"Cobblestone_0824","texture"],[294,4,"Cobblestone_0824","texture"],[271,4,"Cobblestone_0824","texture"],[272,4,"Cobblestone_0824","texture"],[273,4,"Cobblestone_0824","texture"],[274,4,"Cobblestone_0824","texture"]]',
-        gates: '[[46,5,"39.1","37.4","Closed"],[414,5,"39.2","46.3","Closed"],[17,7,"39.3","49.1","Closed"],[472,1,"39.4","52.1","Closed"]]',
+        gates: '[[46,5,"39.1","37.4","Closed"],[414,5,"39.2","46.3","Closed"],[17,7,"39.3","49.1","Closed"],[472,1,"39.4","52.1","Closed"],[275,3,"39.5","54.1","Closed"]]',
         movables: '[[410,"BabyPython"]]',
     }
     ,
@@ -1654,6 +1662,56 @@ const MAP = {
         gates: '[[8,7,"53.1","53.2","Emerald"]]',
         entities: '[[280,1,"RoyalClerk"]]',
     }
+    ,
+    54: {
+        name: "Over the hills and far away",
+        data: '{"width":"17","height":"17","depth":1,"map":"B䁢AA2BAA3BAA4BAA8BAA8BABAA4BB2AA3BB2AA5BABAA7BAA3BABAA2BB2AA11BB5AA3BABB7ABABB4AA3BB2ABB5AA8BB2ABB15ABB2ABAA3BB2ABABB2AA2BB4ABB5AA3BB2ABB6ABB2AA5BB2ABB3AA2BAA3BB4ABB5ABABABB2ABAA6BB4ABB5ABABB4ABAA2BB5ABB4ABB12ABB13$AA2BB2","extendedMap":"AA289$"}',
+        dungeonAmbience: 0,
+        sg: 0,
+        maxSpawned: 6,
+        killCountdown: 6,
+        killsRequiredToStopSpawning: 24,
+        spawnDelay: 12999,
+        wall: "RollingHills2",
+        floor: "Grass17",
+        ceil: "DarkSky05",
+        frontPanorama: "",
+        leftPanorama: "",
+        rightPanorama: "",
+        backPanorama: "",
+        bottomPanorama: "",
+        skyPanorama: "",
+        start: '[252,5]',
+        decals: '[[239,4,"CobblestonePavement","texture"],[240,4,"CobblestonePavement","texture"],[241,4,"CobblestonePavement","texture"],[242,4,"CobblestonePavement","texture"],[243,4,"CobblestonePavement","texture"],[244,4,"CobblestonePavement","texture"],[245,4,"CobblestonePavement","texture"],[246,4,"CobblestonePavement","texture"],[247,4,"CobblestonePavement","texture"],[248,4,"CobblestonePavement","texture"],[249,4,"CobblestonePavement","texture"],[250,4,"CobblestonePavement","texture"],[251,4,"CobblestonePavement","texture"],[252,4,"CobblestonePavement","texture"],[253,4,"CobblestonePavement","texture"],[24,7,"RestAndRantTAble","crest"],[236,3,"CastleCreepTable","crest"],[256,5,"DarkForestTable","crest"]]',
+        gates: '[[238,5,"54.1","39.5","Closed"],[8,7,"54.2","55.1","Closed"],[254,3,"54.3","57.1","Closed"]]',
+    }
+    ,
+    55: {
+        name: "Inn Front",
+        data: '{"width":"17","height":"17","depth":5,"map":"ÁBB4ABB4ABB2AA50BAA10$BB3ABB3ABAA17BB2ABAA3BAA2BAA55ÁÁ3AA29BABB4AA25BB10䁢A䁢ABABABB2AA8BB14AA2BB4ABB3AA2BB2AA9ÁÁ48BB18ÁÁ4BB30ÁÁ4BB59ÁÁ3BB49ÁÁ4BB4ÁÁ4AA2ÁÁ285BB3ÁÁ13AA2ÁÁ24AÁÁ42BB2ÁÁ19BÁÁ17BB3ÁÁ363BB42ÁÁ4BB4ÁÁ22BB4ÁÁ4BB4ÁÁ5BÁAÁÁ50BB5","extendedMap":"ᡎ⡎⡎3AA537ᡅ⡎AA54ࡐA࡛AA118ࡐࡐ2AA69ࡆAA141ᡅAA32⡆AA96ࡎࡎ4A㡎㡎4AA103ᡅAA46࡛⡎AA24ࡎ㡎AA6࡛AA6࡛AA117⡐⡐3AA30࡛࡛8AA21ᡎᡎ3$ᡎ"}',
+        dungeonAmbience: 1,
+        sg: 0,
+        maxSpawned: 6,
+        killCountdown: 6,
+        killsRequiredToStopSpawning: 24,
+        spawnDelay: 12999,
+        wall: "PebbleWall1",
+        floor: "GrassMeadow101",
+        ceil: "BoulderWall1",
+        frontPanorama: "",
+        leftPanorama: "PubWall2",
+        rightPanorama: "RollingHillPanorama",
+        backPanorama: "",
+        bottomPanorama: "",
+        skyPanorama: "DarkSky2",
+        start: '[263,1]',
+        decals: '[[25,4,"BloodMarbleFloorWall_SDXL_013","texture"],[42,4,"BloodMarbleFloorWall_SDXL_013","texture"],[59,4,"BloodMarbleFloorWall_SDXL_013","texture"],[76,4,"BloodMarbleFloorWall_SDXL_013","texture"],[93,4,"BloodMarbleFloorWall_SDXL_013","texture"],[110,4,"BloodMarbleFloorWall_SDXL_013","texture"],[127,4,"BloodMarbleFloorWall_SDXL_013","texture"],[144,4,"BloodMarbleFloorWall_SDXL_013","texture"],[161,4,"BloodMarbleFloorWall_SDXL_013","texture"],[178,4,"BloodMarbleFloorWall_SDXL_013","texture"],[195,4,"BloodMarbleFloorWall_SDXL_013","texture"],[212,4,"BloodMarbleFloorWall_SDXL_013","texture"],[229,4,"BloodMarbleFloorWall_SDXL_013","texture"],[246,4,"BloodMarbleFloorWall_SDXL_013","texture"],[263,4,"BloodMarbleFloorWall_SDXL_013","texture"],[26,7,"RestAndRantTavernPlaque","crest"]]',
+        gates: '[[280,1,"55.1","54.2","Closed"],[8,7,"55.2","56.1","Closed"]]',
+    }
+    ,
+    56: {}
+    ,
+    57: {}
     ,
 
 };

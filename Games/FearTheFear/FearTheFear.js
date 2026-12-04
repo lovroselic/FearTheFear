@@ -132,7 +132,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 34;
+    GAME.level = 55;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -279,7 +279,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.12",
+    VERSION: "0.20.13",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

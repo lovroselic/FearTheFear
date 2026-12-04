@@ -136,6 +136,8 @@ LoadTextures = [
     { srcName: "Panorama/PubWall1.webp", name: "PubWall1" },
     { srcName: "Panorama/PubWall2.webp", name: "PubWall2" },
     { srcName: "Panorama/ManorPanorama.webp", name: "ManorPanorama" },
+    { srcName: "Panorama/RollingHillPanorama.webp", name: "RollingHillPanorama" },
+    { srcName: "Panorama/CastleCreepEntrance.webp", name: "CastleCreepEntrance" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -151,7 +153,11 @@ LoadTextures = [
     { srcName: "Wall/IceTexture.webp", name: "IceTexture" },
 
     //wall, floor, ceiling
+    { srcName: "Wall/DarkCastleWall1.webp", name: "DarkCastleWall1" },
+    { srcName: "Wall/DarkCastleWall2.webp", name: "DarkCastleWall2" },
+    { srcName: "Wall/CobblestonePavement.webp", name: "CobblestonePavement" },
     { srcName: "Wall/RollingHills1.webp", name: "RollingHills1" },
+    { srcName: "Wall/RollingHills2.webp", name: "RollingHills2" },
     { srcName: "Wall/ColdWater1.webp", name: "ColdWater1" },
     { srcName: "Wall/ColdWater2.webp", name: "ColdWater2" },
     { srcName: "Wall/SnowyAlpineRockTexture.webp", name: "SnowyAlpineRockTexture" },
@@ -2661,6 +2667,7 @@ LoadSprites = [
 
 
     //directions, signs, trophys
+    { srcName: "ObjDecals/RestAndRantTavernPlaque.webp", name: "RestAndRantTavernPlaque" },
     { srcName: "ObjDecals/DarkForestTable.webp", name: "DarkForestTable" },
     { srcName: "ObjDecals/JungleTablr.webp", name: "JungleTablr" },
     { srcName: "ObjDecals/CemaTarry.webp", name: "CemaTarry" },
