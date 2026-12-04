@@ -55,7 +55,7 @@ DEBUG.checkPoint = function () {
     Scrollshop:
            
     Shrines (1999g, dungeon 35):
-                DONE level1, 1999 all five
+                    DONE level1, 1999 all five
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -65,7 +65,7 @@ DEBUG.checkPoint = function () {
     SilverCoin
 
     Entities:
-        RoyalClerk (in County manor proof that you are Princess) wants JeweledCrown, PhotoID, RoyalDecree, BrownLeatherBoots  gives GoldKey
+                    DONE RoyalClerk (in County manor proof that you are Princess) wants "JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"  gives GoldKey
                     DONE EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
                     DONE RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
                     DONE Huntress wants WolfHead, RexHead, DeadlyCock gives BrownLeatherBoots
@@ -73,10 +73,9 @@ DEBUG.checkPoint = function () {
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
                     DONE Zmija wants "BabyCobra", "BabyPython", "BabyViper", gives KeyMouldBlueprint
                     DONE Mouldy wants "KeyMouldBlueprint", "IronOre", "IronOre" gives KeyMould
-
-Crowny wants "GoldBar", "UraniumBar",  "Diamond", "Amethyst", "Sapphire" gives JeweledCrown
-Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoID
-PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
+                    DONE Crowny wants "GoldBar", "UraniumBar",  "Diamond", "Amethyst", "Sapphire" gives JeweledCrown
+                    DONE Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoId
+                    DONE PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
                     DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
 
     essenttial scrolls: 
@@ -93,9 +92,12 @@ PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
     "LittlePiggy"
     "IronOre", 
     "IronOre"
-    JeweledCrown
-    PhotoID
-    "PrincessPhoto", "Scroll", "Quill", "Ink"
+                DONE JeweledCrown Crowny (34)
+                DONE PhotoId Forgeress (50)
+                DONE "PrincessPhoto", (53)
+    "Scroll", 
+    "Quill", 
+    "Ink"
     Royaldecree
                 DONE IronOre, (43)
                 DONE IronOre (43)
@@ -121,15 +123,16 @@ PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
     keys:
                 DONE Red: RedLockMistress
                 DONE Emerald: EmeraldLockMistress (34)
-    PinkKey: Farmuosa (47)
-    Gold: RoyalClerk
+                DONE PinkKey: Farmuosa (47)
+    Green
+                DONE Gold: RoyalClerk (53)
 
 
      */
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 49;
+    GAME.level = 34;
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -178,9 +181,13 @@ PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
     TITLE.scrolls();
 
     let invItems = [
+        //"JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots",
+        //"EmptyPainting", "PaintBrush", "Palette",
+        //"PhotoId",
+        //"Cabbage", "Carrot", "Potato", 
         //"BabySheep", "Chicken", "LittlePiggy",
-        "PrincessPhoto", "Scroll", "Quill", "Ink",
-        "Diamond", "Amethyst", "Sapphire","GoldBar", "UraniumBar",
+        //"PrincessPhoto", "Scroll", "Quill", "Ink",
+        "Diamond", "Amethyst", "Sapphire", "GoldBar", "UraniumBar",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
         //"BabyCobra", "BabyPython", "BabyViper",
@@ -193,6 +200,7 @@ PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
     }
 
     let keys = [
+        "Green","Emerald",
         //"Pink",
         //"Orange", "Cyan", "Purple",
     ];
@@ -271,7 +279,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.11",
+    VERSION: "0.20.12",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

@@ -207,6 +207,14 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    BlondeChickDeadlyCock: {
+        name: "BlondeChickDeadlyCock",
+        sprite: "BlondeChickDeadlyCock",
+        category: 'crest',
+        voice: "FemaleHigh4",
+        text: `Your only way out is to defeat the Deadly Cock and take its key. 'Lost a fight with poultry' would make a dreadful royal epitaph.`,
+        interactionCategory: "oracle",
+    },
     SexyRexy: {
         name: "SexyRexy",
         sprite: "SexyRexy",
@@ -3585,7 +3593,7 @@ const INTERACTION_ITEM = {
         name: "PhotoId",
         category: "interaction_item",
         inventorySprite: "PhotoId",
-        text: "My ID. I was still a blonde.",
+        text: "My ID. Stating I am the Princess. But I knew that already.",
     },
     KeyMouldBlueprint: {
         name: "KeyMouldBlueprint",
@@ -6063,6 +6071,59 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Crowny: {
+        name: "Crowny",
+        sprite: "Crowny",
+        category: 'crest',
+        voice: "FemaleHigh4",
+        wants: ["GoldBar", "UraniumBar", "Diamond", "Amethyst", "Sapphire"],
+        gives: "JeweledCrown",
+        text: {
+            intro: `A Princess needs a crown. I make crowns. A match made in heaven. Bring gold, uranium and suitably extravagant gems. Your reign deserves a little nuclear prestige.`,
+            progress: `Still short of materials, Princess. Fetch the rest. Your royal magnificence is currently below critical mass.`,
+            conclusion: `Here's your jewelled crown, Princess. You positively radiate authority. If your subjects keep their distance, assume it's respect.`,
+        },
+    },
+    RoyalClerk: {
+        name: "RoyalClerk",
+        sprite: "RoyalClerk",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        wants: ["JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"],
+        gives: "GoldKey",
+        text: {
+            intro: `Only the Princess may enter Castle Creep. Knowing you're her is a personal opinion. 
+        Bring photo ID, a royal decree, a jewelled crown and those signature boots. We take paperwork and footwear equally seriously.`,
+            progress: `The evidence is still incomplete, dear. Fetch the rest. Royal indignation is impressive, but it isn't an accepted form of identification.`,
+            conclusion: `Identity confirmed, Your Highness. Here's the gold key to Castle Creep. You may now enter your own castle. How fortunate you turned out to be you.`,
+        },
+    },
+    PhotoPainter: {
+        name: "PhotoPainter",
+        sprite: "PhotoPainter",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["EmptyPainting", "PaintBrush", "Palette"],
+        gives: "PrincessPhoto",
+        text: {
+            intro: `My portraits pass for photographs, Princess. My talent is limitless. My supplies, less so. Fetch me a blank canvas, a brush and a palette. Genius needs an assistant.`,
+            progress: `Still short of supplies, Princess. Fetch the rest. Art demands sacrifice. Today, it demands another walk.`,
+            conclusion: `Here's your portrait, Princess. As good as any photograph. I even captured the exact moment you decided this was taking too long.`,
+        },
+    },
+    Forgeress: {
+        name: "Forgeress",
+        sprite: "Forgeress",
+        category: 'crest',
+        voice: "FemaleVeryHigh5",
+        wants: ["PrincessPhoto", "Scroll", "Quill", "Ink"],
+        gives: "PhotoId",
+        text: {
+            intro: `You won't get far without ID, Princess. A title and an offended expression won't do. Bring me your photo, a scroll, a quill and ink. I'll make you officially convincing.`,
+            progress: `The supplies are still incomplete, Princess. Fetch the rest. Even dishonest paperwork has standards.`,
+            conclusion: `Here's your photo ID, Princess. A flawless forgery confirming you're actually yourself. The authorities do make honesty complicated.`,
+        },
+    },
     Farmuosa: {
         name: "Farmuosa",
         sprite: "Farmuosa",

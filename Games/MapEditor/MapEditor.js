@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.27.6",
+    VERSION: "0.27.7",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -1070,6 +1070,16 @@ const GAME = {
 
             if (event.ctrlKey) {
                 switch (event.key) {
+                    case '+':
+                        event.preventDefault();
+                        GAME.floor = Math.min(++GAME.floor, $MAP.depth - 1);
+                        GAME.setFloor(GAME.floor);
+                        break;
+                    case "-":
+                        event.preventDefault();
+                        GAME.floor = Math.max(--GAME.floor, 0);
+                        GAME.setFloor(GAME.floor);
+                        break;
                     case 'h':
                         event.preventDefault();
                         $('#hole').prop('checked', true);
@@ -2605,6 +2615,10 @@ skyPanorama: "${$("#skyPanorama")[0].value}",
         GAME.render();
         GAME.updateTextures();
         console.info("IMPORT $MAP.map", $MAP.map);
+    },
+    setFloor(floor) {
+        console.warn("setFloor", floor);
+        $("#floors").val(floor).trigger("change");
     },
     changeFloor() {
         GAME.floor = parseInt($("#floors")[0].value, 10);

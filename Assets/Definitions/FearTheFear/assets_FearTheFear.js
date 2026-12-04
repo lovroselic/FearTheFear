@@ -135,6 +135,7 @@ LoadTextures = [
     { srcName: "Panorama/Farm3.webp", name: "Farm3" },
     { srcName: "Panorama/PubWall1.webp", name: "PubWall1" },
     { srcName: "Panorama/PubWall2.webp", name: "PubWall2" },
+    { srcName: "Panorama/ManorPanorama.webp", name: "ManorPanorama" },
 
     //sky, bottom
     { srcName: "Sky/Sky_204.webp", name: "Sky_204" },
@@ -1603,6 +1604,8 @@ LoadSprites = [
     { srcName: "EntityPictures/Crowny.webp", name: "Crowny" },
     { srcName: "EntityPictures/Farmuosa.webp", name: "Farmuosa" },
     { srcName: "EntityPictures/Forgeress.webp", name: "Forgeress" },
+    { srcName: "EntityPictures/BlondeChickDeadlyCock.webp", name: "BlondeChickDeadlyCock" },
+    { srcName: "EntityPictures/PhotoPainter.webp", name: "PhotoPainter" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1840,7 +1843,7 @@ LoadSprites = [
     { srcName: "Keys/BlueKey2.webp", name: "BlueKey" },
     { srcName: "Keys/EmeraldKey2.webp", name: "EmeraldKey" },
     { srcName: "Keys/GoldKey2.webp", name: "GoldKey" },
-    { srcName: "Keys/GreenKey2.webp", name: "GreenKey" },
+    { srcName: "Keys/GreenKey3.webp", name: "GreenKey" },
     { srcName: "Keys/PearlKey2.webp", name: "PearlKey" },
     { srcName: "Keys/PurpleKey2.webp", name: "PurpleKey" },
     { srcName: "Keys/RedKey2.webp", name: "RedKey" },
@@ -2693,6 +2696,7 @@ LoadSprites = [
     { srcName: "ObjDecals/SexyRexyTable.webp", name: "SexyRexyTable" },
     { srcName: "ObjDecals/BeerHubHome1.webp", name: "BeerHubHome1" },
     { srcName: "ObjDecals/BeerHubHome2.webp", name: "BeerHubHome2" },
+    { srcName: "ObjDecals/CountyManor.webp", name: "CountyManor" },
 
     //objdecals
     { srcName: "ObjDecals/Tree_1003.webp", name: "Tree_1003" },
