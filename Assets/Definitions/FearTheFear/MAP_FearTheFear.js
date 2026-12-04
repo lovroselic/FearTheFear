@@ -1709,9 +1709,52 @@ const MAP = {
         gates: '[[280,1,"55.1","54.2","Closed"],[8,7,"55.2","56.1","Closed"]]',
     }
     ,
-    56: {}
+    56: {
+        name: "Rest And Rant",
+        data: '{"width":"19","height":"19","depth":5,"map":"BB14AA130BAA28BB83AA12BB20ABB18ABB84Á$ÁÁ3BB153䁢BB204ABB55ÁÁ48BB270ÁÁ624BB53","extendedMap":"AA1805$"}',
+        dungeonAmbience: 1,
+        sg: 0,
+        maxSpawned: 6,
+        killCountdown: 6,
+        killsRequiredToStopSpawning: 24,
+        spawnDelay: 12999,
+        wall: "DarkBricks110",
+        floor: "Wood_743",
+        ceil: "RockWall_SDXL_006",
+        frontPanorama: "",
+        leftPanorama: "",
+        rightPanorama: "",
+        backPanorama: "",
+        bottomPanorama: "",
+        skyPanorama: "",
+        start: '[332,1]',
+        gates: '[[351,1,"56.1","55.2","Closed"]]',
+    }
     ,
-    57: {}
+    57: {
+        name: "Castle Creep Main Gate",
+        data: '{"width":"17","height":"17","depth":5,"map":"ÁBAA8BAA54BAA25BAA22BAA3B䁢AA81BABAA17$AA2BÁÁ2ABAA3䁢ABB47ABABB3AA2ÁÁ8BB12ÁÁ4BB4ÁÁ4BB192ABÁÁ6AÁÁ17BB3ÁÁ10BB4ÁÁ4BB4ÁÁ323AÁÁ36BÁÁ143AÁÁ372BB4A","extendedMap":"㡎ࡎࡎ3AA456ࡎAA3࡛AA85ᡎࡎAA231⡎AA287ᡎᡎ5A࡛A࡛࡛2ࡎ㡎AA5⡎A⡎⡎4AA329࡛࡛2AA4㡎㡎4$AA12"}',
+        dungeonAmbience: 1,
+        sg: 0,
+        maxSpawned: 6,
+        killCountdown: 6,
+        killsRequiredToStopSpawning: 24,
+        spawnDelay: 12999,
+        wall: "DarkCastleWall2",
+        floor: "CobblestonePavement",
+        ceil: "RedMArbleFloor2",
+        frontPanorama: "RollingHillPanorama",
+        leftPanorama: "",
+        rightPanorama: "",
+        backPanorama: "CastleCreepEntrance",
+        bottomPanorama: "",
+        skyPanorama: "DarkSky2",
+        start: '[137,5]',
+        decals: '[[97,3,"KnightStatue13","crest"],[199,3,"KnightStatue14","crest"],[169,3,"OrnateCastleCreepPrincessDecal","crest"]]',
+        gates: '[[136,5,"57.1","54.3","Closed"],[152,3,"57.2","58.1","Gold"]]',
+    }
+    ,
+    58: {}
     ,
 
 };

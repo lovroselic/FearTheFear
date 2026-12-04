@@ -2667,6 +2667,7 @@ LoadSprites = [
 
 
     //directions, signs, trophys
+    { srcName: "ObjDecals/OrnateCastleCreepPrincessDecal.webp", name: "OrnateCastleCreepPrincessDecal" },
     { srcName: "ObjDecals/RestAndRantTavernPlaque.webp", name: "RestAndRantTavernPlaque" },
     { srcName: "ObjDecals/DarkForestTable.webp", name: "DarkForestTable" },
     { srcName: "ObjDecals/JungleTablr.webp", name: "JungleTablr" },

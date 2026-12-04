@@ -77,6 +77,10 @@ DEBUG.checkPoint = function () {
                     DONE Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoId
                     DONE PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
                     DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
+    FashionQueen ... gives Royaldecree (of fetish fashion competence)
+    Apple$$ wants Apple, ... gives AppleJuice
+    Orange$$ wants Orange, ... gives OrangeJuice
+    Baremaiden wants AppleJuice, OrangeJuice, Gin
 
     essenttial scrolls: 
            
@@ -132,7 +136,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 55;
+    GAME.level = 56; //56
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -187,7 +191,7 @@ DEBUG.checkPoint = function () {
         //"Cabbage", "Carrot", "Potato", 
         //"BabySheep", "Chicken", "LittlePiggy",
         //"PrincessPhoto", "Scroll", "Quill", "Ink",
-        "Diamond", "Amethyst", "Sapphire", "GoldBar", "UraniumBar",
+        //"Diamond", "Amethyst", "Sapphire", "GoldBar", "UraniumBar",
         "CopperCoin", "SilverCoin", "GoldCoin",
         "CopperCoin", "SilverCoin", "GoldCoin",
         //"BabyCobra", "BabyPython", "BabyViper",
@@ -200,7 +204,7 @@ DEBUG.checkPoint = function () {
     }
 
     let keys = [
-        "Green","Emerald",
+        "Green","Emerald","Gold",
         //"Pink",
         //"Orange", "Cyan", "Purple",
     ];
@@ -279,7 +283,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.13",
+    VERSION: "0.20.14",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
