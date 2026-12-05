@@ -11,7 +11,7 @@ const MAP_TOOLS = {
     CSS: "color: #F9A",
     properties: ['start', 'decals', 'lights', 'gates', 'keys', 'monsters', 'scrolls', 'potions', 'gold', 'skills', 'containers',
         'shrines', 'doors', 'triggers', 'entities', 'objects', 'traps', 'oracles', 'movables', 'trainers', 'interactors', 'lairs',
-        'fires', 'carriers', "items"],
+        'fires', 'carriers', "items", "static_objects"],
     lists: ['monsterList'],
     INI: {
         FOG: true, //true

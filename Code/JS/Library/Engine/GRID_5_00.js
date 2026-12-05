@@ -16,6 +16,186 @@ known bugs:
 
 */
 
+/** *****************************************************
+ * 
+ * map dicts 
+ * keep this at beginning! it needs to be initialized first
+ * 
+ ********************************************************
+ */
+
+const MAPDICT = {
+    EMPTY: 0,                               //0
+    WALL: 2 ** 0,                           //1
+    ROOM: 2 ** 1,                           //2
+    DOOR: 2 ** 2,                           //4 - inner door!
+
+    //original - for random maps
+    VACANT_PLACEHOLDER1: 2 ** 3,            //8
+    BLOCKWALL: 2 ** 4,                      //16 - wall that is removable
+    STAIR: 2 ** 5,                          //32 - ladders now excluded!
+    SHRINE: 2 ** 6,                         //64
+
+    //alternative1 - RUN specific
+    TRAP_DOOR: 2 ** 3,                      //8
+    VACANT_PLACEHOLDER3: 2 ** 5,            //32
+    DEAD_END: 2 ** 6,                       //64
+
+    //alternative2 - CCC generation
+    GATE: 2 ** 5,                           //32 - STAIR alias -> route to another dungeon
+    HOLE: 2 ** 7,                           //128
+
+    //aliases
+    MASK: 2 ** 3,                           //8 - use this in the future
+    WARP: 2 ** 5,                           //32 - STAIR alias -> route to another part of the dungeon
+    GOAL: 2 ** 14,                          //16384 alias RESERVED
+
+    //16 bit extension
+    PILLAR: 2 ** 3,                         // DISCONTINUED, USE SHAPE !   8 - clashes with MASK, but i don't use masks in 3D
+    WALL2: 2 ** 8,
+    WALL4: 2 ** 9,
+    WALL6: 2 ** 10,
+    WALL8: 2 ** 11,
+
+    // 3d dungeons
+    LADDER: 2 ** 12,                        // 4096
+    UNUSED2: 2 ** 13,                       // 8192 - alias START_POSITION
+
+    //special
+    FOG: 2 ** 15,                            // 32768 - fog,water should remain largest!
+    WATER: 2 ** 15,                          // 32768 - fog,water should remain largest!
+    RESERVED: 2 ** 14,                       // 16384 - keep unused to avoid overflow, this is only used in procedural dungeons
+    START_POSITION: 2 ** 13,                 // 8192 - used in procedural dungeon generation
+};
+
+const EXT_MAPDICT = {
+    // Bits 0–9: shape index, 1–1023; 2**10 - 1
+    SHAPE_MASK: 0b0000001111111111, //1023
+    WEDGE: 1,
+    BALCONY: 2,
+    CRENNEL: 3,
+    ARCH: 4,
+    HALFARCH: 5,
+    GRILLE: 6,
+    ROUNDBOUND: 7,
+    PILLAR3: 8,
+    EXTRUDEDWEDGE: 9,
+    BIGARCH: 10,
+    CORNERWEDGE: 11,
+    TIT: 12,
+    ROUNDWEDGE: 13,
+    TOPHORIZONTALWEDGE: 14,
+    HALFROOF: 15,
+    ROUNDBOUNDCORNER: 16,
+    TOPDOORWEDGE: 17,
+    TOPDOOR2: 18,
+    CLIMBWALL: 19,
+    PYRAMID: 20,
+    PILLAR: 21,
+    ROOFWEDGE: 22,
+    ROOFTOP: 23,
+    BOTTOMHALFROOFWEDGE: 24,
+    TOPHALFROOFWEDGE: 25,
+    TINYTOP: 26,
+
+    //static objects map
+    TABLE: 1,
+
+    //flags
+    STATIC_OBJECT: 2 ** 10,         // 1024 1 STATIC_OBJECT used, 0 not used
+    USED: 2 ** 11,                  // 2048, 0 EGA not used, 1 EGA used
+    YAW_SHIFT: 12,
+    YAW_MASK: 0b0011000000000000,
+    YAW_MASK1: 2 ** 12,             // 4096,  0, +0°, 1: +90°
+    YAW_MASK2: 2 ** 13,             // 8192,  0, +0°, +180°
+    FLIP_SHIFT: 14,
+    FLIP_MASK: 0b0100000000000000,
+    FLIP: 2 ** 14,                  // 16384: 0, floor, 1 ceiling
+
+    BLOCKED15: 2 ** 15,             // 32768 - keep unset for safe serialization
+    getShapeIndex(val) {
+        return val & this.SHAPE_MASK;
+    },
+    yawToAngle(yaw) {
+        let angle = yaw & this.YAW_MASK;
+        angle >>>= this.YAW_SHIFT;
+        return angle * 90;
+    },
+    angleToYaw(angle) {
+        let yaw = (angle / 90) & 0b11;
+        yaw <<= this.YAW_SHIFT;
+        return yaw;
+    },
+    toFlip(flip) {
+        return (flip & 1) << this.FLIP_SHIFT;
+    },
+    getFlip(value) {
+        let flip = value & this.FLIP_MASK;
+        flip >>>= this.FLIP_SHIFT;
+        return flip;
+    },
+    set(shapeIndex, angle, flip = 0) {
+        shapeIndex &= this.SHAPE_MASK;
+        let value = shapeIndex | this.angleToYaw(angle);
+        value |= this.toFlip(flip);
+        value |= this.USED;
+        return value;
+    },
+    setStaticObject(objectIndex, angle, flip = 0) {
+        return this.set(objectIndex, angle, flip) | this.STATIC_OBJECT;
+    },
+    getAll(value) {
+        return {
+            used: this.isUsed(value),
+            shapeIndex: this.getShapeIndex(value),
+            angle: this.yawToAngle(value),
+            flip: this.getFlip(value),
+            isStaticObject: this.isStaticObject(value),
+        };
+    },
+    isUsed(value) {
+        return (value & this.USED) !== 0;
+    },
+    isStaticObject(value) {
+        return (value & this.STATIC_OBJECT) !== 0;
+    }
+};
+
+const EXT_TO_SHAPE = {
+    [EXT_MAPDICT.WEDGE]: "WEDGE",
+    [EXT_MAPDICT.BALCONY]: "BALCONY",
+    [EXT_MAPDICT.CRENNEL]: "CRENNEL",
+    [EXT_MAPDICT.ARCH]: "ARCH",
+    [EXT_MAPDICT.HALFARCH]: "HALFARCH",
+    [EXT_MAPDICT.GRILLE]: "GRILLE",
+    [EXT_MAPDICT.ROUNDBOUND]: "ROUNDBOUND",
+    [EXT_MAPDICT.PILLAR3]: "PILLAR3",
+    [EXT_MAPDICT.EXTRUDEDWEDGE]: "EXTRUDEDWEDGE",
+    [EXT_MAPDICT.BIGARCH]: "BIGARCH",
+    [EXT_MAPDICT.CORNERWEDGE]: "CORNERWEDGE",
+    [EXT_MAPDICT.TIT]: "TIT",
+    [EXT_MAPDICT.ROUNDWEDGE]: "ROUNDWEDGE",
+    [EXT_MAPDICT.TOPHORIZONTALWEDGE]: "TOPHORIZONTALWEDGE",
+    [EXT_MAPDICT.HALFROOF]: "HALFROOF",
+    [EXT_MAPDICT.ROUNDBOUNDCORNER]: "ROUNDBOUNDCORNER",
+    [EXT_MAPDICT.TOPDOORWEDGE]: "TOPDOORWEDGE",
+    [EXT_MAPDICT.TOPDOOR2]: "TOPDOOR2",
+    [EXT_MAPDICT.CLIMBWALL]: "CLIMBWALL",
+    [EXT_MAPDICT.PYRAMID]: "PYRAMID",
+    [EXT_MAPDICT.PILLAR]: "PILLAR",
+    [EXT_MAPDICT.ROOFWEDGE]: "ROOFWEDGE",
+    [EXT_MAPDICT.ROOFTOP]: "ROOFTOP",
+    [EXT_MAPDICT.BOTTOMHALFROOFWEDGE]: "BOTTOMHALFROOFWEDGE",
+    [EXT_MAPDICT.TOPHALFROOFWEDGE]: "TOPHALFROOFWEDGE",
+    [EXT_MAPDICT.TINYTOP]: "TINYTOP",
+};
+
+const EXT_TO_STATIC_OBJECT = {
+    [EXT_MAPDICT.TABLE]: "TABLE",
+};
+
+/****************************************************** */
+
 const GRID = {
     VERSION: "5.00",
     CSS: "color: #0AA",
@@ -1031,165 +1211,6 @@ class NodeQ {
         if (!included) this.list.push(node);
     }
 }
-
-const MAPDICT = {
-    EMPTY: 0,                               //0
-    WALL: 2 ** 0,                           //1
-    ROOM: 2 ** 1,                           //2
-    DOOR: 2 ** 2,                           //4 - inner door!
-
-    //original - for random maps
-    VACANT_PLACEHOLDER1: 2 ** 3,            //8
-    BLOCKWALL: 2 ** 4,                      //16 - wall that is removable
-    STAIR: 2 ** 5,                          //32 - ladders now excluded!
-    SHRINE: 2 ** 6,                         //64
-
-    //alternative1 - RUN specific
-    TRAP_DOOR: 2 ** 3,                      //8
-    VACANT_PLACEHOLDER3: 2 ** 5,            //32
-    DEAD_END: 2 ** 6,                       //64
-
-    //alternative2 - CCC generation
-    GATE: 2 ** 5,                           //32 - STAIR alias -> route to another dungeon
-    HOLE: 2 ** 7,                           //128
-
-    //aliases
-    MASK: 2 ** 3,                           //8 - use this in the future
-    WARP: 2 ** 5,                           //32 - STAIR alias -> route to another part of the dungeon
-    GOAL: 2 ** 14,                          //16384 alias RESERVED
-
-    //16 bit extension
-    PILLAR: 2 ** 3,                         // DISCONTINUED, USE SHAPE !   8 - clashes with MASK, but i don't use masks in 3D
-    WALL2: 2 ** 8,
-    WALL4: 2 ** 9,
-    WALL6: 2 ** 10,
-    WALL8: 2 ** 11,
-
-    // 3d dungeons
-    LADDER: 2 ** 12,                        // 4096
-    UNUSED2: 2 ** 13,                       // 8192 - alias START_POSITION
-
-    //special
-    FOG: 2 ** 15,                            // 32768 - fog,water should remain largest!
-    WATER: 2 ** 15,                          // 32768 - fog,water should remain largest!
-    RESERVED: 2 ** 14,                       // 16384 - keep unused to avoid overflow, this is only used in procedural dungeons
-    START_POSITION: 2 ** 13,                 // 8192 - used in procedural dungeon generation
-};
-
-const EXT_MAPDICT = {
-    // Bits 0–7: shape index, 1–255; 2**8 - 1
-    SHAPE_MASK: 0b0000000011111111, //255
-    WEDGE: 1,
-    BALCONY: 2,
-    CRENNEL: 3,
-    ARCH: 4,
-    HALFARCH: 5,
-    GRILLE: 6,
-    ROUNDBOUND: 7,
-    PILLAR3: 8,
-    EXTRUDEDWEDGE: 9,
-    BIGARCH: 10,
-    CORNERWEDGE: 11,
-    TIT: 12,
-    ROUNDWEDGE: 13,
-    TOPHORIZONTALWEDGE: 14,
-    HALFROOF: 15,
-    ROUNDBOUNDCORNER: 16,
-    TOPDOORWEDGE: 17,
-    TOPDOOR2: 18,
-    CLIMBWALL: 19,
-    PYRAMID: 20,
-    PILLAR: 21,
-    ROOFWEDGE: 22,
-    ROOFTOP: 23,
-    BOTTOMHALFROOFWEDGE: 24,
-    TOPHALFROOFWEDGE: 25,
-    TINYTOP: 26,
-
-    // unused
-    UNUSED8: 2 ** 8,                // 256
-    UNUSED9: 2 ** 9,                // 512
-    UNUSED10: 2 ** 10,              // 1024
-
-    USED: 2 ** 11,                  // 2048, 0 EGA not used, 1 EGA used
-    YAW_SHIFT: 12,
-    YAW_MASK: 0b0011000000000000,
-    YAW_MASK1: 2 ** 12,             // 4096,  0, +0°, 1: +90°
-    YAW_MASK2: 2 ** 13,             // 8192,  0, +0°, +180°
-    FLIP_SHIFT: 14,
-    FLIP_MASK: 0b0100000000000000,
-    FLIP: 2 ** 14,                  // 16384: 0, floor, 1 ceiling
-
-    BLOCKED15: 2 ** 15,             // 32768 - keep unset for safe serialization
-    getShapeIndex(val) {
-        return val & this.SHAPE_MASK;
-    },
-    yawToAngle(yaw) {
-        let angle = yaw & this.YAW_MASK;
-        angle >>>= this.YAW_SHIFT;
-        return angle * 90;
-    },
-    angleToYaw(angle) {
-        let yaw = (angle / 90) & 0b11;
-        yaw <<= this.YAW_SHIFT;
-        return yaw;
-    },
-    toFlip(flip) {
-        return (flip & 1) << this.FLIP_SHIFT;
-    },
-    getFlip(value) {
-        let flip = value & this.FLIP_MASK;
-        flip >>>= this.FLIP_SHIFT;
-        return flip;
-    },
-    set(shapeIndex, angle, flip = 0) {
-        shapeIndex &= this.SHAPE_MASK;
-        let value = shapeIndex | this.angleToYaw(angle);
-        value |= this.toFlip(flip);
-        value |= this.USED;
-        return value;
-    },
-    getAll(value) {
-        return {
-            used: this.isUsed(value),
-            shapeIndex: this.getShapeIndex(value),
-            angle: this.yawToAngle(value),
-            flip: this.getFlip(value)
-        };
-    },
-    isUsed(value) {
-        return (value & this.USED) !== 0;
-    },
-};
-
-const EXT_TO_SHAPE = {
-    1: "WEDGE",
-    2: "BALCONY",
-    3: "CRENNEL",
-    4: "ARCH",
-    5: "HALFARCH",
-    6: "GRILLE",
-    7: "ROUNDBOUND",
-    8: "PILLAR3",
-    9: "EXTRUDEDWEDGE",
-    10: "BIGARCH",
-    11: "CORNERWEDGE",
-    12: "TIT",
-    13: "ROUNDWEDGE",
-    14: "TOPHORIZONTALWEDGE",
-    15: "HALFROOF",
-    16: "ROUNDBOUNDCORNER",
-    17: "TOPDOORWEDGE",
-    18: "TOPDOOR2",
-    19: "CLIMBWALL",
-    20: "PYRAMID",
-    21: "PILLAR",
-    22: "ROOFWEDGE",
-    23: "ROOFTOP",
-    24: "BOTTOMHALFROOFWEDGE",
-    25: "TOPHALFROOFWEDGE",
-    26: "TINYTOP",
-};
 
 const WallSizeToHeight = (value) => {
     return (Math.log2(value) - 7) * 2;
@@ -2751,6 +2772,10 @@ class ExtendedGridArray3D extends GridArray3D {
         const value = EXT_MAPDICT.set(shapeIndex, angle, flip);
         this.extendedMap[index] = value;
     }
+    eSetStaticObject(index, shapeIndex, angle, flip = 0) {
+        const value = EXT_MAPDICT.setStaticObject(shapeIndex, angle, flip);
+        this.extendedMap[index] = value;
+    }
     eZero(index) {
         this.extendedMap[index] = 0;
     }
@@ -2758,7 +2783,6 @@ class ExtendedGridArray3D extends GridArray3D {
         if (this.isOutOfBounds(grid)) return 0;                 // politely ignores everything
         return this.extendedMap[this.gridToIndex(grid)];
     }
-
     forwardPositionNotInShape(pos, dir, r, depth, height, resolution = GRID.SETTING.FORWARD_CIRCLE_RESOLUTION) {
         const points = this.forwardPointsFrontEntity(pos, dir, r, resolution);
         for (const point2D of points) {

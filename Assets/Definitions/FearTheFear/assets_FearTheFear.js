@@ -60,6 +60,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
+    "Table.obj",
 ];
 
 LoadModels = [
@@ -1333,6 +1334,9 @@ LoadTextures = [
     { srcName: "ObjectTextures/Boohshelf3a.webp", name: "Boohshelf3a" },
     { srcName: "ObjectTextures/Cabinet3.webp", name: "Cabinet3" },
 
+    //static objects
+    { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
+
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
     { srcName: "ObjectTextures/ScrollTexture.webp", name: "ScrollTexture" },
@@ -1521,6 +1525,9 @@ LoadShaders = [
 LoadSprites = [
     //reserved
     { srcName: "Reserved/DeathPlace.webp", name: "DeathPlace" },
+
+    //editor
+    //{ srcName: "Editor/Table.webp", name: "Table" },
 
     //entities
     { srcName: "EntityPictures/PrincessHotelBed.webp", name: "PrincessHotelBed" },

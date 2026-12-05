@@ -3595,14 +3595,21 @@ const ENGINE = {
                     }
 
                     this.shapeDraw3D(maze, grid);
+                    this.staticObjectDraw(maze, grid, x, y, CTX);
                 }
             }
 
             ENGINE.BLOCKGRID3D.decalDraw3D(maze, CTX, z);
         },
+        staticObjectDraw(maze, grid, x, y, CTX) {
+            let value = maze.GA.eGetValue(grid);
+            if (!EXT_MAPDICT.isStaticObject(value)) return;
+            this.block(x, y, "#fc031c", CTX);
+        },
         shapeDraw3D(maze, grid) {
             let value = maze.GA.eGetValue(grid);
             if (!EXT_MAPDICT.isUsed(value)) return;
+            if (EXT_MAPDICT.isStaticObject(value)) return;
             const shapeDescription = EXT_MAPDICT.getAll(value);
             const path = SHAPE_PATH[shapeDescription.shapeIndex].path;
             const color = SHAPE_PATH[shapeDescription.shapeIndex].color;

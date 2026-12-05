@@ -2378,11 +2378,11 @@ const WORLD = {
                     if (grid.z === maxDepth) this.addCube(grid.z + 1, grid, "ceil");
                     break;
                 // discontinued!!!!
-                   /*  case MAPDICT.PILLAR:   // discontinued!!!!
-                    this.addPillar(grid.z, grid, "wall");
-                    if (grid.z === 0) this.addCube(- 1, grid, "floor");
-                    if (grid.z === maxDepth) this.addCube(grid.z + 1, grid, "ceil");
-                    break; */
+                /*  case MAPDICT.PILLAR:   // discontinued!!!!
+                 this.addPillar(grid.z, grid, "wall");
+                 if (grid.z === 0) this.addCube(- 1, grid, "floor");
+                 if (grid.z === maxDepth) this.addCube(grid.z + 1, grid, "ceil");
+                 break; */
                 /**
                  * staircase grids
                  */
@@ -4430,7 +4430,7 @@ class $3D_player {
                 if (headOnLadder && feetOnLadder) return this.setPos(nextPos3);
                 if (headOnLadder || feetOnLadder) return;                                                       // Partial overlap: hold position.
 
-                                                                                                                // if not ladder and side move, then set dir sideways and jump
+                // if not ladder and side move, then set dir sideways and jump
                 this.setDir(dir);
                 WebGL.GAME.positionUpdate();
                 return this.jump(this.parent.jumpPower);
@@ -5439,9 +5439,6 @@ class FloorItem3D extends Drawable_object {
         this.boundingBox.scale(this.scale);
         this.absoluteBoundingBox = this.boundingBox.setAbsoluteBoundingBox(Vector3.from_grid3D(this.grid));
     }
-    setTexture() {
-        this.texture = WebGL.createTexture(this.texture);
-    }
     interact(GA, inventory, click, hero) {
         this.storageLog();
         this.deactivate();
@@ -5471,6 +5468,32 @@ class FloorItem3D extends Drawable_object {
     }
 }
 
+class StaticObject3D extends Drawable_object {
+    constructor(grid, type, rotation = null) {
+        super();
+        this.grid = grid;
+        this.type = type;
+        this.rotation = rotation;
+
+        ImportTypeToConstructor(this, type);
+
+        try {
+            this.setElementAndIndices();
+            this.setInitialTranslationMatrix();
+            this.set_TRS_matrices();
+        } catch (error) {
+            console.error("StaticObject3D not properly defined", this.name);
+            throw error;
+        }
+
+        if (typeof (this.scale) === "number") this.scale = new Float32Array([this.scale, this.scale, this.scale]);
+
+        this.boundingBox = ELEMENT.getBoundingBox(this.element);
+        this.boundingBox.scale(this.scale);
+        this.absoluteBoundingBox = this.boundingBox.setAbsoluteBoundingBox(Vector3.from_grid3D(this.grid));
+    }
+}
+
 class AirItem3D extends Drawable_object {
     constructor(grid, type, landingposition) {
         super();
@@ -5491,9 +5514,6 @@ class AirItem3D extends Drawable_object {
         this.set_TRS_matrices();
 
         this.pos = Vector3.from_grid3D(this.grid);
-    }
-    setTexture() {
-        this.texture = WebGL.createTexture(this.texture);
     }
     move(lapsedTime) {
         const deltaTime = lapsedTime / 1000;

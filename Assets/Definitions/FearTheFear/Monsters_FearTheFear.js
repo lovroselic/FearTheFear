@@ -2369,6 +2369,20 @@ const INTERACTION_OBJECT = {
     },
 };
 
+const STATIC_OBJECT = {
+    //sprites used in map editor only
+    TABLE: {
+        name: "Table",
+        category: "static_object",
+        element: "TABLE",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "TableTexture",
+        material: MATERIAL.wood,
+        //inventorySprite: "Table",
+    },
+};
+
 const MOVABLE_INTERACTION_OBJECT = {
     RoastChicken: {
         /** health */

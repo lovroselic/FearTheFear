@@ -1711,8 +1711,8 @@ const MAP = {
     ,
     56: {
         name: "Rest And Rant",
-        data: '{"width":"19","height":"19","depth":5,"map":"BB14AA130BAA28BB83AA12BB20ABB18ABB84Á$ÁÁ3BB153䁢BB204ABB55ÁÁ48BB270ÁÁ624BB53","extendedMap":"AA1805$"}',
-        dungeonAmbience: 1,
+        data: '{"width":"19","height":"19","depth":5,"map":"BB2ABABAA5BABB9AA129BABAA29BABB38ABABB31ABB5ABB9AA4BAA4BB29ABABB23ABABB21$BB91ÁÁ2BB40ÁBB80ÁBB213䁢BB204ABB25ÁÁ6BB23ÁÁ8BB39ÁÁ10BB59ÁÁ12BB207ÁÁ240BÁÁ3BB6ÁÁ63BÁÁ2BB8ÁÁ46BÁBB10ÁÁ25BB14","extendedMap":"AA1624ూ$AA180"}',
+        dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
         killCountdown: 6,
@@ -1729,6 +1729,7 @@ const MAP = {
         skyPanorama: "",
         start: '[332,1]',
         gates: '[[351,1,"56.1","55.2","Closed"]]',
+        static_objects: '[[180,1,0]]',
     }
     ,
     57: {

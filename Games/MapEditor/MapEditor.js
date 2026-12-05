@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.27.7",
+    VERSION: "0.28.0",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -672,6 +672,13 @@ const GAME = {
             $("#shape_type").append(`<option value="${name}">${name}</option>`);
         }
 
+        /** static objects */
+        if (typeof STATIC_OBJECT !== "undefined" && Object.keys(STATIC_OBJECT).length > 0) {
+            for (const staticObject in STATIC_OBJECT) {
+                $("#static_object_type").append(`<option value="${staticObject}">${staticObject}</option>`);
+            }
+        }
+
         /** ropes */
         if (typeof SWINGING_ROPE_TYPE !== "undefined" && Object.keys(SWINGING_ROPE_TYPE).length > 0) {
             for (const rope in SWINGING_ROPE_TYPE) {
@@ -1062,6 +1069,7 @@ const GAME = {
         $('#searchMIE').on('keyup', () => filterOptions("#movable_type", "#searchMIE"));
         $('#searchInteractors').on('keyup', () => filterOptions("#interactor_type", "#searchInteractors"));
         $('#searchShape').on('keyup', () => filterOptions("#shape_type", "#searchShape"));
+        $('#searchStaticObject').on('keyup', () => filterOptions("#static_object_type", "#searchStaticObject"));
 
         /** shortcuts */
 
@@ -2035,7 +2043,6 @@ const GAME = {
                 dir = GAME.getSelectedDir();
                 dirIndex = dir.toInt();
                 $MAP.map.carriers.push(Array(gridIndex, $("#rope_type")[0].value, dirIndex));
-                //console.info("carriers", Array(gridIndex, $("#rope_type")[0].value, dirIndex));
                 break;
 
             case "shape":
@@ -2052,8 +2059,25 @@ const GAME = {
                 const shape_name = $("#shape_type")[0].value;
                 const shape_index = EXT_MAPDICT[shape_name];
                 GA.eSet(gridIndex, shape_index, shape_rotation, shape_flip);
-
                 console.warn("shape", shape_rotation, shape_flip, shape_name, shape_index, "gridIndex", gridIndex);
+                break;
+
+            case "static_object":
+                switch (currentValue) {
+                    case MAPDICT.EMPTY:
+                    case MAPDICT.HOLE:
+                        break;
+                    default:
+                        $("#error_message").html(`Shape placement not supported on value: ${currentValue}`);
+                        return;
+                }
+                // flip ignored
+                const obj_rotation = parseInt($("#shape_rotation")[0].value, 10);
+                const obj_name = $("#static_object_type")[0].value;
+                const obj_index = EXT_MAPDICT[obj_name];
+                GA.eSetStaticObject(gridIndex, obj_index, obj_rotation);
+                $MAP.map.static_objects.push(Array(gridIndex, obj_index, obj_rotation));
+                console.warn("static_object", obj_rotation, obj_name, obj_index, "gridIndex", gridIndex);
                 break;
         }
 
