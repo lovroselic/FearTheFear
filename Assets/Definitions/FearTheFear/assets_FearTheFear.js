@@ -34,6 +34,11 @@ ElementsToCompile = [
     { shapeName: "BOTTOMHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
     { shapeName: "TOPHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.70 },
     { shapeName: "TINYTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
+
+    //static objects
+    //{ shapeName: "TABLE", collisionMode: "CELL", occlusionType: "PASS", passable: false},
+    { shapeName: "TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false},
+    { shapeName: "LADDER", collisionMode: "NONE", occlusionType: "PASS", passable: true},
 ];
 
 // assets 
@@ -60,7 +65,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj",
+    "Table.obj","Ladder.obj"
 ];
 
 LoadModels = [
@@ -1336,6 +1341,7 @@ LoadTextures = [
 
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
+    { srcName: "ObjectTextures/DarkPainWoodenTexture.webp", name: "DarkPainWoodenTexture" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },

@@ -100,6 +100,8 @@ const EXT_MAPDICT = {
 
     //static objects map
     TABLE: 1,
+    LADDER:2,
+
 
     //flags
     STATIC_OBJECT: 2 ** 10,         // 1024 1 STATIC_OBJECT used, 0 not used
@@ -192,6 +194,7 @@ const EXT_TO_SHAPE = {
 
 const EXT_TO_STATIC_OBJECT = {
     [EXT_MAPDICT.TABLE]: "TABLE",
+    [EXT_MAPDICT.LADDER]: "LADDER",
 };
 
 /****************************************************** */

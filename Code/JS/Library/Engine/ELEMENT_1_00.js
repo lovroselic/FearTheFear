@@ -25,7 +25,7 @@ const COLLISION_MODE = Object.freeze({
     CELL: "CELL",               // Existing complete-grid collision.
     BOUNDS: "BOUNDS",           // Six planes generated from the element's min/max bounds.
     CONVEX: "CONVEX",           // Unique planes compiled from one convex proxy mesh.
-    MESH: "MESH",               // Reserved for rare cases that truly require triangles.
+    MESH: "MESH",               // Reserved for rare cases that truly require triangles. not used yet!!!
 });
 
 const OCCLUSION_TYPE = Object.freeze({
@@ -1126,6 +1126,32 @@ const SHAPE_PATH = (() => {
 
 })();
 
+const STATIC_OBJECT_PATH = (() => {
+
+    const SIZE = ENGINE.INI.GRIDPIX;
+    const HALF = SIZE / 2;
+    const OFF = 8;
+    const LEFT = HALF - OFF;
+    const RIGHT = HALF + OFF;
+    const T = OFF / 2;
+
+    return {
+        [EXT_MAPDICT.TABLE]: {
+            path: new Path2D(
+                `M ${OFF} ${OFF} L ${SIZE - OFF} ${OFF} L ${SIZE - OFF} ${SIZE - OFF} L ${OFF} ${SIZE - OFF} Z`
+            ),
+            color: "#f56372",
+        },
+        [EXT_MAPDICT.LADDER]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${OFF} L 0 ${OFF} Z`
+            ),
+            color: "#d34f32",
+        },
+    };
+
+})();
+
 const SHAPE_TRANSFORM = {
     create(grid, angle, flip, originY = grid.z) {
         const radians = Math.radians(angle);
@@ -1197,14 +1223,15 @@ const SHAPE_TRANSFORM = {
             if (!EXT_MAPDICT.isUsed(value)) continue;
 
             const description = EXT_MAPDICT.getAll(value);
-            const shapeName = EXT_TO_SHAPE[description.shapeIndex];
+            const registry = description.isStaticObject ? EXT_TO_STATIC_OBJECT : EXT_TO_SHAPE;
+            const shapeName = registry[description.shapeIndex];
             const element = ELEMENT[shapeName];
             const grid = GA.indexToGrid(index);
-
             const transform = SHAPE_TRANSFORM.create(grid, description.angle, description.flip);
 
             colliders[index] = {
                 shapeIndex: description.shapeIndex,
+                isStaticObject: description.isStaticObject,
                 element,
                 transform,
                 ...SHAPE_TRANSFORM.compilePlacedCollider(element, transform),

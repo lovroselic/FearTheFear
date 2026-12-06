@@ -210,7 +210,9 @@ const SPAWN_TOOLS = {
         const map = MAP_TOOLS.MAP[level].map;
         const GA = map.GA;
         const methods = ['decals', 'lights', 'shrines', 'oracles', 'externalGates', 'keys', 'monsters', 'scrolls', 'gold', 'skills',
-            'containers', 'doors', 'triggers', 'entities', 'trainers', 'objects', 'movables', 'traps', 'interactors', 'lairs', 'fires'];
+            'containers', 'doors', 'triggers', 'entities', 'trainers', 'objects', 'movables', 'traps', 'interactors', 'lairs', 'fires',
+            'static_objects',
+        ];
 
         map.TextureExclusion = {};                              // used to exclude world textures, where they are superseeded with custom texture, reset
 
@@ -471,8 +473,16 @@ const SPAWN_TOOLS = {
             }
             const position = Vector3.from_grid3D(grid);
             FIRE3D.add(new FireEmmiter(position, type));
-
         }
+    },
+    static_objects(map, GA) {
+        for (const obj of map.static_objects) {
+            const grid = GA.indexToGrid(obj[0]);
+            const type = STATIC_OBJECT[EXT_TO_STATIC_OBJECT[obj[1]]];
+            const rotation = -Math.radians(obj[2]);
+            STATIC_OBJECT3D.add(new StaticObject3D(grid, type, rotation));
+        }
+        //console.log(STATIC_OBJECT3D);
     },
     spawnSunFromCamera(position, lightColor) {
         SUN3D.add(new LightSource(position, DIR_DOWN, lightColor));

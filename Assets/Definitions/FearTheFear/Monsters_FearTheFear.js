@@ -2370,7 +2370,6 @@ const INTERACTION_OBJECT = {
 };
 
 const STATIC_OBJECT = {
-    //sprites used in map editor only
     TABLE: {
         name: "Table",
         category: "static_object",
@@ -2379,7 +2378,15 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "TableTexture",
         material: MATERIAL.wood,
-        //inventorySprite: "Table",
+    },
+    LADDER: {
+        name: "Ladder",
+        category: "static_object",
+        element: "LADDER",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "DarkPainWoodenTexture",
+        material: MATERIAL.wood,
     },
 };
 

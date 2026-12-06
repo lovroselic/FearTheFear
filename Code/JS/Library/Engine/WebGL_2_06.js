@@ -204,6 +204,7 @@ const WebGL = {
     dynamicDecalList: [GATE3D, ITEM3D, ITEM_DROPPER3D],
     dynamicLightSources: [MISSILE3D, EXPLOSION3D, FIRE3D],
     enemySources: [ENTITY3D],
+    staticObjectList: [STATIC_OBJECT3D],
     models: [$3D_MODEL],
     sprite2D_list: [PLANE_GRID1D, CARRIER2D, FLOOR_OBJECT, ENEMY2D],
     modelTextureSet: false,
@@ -454,6 +455,7 @@ const WebGL = {
         EXPLOSION3D.init(map, hero);
         LAIR.init(map, hero);
         ITEM_DROPPER3D.init(map, hero);
+        STATIC_OBJECT3D.init(map, hero);
         //2D
         PLANE_GRID1D.init(map, hero);
         ENEMY2D.init(map, hero);
@@ -700,7 +702,7 @@ const WebGL = {
         }
     },
     setDecalTextures() {
-        for (const iam of [...WebGL.staticDecalList, ...WebGL.dynamicDecalList, ...WebGL.interactiveDecalList]) {
+        for (const iam of [...WebGL.staticDecalList, ...WebGL.dynamicDecalList, ...WebGL.interactiveDecalList, ...WebGL.staticObjectList]) {
             for (const decal of iam.POOL) {
                 if (decal) {
                     try {
@@ -1436,6 +1438,11 @@ const WebGL = {
             if (item?.active) {
                 item.drawObject(gl);
             }
+        }
+
+        //static objects
+        for (const item of STATIC_OBJECT3D.POOL) {
+            item.drawObject(gl);
         }
 
         //missile
@@ -2415,7 +2422,8 @@ const WORLD = {
 
         /** extended map parsing */
         for (const placedElement of GA.extendedColliders) {
-            if (!placedElement) continue;
+            //if (!placedElement) continue;
+            if (!placedElement || placedElement.isStaticObject) continue;
             this.addTransformedElement(placedElement.element, "wall", placedElement.transform);
         }
 
@@ -5118,7 +5126,7 @@ class Drawable_object {
         }
         this.indices = this.element.indices.length;
     }
-    setInitialTranslationMatrix() {
+    setInitialTranslationMatrix(offset) {
         let heightTranslate = new Float32Array([0, 0, 0]);
 
         /** finding minY and translating it to level zero */
@@ -5130,9 +5138,10 @@ class Drawable_object {
 
         let translate = new Vector3(this.grid.x, this.grid.z, this.grid.y);
         translate = translate.add(Vector3.from_array(heightTranslate));
-        this.translate = translate.array;
+        if (offset) translate = translate.add(offset);
+        this.translate = translate;
     }
-    set_TRS_matrices() {
+    set_TRS_matrices(offset) {
         if (this.rotation === null) this.rotation = Math.radians(RND(0, 359));;
         let identity = glMatrix.mat4.create();
         glMatrix.mat4.rotate(identity, identity, this.rotation, [0, 1, 0]);
@@ -5140,6 +5149,8 @@ class Drawable_object {
         const mScaleMatrix = glMatrix.mat4.create();
         glMatrix.mat4.fromScaling(mScaleMatrix, this.scale);
         this.mScaleMatrix = mScaleMatrix;
+        if (offset) this.translate = this.translate.add(offset);
+        this.translate = this.translate.array;
         const mTranslationMatrix = glMatrix.mat4.create();
         glMatrix.mat4.fromTranslation(mTranslationMatrix, this.translate);
         this.mTranslationMatrix = mTranslationMatrix;
@@ -5409,7 +5420,7 @@ class LiftingGate {
 class FloorItem3D extends Drawable_object {
     constructor(grid, type, instanceIdentification = null, rotation = null) {
         super();
-        this.grid = grid;
+        this.grid = grid;  //moved to center, needs to be translated back
         this.type = type;
         this.instanceIdentification = instanceIdentification;
         this.excludeFromInventory = false;
@@ -5469,18 +5480,31 @@ class FloorItem3D extends Drawable_object {
 }
 
 class StaticObject3D extends Drawable_object {
-    constructor(grid, type, rotation = null) {
+    constructor(grid, type, rotation = 0) {
+        console.error("StaticObject3D", grid, type, rotation);
         super();
-        this.grid = grid;
+        this.grid = grid; //top left, int Grid
         this.type = type;
-        this.rotation = rotation;
+        this.rotation = rotation; //rads
 
         ImportTypeToConstructor(this, type);
 
         try {
             this.setElementAndIndices();
-            this.setInitialTranslationMatrix();
-            this.set_TRS_matrices();
+
+            const pivot = new Vector3(0.5, 0, 0.5);
+            const cos = Math.cos(this.rotation);
+            const sin = Math.sin(this.rotation);
+
+            // Account for the scale applied to the mesh before rotation. just in case, even though expected scale is 1.0
+            const x = -pivot.x * this.scale[0];
+            const z = -pivot.z * this.scale[2];
+
+            // Rotate the negative pivot using the same Y rotation as glMatrix.
+            const rotatedOffset = new Vector3(x * cos + z * sin, 0, -x * sin + z * cos);
+
+            this.setInitialTranslationMatrix(rotatedOffset);
+            this.set_TRS_matrices(pivot);
         } catch (error) {
             console.error("StaticObject3D not properly defined", this.name);
             throw error;

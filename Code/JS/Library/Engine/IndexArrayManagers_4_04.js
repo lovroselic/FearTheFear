@@ -1360,6 +1360,7 @@ const NEST = new Spawner();
 const DECAL3D = new Decal3D();
 const LIGHTS3D = new Decal3D();
 const SUN3D = new Decal3D();
+const STATIC_OBJECT3D = new Decal3D();
 const VANISHING3D = new Decal3D(null, null, true);
 const INTERFACE3D = new Decal3D();
 const GATE3D = new Decal3D(256);

@@ -1711,7 +1711,7 @@ const MAP = {
     ,
     56: {
         name: "Rest And Rant",
-        data: '{"width":"19","height":"19","depth":5,"map":"BB2ABABAA5BABB9AA129BABAA29BABB38ABABB31ABB5ABB9AA4BAA4BB29ABABB23ABABB21$BB91ÁÁ2BB40ÁBB80ÁBB213䁢BB204ABB25ÁÁ6BB23ÁÁ8BB39ÁÁ10BB59ÁÁ12BB207ÁÁ240BÁÁ3BB6ÁÁ63BÁÁ2BB8ÁÁ46BÁBB10ÁÁ25BB14","extendedMap":"AA1624ూ$AA180"}',
+        data: '{"width":"19","height":"19","depth":5,"map":"BB2ABABB3AA7BB3AA2BB5AA53BAA12BABAA51BAA26BABAA6BAA13BB2ABAA2BB2AA16BB2ABB5ABAA4BB48ABB2ABB4၂BAA2BB3၂BB5ABABB17ABB15၂BB6ABB9AA3BB5AA2BB13AA2BAA2ÁBB3ÁBB3ÁÁ2BB10ÁÁ2BB25ABB2ABB12ABB19ABABB32$BB143ÁBB19ÁÁ2BB80ÁBB141䁢BB154ABB20ÁÁ6BÁBB2ABB21ÁÁ2BB28ÁÁ8BB44ÁÁ10BÁBB21၂BB44၂BB13AA2BB36ABAA3BB68ÁÁ170AÁÁ63BÁÁ2BB6ÁÁ6BÁÁ43BB6ÁBÁÁ2BÁÁ39BÁBB8ÁÁ23BB14ÁÁ19BÁÁ9AA2ÁÁ2B","extendedMap":"AA613ᡌ᱃AA144ࡃAA154㡆AA41᱃AA136᱂AA218$AA2᱃AA23ᡂAA67᱂AూAA185᱃AA4᱃AA120᱂᱂2AA52ࡂAA10㡊ᡆAA18"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1728,8 +1728,11 @@ const MAP = {
         bottomPanorama: "",
         skyPanorama: "",
         start: '[332,1]',
+        decals: '[[283,3,"FirePlaceDecal_665","crest"],[77,5,"FirePlaceDecal_668","crest"],[267,5,"FirePlaceDecal_664","crest"],[78,4,"FirePit_683","crest"],[268,4,"FirePit_687","crest"],[282,4,"FirePit_685","crest"]]',
+        lights: '[[674,1,"WallLamp20","standard",["1.0","10.0","1.0"]],[1306,3,"WallLamp20","standardYellow",["1.0","10.0","1.0"]],[1168,7,"WallCandle_918","standardYellow",["1.0","10.0","1.0"]],[1172,5,"Candelabra11","candle",["1.0","10.0","1.0"]],[1239,5,"WallCandle_913","candle",["1.0","10.0","1.0"]]]',
         gates: '[[351,1,"56.1","55.2","Closed"]]',
-        static_objects: '[[180,1,0]]',
+        fires: '[[78,4,"Fireplace"],[268,4,"Fireplace"],[282,4,"Fireplace"]]',
+        static_objects: '[[180,1,0],[92,2,90],[453,2,90],[814,2,90],[1175,2,90],[1156,2,90],[139,1,90],[145,1,90],[215,1,90],[221,1,90]]',
     }
     ,
     57: {

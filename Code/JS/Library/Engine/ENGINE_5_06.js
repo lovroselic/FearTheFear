@@ -3565,7 +3565,7 @@ const ENGINE = {
                         ENGINE.BLOCKGRID.corr(x, y, CTX, value, corr, offset);
                     }
 
-                    this.shapeDraw3D(maze, grid);
+                    this.shapeDraw3D(maze, grid, x, y, CTX);
                 }
             }
         },
@@ -3594,8 +3594,8 @@ const ENGINE = {
                         ENGINE.BLOCKGRID.corr(x, y, CTX, value, corr);
                     }
 
-                    this.shapeDraw3D(maze, grid);
-                    this.staticObjectDraw(maze, grid, x, y, CTX);
+                    this.shapeDraw3D(maze, grid, x, y, CTX);
+                    //this.staticObjectDraw(maze, grid, x, y, CTX);
                 }
             }
 
@@ -3603,20 +3603,23 @@ const ENGINE = {
         },
         staticObjectDraw(maze, grid, x, y, CTX) {
             let value = maze.GA.eGetValue(grid);
-            if (!EXT_MAPDICT.isStaticObject(value)) return;
             this.block(x, y, "#fc031c", CTX);
+            this.drawPath(grid, value, CTX);
         },
-        shapeDraw3D(maze, grid) {
+        shapeDraw3D(maze, grid, x, y, CTX) {
             let value = maze.GA.eGetValue(grid);
             if (!EXT_MAPDICT.isUsed(value)) return;
-            if (EXT_MAPDICT.isStaticObject(value)) return;
+            if (EXT_MAPDICT.isStaticObject(value)) return this.staticObjectDraw(maze, grid, x, y, CTX);
+            this.drawPath(grid, value, CTX);
+        },
+        drawPath(grid, value, CTX) {
             const shapeDescription = EXT_MAPDICT.getAll(value);
-            const path = SHAPE_PATH[shapeDescription.shapeIndex].path;
-            const color = SHAPE_PATH[shapeDescription.shapeIndex].color;
+            const pathSource = EXT_MAPDICT.isStaticObject(value) ? STATIC_OBJECT_PATH : SHAPE_PATH;
+            const path = pathSource[shapeDescription.shapeIndex].path;
+            const color = pathSource[shapeDescription.shapeIndex].color;
             const centerGridPoint = GRID.gridToCenterPX(grid);
             const half = ENGINE.INI.GRIDPIX >>> 1;
 
-            const CTX = ENGINE.BLOCKGRID.layer;
             CTX.save();
             CTX.translate(centerGridPoint.x, centerGridPoint.y);
             CTX.rotate(Math.radians(shapeDescription.angle));
