@@ -59,10 +59,13 @@ DEBUG.checkPoint = function () {
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
+                DONE ManaGreenRedBootyWall (Mana) wants SilverCoin, GoldCoin (55)
             
     Coins:
     CopperCoin, 
     SilverCoin
+    SilverCoin, 
+    GoldCoin
 
     Entities:
                     DONE RoyalClerk (in County manor proof that you are Princess) wants "JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"  gives GoldKey
@@ -77,10 +80,10 @@ DEBUG.checkPoint = function () {
                     DONE Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoId
                     DONE PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
                     DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
-    FashionQueen ... gives Royaldecree (of fetish fashion competence)
-    Apple$$ wants Apple, ... gives AppleJuice
+    RedFashionQueen "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",  gives RoyalDecree (of fetish fashion competence)
+    Pear$$ wants Pear, ... gives PeearJuice
     Orange$$ wants Orange, ... gives OrangeJuice
-    Baremaiden wants AppleJuice, OrangeJuice, Gin
+    BarMaiden wants PearJuice, OrangeJuice, Gin gives 
 
     essenttial scrolls: 
            
@@ -185,6 +188,9 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
+        "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
+        "RoyalDecree",
+
         //"JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots",
         //"EmptyPainting", "PaintBrush", "Palette",
         //"PhotoId",
@@ -283,7 +289,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.20.16",
+    VERSION: "0.21.0",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

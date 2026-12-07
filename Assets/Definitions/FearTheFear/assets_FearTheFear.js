@@ -36,9 +36,9 @@ ElementsToCompile = [
     { shapeName: "TINYTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
 
     //static objects
-    //{ shapeName: "TABLE", collisionMode: "CELL", occlusionType: "PASS", passable: false},
-    { shapeName: "TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false},
-    { shapeName: "LADDER", collisionMode: "NONE", occlusionType: "PASS", passable: true},
+    { shapeName: "TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "SOFA", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "LADDER", collisionMode: "NONE", occlusionType: "PASS", passable: true },
 ];
 
 // assets 
@@ -65,7 +65,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj","Ladder.obj"
+    "Table.obj", "Ladder.obj", "Sofa.obj",
 ];
 
 LoadModels = [
@@ -1338,6 +1338,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/x_barrel_BaseColor.webp", name: "x_barrel_BaseColor" },
     { srcName: "ObjectTextures/Boohshelf3a.webp", name: "Boohshelf3a" },
     { srcName: "ObjectTextures/Cabinet3.webp", name: "Cabinet3" },
+    { srcName: "ObjectTextures/SofaTexture.webp", name: "SofaTexture" },
 
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
@@ -1393,6 +1394,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/RedLiquid2.webp", name: "RedLiquid2" },
     { srcName: "ObjectTextures/LaskoCanTexture.webp", name: "LaskoCanTexture" },
     { srcName: "ObjectTextures/StilettoBase.webp", name: "StilettoBase" },
+    { srcName: "ObjectTextures/RedPumpTexture.webp", name: "RedPumpTexture" },
     { srcName: "ObjectTextures/Copper.webp", name: "Copper" },
     { srcName: "ObjectTextures/ManaBookTexture.webp", name: "ManaBookTexture" },
     { srcName: "ObjectTextures/PentagramBookTexture.webp", name: "PentagramBookTexture" },
@@ -1625,6 +1627,7 @@ LoadSprites = [
     { srcName: "EntityPictures/Forgeress.webp", name: "Forgeress" },
     { srcName: "EntityPictures/BlondeChickDeadlyCock.webp", name: "BlondeChickDeadlyCock" },
     { srcName: "EntityPictures/PhotoPainter.webp", name: "PhotoPainter" },
+    { srcName: "EntityPictures/ManaGreenRedBootyWall.webp", name: "ManaGreenRedBootyWall" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2067,6 +2070,9 @@ LoadSprites = [
     { srcName: "Items/Sapphire.webp", name: "Sapphire" },
     { srcName: "Items/Ink.webp", name: "Ink" },
     { srcName: "Items/PrincessPhoto.webp", name: "PrincessPhoto" },
+    { srcName: "Items/Gin.webp", name: "Gin" },
+    { srcName: "Items/PearJuice.webp", name: "PearJuice" },
+
 
     //leather fashion
     { srcName: "Items/BlackLeatherBoots2.png", name: "BlackLeatherBoots" },
@@ -2119,6 +2125,8 @@ LoadSprites = [
     { srcName: "Items/OrangeBra.webp", name: "OrangeBra" },
     { srcName: "Items/OrangeLeggings.webp", name: "OrangeLeggings" },
     { srcName: "Items/OrangeThongs.webp", name: "OrangeThongs" },
+    { srcName: "Items/RedLeatherBra.webp", name: "RedLeatherBra" },
+    { srcName: "Items/RedLetherPanties.webp", name: "RedLetherPanties" },
 
     //fruit, food
     { srcName: "Items/Apple.webp", name: "Apple" },

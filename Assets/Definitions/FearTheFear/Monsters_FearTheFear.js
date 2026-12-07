@@ -1971,6 +1971,17 @@ const INTERACTION_OBJECT = {
         inventorySprite: "BlackPump",
         text: "Just one? What am I, a fucking Cinderella?"
     },
+    RedPump: {
+        name: "RedPump",
+        category: "interaction_item",
+        element: "STILETTO",
+        scale: 1.5 / 2 ** 1,
+        glueToFloor: true,
+        texture: "RedPumpTexture",
+        material: MATERIAL.redLeather,
+        inventorySprite: "RedPump",
+        text: "Just one? What am I, a fucking Cinderella?"
+    },
 
     //coins
     CopperCoin: {
@@ -2386,6 +2397,15 @@ const STATIC_OBJECT = {
         scale: 1.0,
         glueToFloor: true,
         texture: "DarkPainWoodenTexture",
+        material: MATERIAL.wood,
+    },
+    SOFA: {
+        name: "Sofa",
+        category: "static_object",
+        element: "SOFA",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "SofaTexture",
         material: MATERIAL.wood,
     },
 };
@@ -2899,6 +2919,12 @@ const INTERACTION_ITEM = {
         inventorySprite: "GlassOfWine",
         text: "Great vintage. But I must not indulge."
     },
+    Gin: {
+        name: "Gin",
+        category: "interaction_item",
+        inventorySprite: "Gin",
+        text: "Plain gin."
+    },
     Milk: {
         name: "Milk",
         category: "interaction_item",
@@ -2910,6 +2936,12 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "OrangeJuice",
         text: "Fresh orange juice. No vodka though?"
+    },
+    PearJuice: {
+        name: "PearJuice",
+        category: "interaction_item",
+        inventorySprite: "PearJuice",
+        text: "Fresh pear juice. No gin though?"
     },
     Pie: {
         name: "Pie",
@@ -3401,10 +3433,22 @@ const INTERACTION_ITEM = {
         inventorySprite: "RedLatexBra",
         text: "Sexy stuff. I should wear these. Maybe in the next game?"
     },
+    RedLeatherBra: {
+        name: "RedLeatherBra",
+        category: "interaction_item",
+        inventorySprite: "RedLeatherBra",
+        text: "Sexy stuff. I should wear these. Maybe in the next game?"
+    },
     RedLatexPanties: {
         name: "RedLatexPanties",
         category: "interaction_item",
         inventorySprite: "RedLatexPanties",
+        text: "Sexy stuff. I should wear these. Maybe in the next game?"
+    },
+    RedLetherPanties: {
+        name: "RedLetherPanties",
+        category: "interaction_item",
+        inventorySprite: "RedLetherPanties",
         text: "Sexy stuff. I should wear these. Maybe in the next game?"
     },
     RedLeatherBoots: {
@@ -6668,6 +6712,20 @@ const INTERACTION_ENTITY = {
 };
 
 const INTERACTION_SHRINE = {
+    ManaGreenRedBootyWall: {
+        name: "ManaGreenRedBootyWall",
+        sprite: "ManaGreenRedBootyWall",
+        category: 'crest',
+        voice: "Female4",
+        wants: ["GoldCoin", "SilverCoin"],
+        gives: "ManaSkill",
+        level: 1,
+        text: {
+            intro: `Don't mind the green fumes, Princess. Or the smell. For a gold coin and a silver coin, I'll expand your mana reserves. Greatness isn't always fragrant.`,
+            progress: `The fee is still incomplete, Princess. Fetch the rest. Holding your nose doesn't count as holding up your end of the bargain.`,
+            conclusion: `Your mana capacity has increased, Princess. More spells before you run dry. Do save your gasp of amazement until you're outside.`,
+        },
+    },
     KnightLore: {
         name: "KnightLore",
         sprite: "KnightLore",

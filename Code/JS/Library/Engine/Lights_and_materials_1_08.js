@@ -154,6 +154,15 @@ const MATERIAL = {
         0.5,                // metallic
         0.12                // fresnelStrength
     ),
+    redLeather: new Material(
+        [0.35, 0.35, 0.35], // ambientColor
+        [0.35, 0.05, 0.05], // diffuseColor:
+        LIGHT_COLORS.mediumNeutral,
+        0.90,               // shininess: becomes 76.8
+        0.20,               // roughness
+        0.5,                // metallic
+        0.2                // fresnelStrength
+    ),
 };
 
 console.log(`%cMATERIAL v${MATERIAL.VERSION} loaded.`, "color: #888");

@@ -1148,6 +1148,12 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#d34f32",
         },
+        [EXT_MAPDICT.SOFA]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
+            ),
+            color: "#d34f32",
+        },
     };
 
 })();

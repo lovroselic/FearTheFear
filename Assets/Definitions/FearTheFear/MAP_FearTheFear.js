@@ -1704,14 +1704,15 @@ const MAP = {
         backPanorama: "",
         bottomPanorama: "",
         skyPanorama: "DarkSky2",
-        start: '[263,1]',
+        start: '[139,3]',
         decals: '[[25,4,"BloodMarbleFloorWall_SDXL_013","texture"],[42,4,"BloodMarbleFloorWall_SDXL_013","texture"],[59,4,"BloodMarbleFloorWall_SDXL_013","texture"],[76,4,"BloodMarbleFloorWall_SDXL_013","texture"],[93,4,"BloodMarbleFloorWall_SDXL_013","texture"],[110,4,"BloodMarbleFloorWall_SDXL_013","texture"],[127,4,"BloodMarbleFloorWall_SDXL_013","texture"],[144,4,"BloodMarbleFloorWall_SDXL_013","texture"],[161,4,"BloodMarbleFloorWall_SDXL_013","texture"],[178,4,"BloodMarbleFloorWall_SDXL_013","texture"],[195,4,"BloodMarbleFloorWall_SDXL_013","texture"],[212,4,"BloodMarbleFloorWall_SDXL_013","texture"],[229,4,"BloodMarbleFloorWall_SDXL_013","texture"],[246,4,"BloodMarbleFloorWall_SDXL_013","texture"],[263,4,"BloodMarbleFloorWall_SDXL_013","texture"],[26,7,"RestAndRantTavernPlaque","crest"]]',
         gates: '[[280,1,"55.1","54.2","Closed"],[8,7,"55.2","56.1","Closed"]]',
+        trainers: '[[136,5,"ManaGreenRedBootyWall"]]',
     }
     ,
     56: {
         name: "Rest And Rant",
-        data: '{"width":"19","height":"19","depth":5,"map":"BB2ABABB3AA7BB3AA2BB5AA53BAA12BABAA51BAA26BABAA6BAA13BB2ABAA2BB2AA16BB2ABB5ABAA4BB48ABB2ABB4၂BAA2BB3၂BB5ABABB17ABB15၂BB6ABB9AA3BB5AA2BB13AA2BAA2ÁBB3ÁBB3ÁÁ2BB10ÁÁ2BB25ABB2ABB12ABB19ABABB32$BB143ÁBB19ÁÁ2BB80ÁBB141䁢BB154ABB20ÁÁ6BÁBB2ABB21ÁÁ2BB28ÁÁ8BB44ÁÁ10BÁBB21၂BB44၂BB13AA2BB36ABAA3BB68ÁÁ170AÁÁ63BÁÁ2BB6ÁÁ6BÁÁ43BB6ÁBÁÁ2BÁÁ39BÁBB8ÁÁ23BB14ÁÁ19BÁÁ9AA2ÁÁ2B","extendedMap":"AA613ᡌ᱃AA144ࡃAA154㡆AA41᱃AA136᱂AA218$AA2᱃AA23ᡂAA67᱂AూAA185᱃AA4᱃AA120᱂᱂2AA52ࡂAA10㡊ᡆAA18"}',
+        data: '{"width":"19","height":"19","depth":5,"map":"BB2ABABB3AA7BB3AA2BB5AA53BAA12BABAA51BAA26BABAA6BAA13BB2ABAA2BB2AA16BB2ABB5ABAA4BB48ABB2ABB4၂BAA2BB3၂BB5ABABB17ABB15၂BB6ABB9AA3BB5AA2BB13AA2BAA2ÁBB3ÁBB3ÁÁ2BB10ÁÁ2BB25ABB2ABB12ABB19ABABB32$BB143ÁBB19ÁÁ2BB80ÁBB141䁢BB154ABB20ÁÁ6BÁBB2ABB21ÁÁ2BB28ÁÁ8BB44ÁÁ10BÁBB21၂BB44၂BB13AA2BB36ABAA3BB68ÁÁ170AÁÁ63BÁÁ2BB6ÁÁ6BÁÁ43BB6ÁBÁÁ2BÁÁ39BÁBB8ÁÁ23BB14ÁÁ19BÁÁ9AA2ÁÁ2B","extendedMap":"AA613ᡌ᱃AA144ࡃAA154㡆AA41᱃AA136᱂AA218$AA2᱃AA82᱂AూAA31ᡂAA150᱃AA4᱃AA52᱄AA73᱂᱂2AA56ࡂAA10㡊AᡆAA19"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1732,7 +1733,7 @@ const MAP = {
         lights: '[[674,1,"WallLamp20","standard",["1.0","10.0","1.0"]],[1306,3,"WallLamp20","standardYellow",["1.0","10.0","1.0"]],[1168,7,"WallCandle_918","standardYellow",["1.0","10.0","1.0"]],[1172,5,"Candelabra11","candle",["1.0","10.0","1.0"]],[1239,5,"WallCandle_913","candle",["1.0","10.0","1.0"]]]',
         gates: '[[351,1,"56.1","55.2","Closed"]]',
         fires: '[[78,4,"Fireplace"],[268,4,"Fireplace"],[282,4,"Fireplace"]]',
-        static_objects: '[[180,1,0],[92,2,90],[453,2,90],[814,2,90],[1175,2,90],[1156,2,90],[139,1,90],[145,1,90],[215,1,90],[221,1,90]]',
+        static_objects: '[[180,1,0],[92,2,90],[453,2,90],[814,2,90],[1175,2,90],[1156,2,90],[139,1,90],[145,1,90],[215,1,90],[221,1,90],[80,3,90]]',
     }
     ,
     57: {
