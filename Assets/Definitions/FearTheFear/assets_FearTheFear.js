@@ -42,6 +42,7 @@ ElementsToCompile = [
     { shapeName: "BARREL_STATIC_UPRIGHT", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "BARREL_STATIC_HORIZONTAL", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "TREE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "PALM", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
 ];
 
 // assets 
@@ -68,7 +69,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj","Palm.obj",
 ];
 
 LoadModels = [
@@ -1343,6 +1344,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/Cabinet3.webp", name: "Cabinet3" },
     { srcName: "ObjectTextures/SofaTexture.webp", name: "SofaTexture" },
     { srcName: "ObjectTextures/TreeTexture.webp", name: "TreeTexture" },
+    { srcName: "ObjectTextures/PalmbaseColor.webp", name: "PalmbaseColor" },
 
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },

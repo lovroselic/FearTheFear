@@ -162,7 +162,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 46; //56
+    GAME.level = 45; //56
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -211,7 +211,7 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        "Apple", "Apple", "Apple",
+        //"Apple", "Apple", "Apple",
         "Pie", "Pizza", "ChocolateCake",
         //"PearJuice", "OrangeJuice", "Gin",
         //"RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
@@ -315,7 +315,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.1",
+    VERSION: "0.21.2",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

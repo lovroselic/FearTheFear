@@ -2468,6 +2468,15 @@ const STATIC_OBJECT = {
         texture: "TreeTexture",
         material: MATERIAL.standard,
     },
+    PALM: {
+        name: "Palm",
+        category: "static_object",
+        element: "PALM",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "PalmbaseColor",
+        material: MATERIAL.standard,
+    },
 };
 
 const MOVABLE_INTERACTION_OBJECT = {

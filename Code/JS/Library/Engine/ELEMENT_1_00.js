@@ -1195,6 +1195,16 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#0b8628",
         },
+        [EXT_MAPDICT.PALM]: {
+            path: new Path2D(`
+                M ${HALF} ${QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${SIZE - QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${QUATER}
+                Z
+                `
+            ),
+            color: "#5eec80",
+        },
     };
 
 })();
