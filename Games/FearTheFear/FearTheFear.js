@@ -80,32 +80,50 @@ DEBUG.checkPoint = function () {
                     DONE Forgeress wants "PrincessPhoto", "Scroll", "Quill", "Ink" gives PhotoId
                     DONE PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
                     DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
-    RedFashionQueen "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",  gives RoyalDecree (of fetish fashion competence)
-    Pear$$ wants Pear, ... gives PeearJuice
-    Orange$$ wants Orange, ... gives OrangeJuice
-    BarMaiden wants PearJuice, OrangeJuice, Gin gives 
+                    DONE RedFashionQueen "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",  gives RoyalDecree (of fetish fashion competence)
+                    DONE BarMaiden wants "PearJuice", "OrangeJuice", "Gin" gives GreenKey
+                    DONE ApplePicker wants "Apple", "Apple", "Apple" gives Pie
+    PearPicker wants Pear, Pear,Pear gives PearJuice
+    OrangePicker wants Orange, Orange,Orange gives OrangeJuice
+    
+
+    Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives
+
+    bH cellar holds Champagne?
 
     essenttial scrolls: 
            
     items:
+    "PearJuice", 
+    "OrangeJuice", 
+    "Gin",
+    "IronOre", 
+    "IronOre"
+
                 DONE KeyMouldBlueprint Zmija (32)
                 DONE BrownLeatherBoots Huntress (31)
                 DONE KeyMould (36)
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
                 DONE KeyMould -< Mouldy(in Mines), 
+
+    Apple, 
+    Apple, 
+    Apple
+                DONE "Pie", ApplePicker (46)
+    "Pizza", 
+    "ChocolateCake"
     "BabySheep", 
     "Chicken", 
     "LittlePiggy"
-    "IronOre", 
-    "IronOre"
+    
                 DONE JeweledCrown Crowny (34)
                 DONE PhotoId Forgeress (50)
                 DONE "PrincessPhoto", (53)
     "Scroll", 
     "Quill", 
     "Ink"
-    Royaldecree
+                DONE Royaldecree RedFashionQueen (53)
                 DONE IronOre, (43)
                 DONE IronOre (43)
                 DONE "Emerald", (37)
@@ -125,13 +143,18 @@ DEBUG.checkPoint = function () {
      Diamond, 
      Amethyst, 
      Sapphire
+     "RedPump", 
+     "RedPump",
+     "RedLetherPanties", 
+     "RedLeatherDress", 
+     "RedLeatherBra"
 
             
     keys:
                 DONE Red: RedLockMistress
                 DONE Emerald: EmeraldLockMistress (34)
                 DONE PinkKey: Farmuosa (47)
-    Green
+                DONE Green BarMaiden (50)
                 DONE Gold: RoyalClerk (53)
 
 
@@ -139,7 +162,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 56; //56
+    GAME.level = 46; //56
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -188,8 +211,11 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
-        "RoyalDecree",
+        "Apple", "Apple", "Apple",
+        "Pie", "Pizza", "ChocolateCake",
+        //"PearJuice", "OrangeJuice", "Gin",
+        //"RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
+        //"RoyalDecree",
 
         //"JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots",
         //"EmptyPainting", "PaintBrush", "Palette",
@@ -210,7 +236,7 @@ DEBUG.checkPoint = function () {
     }
 
     let keys = [
-        "Green","Emerald","Gold",
+        "Green", "Emerald", "Gold",
         //"Pink",
         //"Orange", "Cyan", "Purple",
     ];
@@ -289,7 +315,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.0",
+    VERSION: "0.21.1",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

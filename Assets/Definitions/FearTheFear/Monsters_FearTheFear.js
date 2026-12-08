@@ -1834,6 +1834,18 @@ const INTERACTION_OBJECT = {
     },
 
     //fruit, food, forest fast food
+    ChocolateCake: {
+        name: "ChocolateCake",
+        category: "interaction_item",
+        which: "health",
+        element: "CAKE",
+        scale: 1 / 2 ** 2,
+        glueToFloor: true,
+        texture: "ChocolateCakeTexture",
+        material: MATERIAL.standard,
+        inventorySprite: "ChocolateCake",
+        text: "Delicious chocolate cake."
+    },
     Apple: {
         name: "Apple",
         category: "interaction_item",
@@ -1922,6 +1934,18 @@ const INTERACTION_OBJECT = {
         material: MATERIAL.standard,
         inventorySprite: "RareSteak",
         text: "Rare Steak? Will it say moo?"
+    },
+    ChocolateCake: {
+        name: "ChocolateCake",
+        category: "interaction_item",
+        which: "health",
+        element: "CAKE",
+        scale: 1 / 2 ** 2,
+        glueToFloor: true,
+        texture: "cake_basecolor",
+        material: MATERIAL.standard,
+        inventorySprite: "Cake",
+        text: "Cake? Very healthy."
     },
 
     //candles
@@ -2407,6 +2431,42 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "SofaTexture",
         material: MATERIAL.wood,
+    },
+    BARREL_STATIC_UPRIGHT: {
+        name: "BarrelUpright",
+        category: "static_object",
+        element: "BARREL_STATIC_UPRIGHT",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "BarrelMedieval2",
+        material: MATERIAL.wood,
+    },
+    BARREL_STATIC_HORIZONTAL: {
+        name: "BarrelHorizontal",
+        category: "static_object",
+        element: "BARREL_STATIC_HORIZONTAL",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "BarrelMedieval2",
+        material: MATERIAL.wood,
+    },
+    ROUNDBOUND: {
+        name: "BarrelHorizontal",
+        category: "static_object",
+        element: "ROUNDBOUND",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "DarkPainWoodenTexture",
+        material: MATERIAL.wood,
+    },
+    TREE: {
+        name: "Tree",
+        category: "static_object",
+        element: "TREE",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "TreeTexture",
+        material: MATERIAL.standard,
     },
 };
 
@@ -2948,6 +3008,24 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "Pie",
         text: "Yummy pie."
+    },
+    Pizza: {
+        name: "Pizza",
+        category: "interaction_item",
+        inventorySprite: "Pizza",
+        text: "Pacman. Extra cheese.",
+    },
+    ChocolateCake: {
+        name: "ChocolateCake",
+        category: "interaction_item",
+        inventorySprite: "ChocolateCake",
+        text: "Delicious chocolate cake."
+    },
+    PieceOfChocolateCake: {
+        name: "PieceOfPieceOfChocolateCakeCake",
+        category: "interaction_item",
+        inventorySprite: "PieceOfChocolateCake",
+        text: "Delicious chocolate cake."
     },
     PieceOfCake: {
         name: "PieceOfCake",
@@ -6136,6 +6214,45 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    PickAppler: {
+        name: "PickAppler",
+        sprite: "PickAppler",
+        category: 'crest',
+        voice: "Female2",
+        wants: ["Apple", "Apple", "Apple"],
+        gives: "Pie",
+        text: {
+            intro: `Fancy a taste of my pie, Princess? Bring me three firm, round apples first. Handle them gently. I appreciate enthusiasm, but I still have to bake with those.`,
+            progress: `Still short of apples, darling. Keep picking. Looking eager is charming, but it doesn't count as helping with dessert.`,
+            conclusion: `Here's your pie, Princess. Warm, sweet and worth the effort. Do keep the satisfied noises down. The neighbours are terribly imaginative.`,
+        },
+    },
+    BeerMaid: {
+        name: "BeerMaid",
+        sprite: "BeerMaid",
+        category: 'crest',
+        voice: "Female3",
+        wants: ["PearJuice", "OrangeJuice", "Gin"],
+        gives: "GreenKey",
+        text: {
+            intro: `You want BeerHub's cellar key, Princess? Help with the cocktails first. Pear juice, orange juice and gin, please. Let's see you contribute to the drinks supply for a change.`,
+            progress: `Still short of ingredients, Princess. Fetch the rest. A cocktail needs more than a dramatic name and optimistic stirring.`,
+            conclusion: `Here's the green key to BeerHub's cellar. Beer and wine await, Princess. Do try to leave us enough stock to remain a pub.`,
+        },
+    },
+    RedFashionQueen: {
+        name: "RedFashionQueen",
+        sprite: "RedFashionQueen",
+        category: 'crest',
+        voice: "Female4",
+        wants: ["RedPump", "RedPump", "RedLetherPanties", "RedLeatherDress", "RedLeatherBra"],
+        gives: "RoyalDecree",
+        text: {
+            intro: `A Princess must dress with authority, darling. Bring me an ensemble worthy of my tastes, and I'll issue your royal decree. My outfit is your clue. I haven't exactly been subtle.`,
+            progress: `Promising, darling, but the collection is still incomplete. Fetch the rest. Royalty should never look as though it ran out of budget.`,
+            conclusion: `Approved, Your Highness. Here's your royal decree. Your command of red leather and high heels is beyond dispute. Long may you reign over the badly dressed.`,
+        },
+    },
     Crowny: {
         name: "Crowny",
         sprite: "Crowny",

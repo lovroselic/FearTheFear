@@ -1122,6 +1122,7 @@ const SHAPE_PATH = (() => {
             ),
             color: "#c1eb1b",
         },
+
     };
 
 })();
@@ -1130,6 +1131,7 @@ const STATIC_OBJECT_PATH = (() => {
 
     const SIZE = ENGINE.INI.GRIDPIX;
     const HALF = SIZE / 2;
+    const QUATER = SIZE / 4;
     const OFF = 8;
     const LEFT = HALF - OFF;
     const RIGHT = HALF + OFF;
@@ -1153,6 +1155,45 @@ const STATIC_OBJECT_PATH = (() => {
                 `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
             ),
             color: "#d34f32",
+        },
+        [EXT_MAPDICT.BARREL_STATIC_UPRIGHT]: {
+            path: new Path2D(`
+                M ${HALF} 0
+                A ${HALF} ${HALF} 0 0 1 ${HALF} ${SIZE}
+                A ${HALF} ${HALF} 0 0 1 ${HALF} 0
+                Z
+                `
+            ),
+            color: "#0b4686",
+        },
+        [EXT_MAPDICT.BARREL_STATIC_HORIZONTAL]: {
+            path: new Path2D(`
+                M 0 0                       
+                A ${HALF} ${HALF} 
+                0 0 0 
+                ${SIZE} 0
+                Z
+                `
+            ),
+            color: "#3989df",
+        },
+        [EXT_MAPDICT.ROUNDBOUND]: {
+            path: new Path2D(
+                `M ${OFF} 0 L ${SIZE - OFF} 0 
+                L ${SIZE} ${HALF} L ${SIZE - OFF} ${SIZE}
+                L ${OFF} ${SIZE} L 0 ${HALF} Z`
+            ),
+            color: "#BBB",
+        },
+        [EXT_MAPDICT.TREE]: {
+            path: new Path2D(`
+                M ${HALF} ${QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${SIZE - QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${QUATER}
+                Z
+                `
+            ),
+            color: "#0b8628",
         },
     };
 
