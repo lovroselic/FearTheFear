@@ -106,7 +106,8 @@ const EXT_MAPDICT = {
     BARREL_STATIC_HORIZONTAL: 5,
     TREE: 6,
     //ROUNDBOUND: 7, //duplicated
-    PALM: 8, 
+    PALM: 8,
+    CAULDRON: 9,
 
 
     //flags
@@ -207,6 +208,8 @@ const EXT_TO_STATIC_OBJECT = {
     [EXT_MAPDICT.ROUNDBOUND]: "ROUNDBOUND",
     [EXT_MAPDICT.TREE]: "TREE",
     [EXT_MAPDICT.PALM]: "PALM",
+    [EXT_MAPDICT.CAULDRON]: "CAULDRON",
+
 };
 
 /****************************************************** */

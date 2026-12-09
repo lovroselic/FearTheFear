@@ -83,39 +83,43 @@ DEBUG.checkPoint = function () {
                     DONE RedFashionQueen "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",  gives RoyalDecree (of fetish fashion competence)
                     DONE BarMaiden wants "PearJuice", "OrangeJuice", "Gin" gives GreenKey
                     DONE ApplePicker wants "Apple", "Apple", "Apple" gives Pie
-    PearPicker wants Pear, Pear,Pear gives PearJuice
-    OrangePicker wants Orange, Orange,Orange gives OrangeJuice
+                    DONE PearPicker wants "Pear", "Pear","Pear" gives PearJuice
+                    DONE OrangePicker wants "Orange", "Orange","Orange" gives OrangeJuice
     
-
+    
+    PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom" gives 
     Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives
 
-    bH cellar holds Champagne?
+    ideas?
+    -bH cellar holds some expensive  drink
 
     essenttial scrolls: 
            
     items:
-    "PearJuice", 
-    "OrangeJuice", 
-    "Gin",
-    "IronOre", 
-    "IronOre"
-
+                DONE "PearJuice", PearPicker )(47)
+                DONE "OrangeJuice", OrangePicker (45)
+                DONE "Gin", (32)
                 DONE KeyMouldBlueprint Zmija (32)
                 DONE BrownLeatherBoots Huntress (31)
                 DONE KeyMould (36)
                 DONE EmeraldIngots -> EmeraldCollector (33)
                 DONE RubyIngots -> RubyCollector (33)
                 DONE KeyMould -< Mouldy(in Mines), 
-
-    Apple, 
-    Apple, 
-    Apple
+                DONE Apple, (46)
+                DONE Apple, (40)
+                DONE Apple (37)
+                DONE "Orange", (46)
+                DONE "Orange", (39)
+                DONE "Orange" (47)
+                DONE "Pear", (46)
+                DONE "Pear", (40)
+                DONE "Pear" (33)
                 DONE "Pie", ApplePicker (46)
     "Pizza", 
     "ChocolateCake"
-    "BabySheep", 
-    "Chicken", 
-    "LittlePiggy"
+                DONE "BabySheep", (39)
+                DONE "Chicken", (30)
+                DONE "LittlePiggy" (37)
     
                 DONE JeweledCrown Crowny (34)
                 DONE PhotoId Forgeress (50)
@@ -143,8 +147,8 @@ DEBUG.checkPoint = function () {
      Diamond, 
      Amethyst, 
      Sapphire
-     "RedPump", 
-     "RedPump",
+                DONE "RedPump", (36)
+                DONE "RedPump", (54)
      "RedLetherPanties", 
      "RedLeatherDress", 
      "RedLeatherBra"
@@ -162,7 +166,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 45; //56
+    GAME.level = 30; //32
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -211,7 +215,9 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        //"Apple", "Apple", "Apple",
+        "RedMushroom", "GreenMushroom", "YellowMushroom",
+        "Pear", "Pear", "Pear",
+        //"Orange", "Orange", "Orange",
         "Pie", "Pizza", "ChocolateCake",
         //"PearJuice", "OrangeJuice", "Gin",
         //"RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
@@ -315,7 +321,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.2",
+    VERSION: "0.21.3",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

@@ -2477,6 +2477,15 @@ const STATIC_OBJECT = {
         texture: "PalmbaseColor",
         material: MATERIAL.standard,
     },
+    CAULDRON: {
+        name: "Cauldron",
+        category: "static_object",
+        element: "CAULDRON",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "CauldronTexture",
+        material: MATERIAL.metal,
+    },
 };
 
 const MOVABLE_INTERACTION_OBJECT = {
@@ -6223,6 +6232,32 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    PickPeara: {
+        name: "PickPeara",
+        sprite: "PickPeara",
+        category: 'crest',
+        voice: "Female2",
+        wants: ["Pear", "Pear", "Pear"],
+        gives: "PearJuice",
+        text: {
+            intro: `Admiring my pears, Princess? Take a good look, then put those hands to work. Bring me three ripe, shapely ones, and you can have a mouthful of my juice.`,
+            progress: `Still short of pears, darling. Keep picking. You can't expect a happy ending from an unfinished harvest.`,
+            conclusion: `Here's your pear juice, Princess. Smooth, sweet and shamelessly satisfying. Do swallow before complimenting me. I'd like to hear how much you enjoyed it.`,
+        },
+    },
+    PickOranger: {
+        name: "PickOranger",
+        sprite: "PickOranger",
+        category: 'crest',
+        voice: "Female5",
+        wants: ["Orange", "Orange", "Orange"],
+        gives: "OrangeJuice",
+        text: {
+            intro: `Fancy slurping my juice, Princess? Bring me three firm, round oranges. Get your hands on them, darling. Fondle, I mean handle them with care. I promise the squeezing will be worth it.`,
+            progress: `Don't stop now, darling. I still need more oranges. A promising handful is lovely, but I expect you to finish what you started.`,
+            conclusion: `Here's your orange juice, Princess. Freshly squeezed, just for you. Slurp slowly. I do enjoy watching a girl savour the fruits of her labour.`,
+        },
+    },
     PickAppler: {
         name: "PickAppler",
         sprite: "PickAppler",
@@ -6978,6 +7013,21 @@ const FIRE_TYPES = {
         gate: 1.0,
         texture_name: "FireTexture2",
         ambientStrength: 2.0,
+        diffuseStrength: 25.0,
+        specularStrength: 1.0,
+    },
+    LowFire: {
+        lightColor: LIGHT_COLORS.fireSoftSubtle,
+        scale: 0.250,
+        gravity: new Float32Array([0, 0.80, 0]),
+        velocity: 0.001,
+        spawnRadius: 0.2,
+        turbulence: 0.0075,
+        damping: 0.975,
+        warp: 0.072,
+        gate: 1.0,
+        texture_name: "FireTexture2",
+        ambientStrength: 1.0,
         diffuseStrength: 25.0,
         specularStrength: 1.0,
     },

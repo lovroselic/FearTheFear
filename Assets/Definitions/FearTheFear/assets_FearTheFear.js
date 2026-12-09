@@ -43,6 +43,7 @@ ElementsToCompile = [
     { shapeName: "BARREL_STATIC_HORIZONTAL", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "TREE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "PALM", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "CAULDRON", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.95 },
 ];
 
 // assets 
@@ -69,7 +70,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj","Palm.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Cauldron.obj",
 ];
 
 LoadModels = [
@@ -1345,6 +1346,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/SofaTexture.webp", name: "SofaTexture" },
     { srcName: "ObjectTextures/TreeTexture.webp", name: "TreeTexture" },
     { srcName: "ObjectTextures/PalmbaseColor.webp", name: "PalmbaseColor" },
+    { srcName: "ObjectTextures/CauldronTexture.webp", name: "CauldronTexture" },
 
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
@@ -1638,6 +1640,9 @@ LoadSprites = [
     { srcName: "EntityPictures/RedFashionQueen.webp", name: "RedFashionQueen" },
     { srcName: "EntityPictures/BeerMaid.webp", name: "BeerMaid" },
     { srcName: "EntityPictures/PickAppler.webp", name: "PickAppler" },
+    { srcName: "EntityPictures/PickOranger.webp", name: "PickOranger" },
+    { srcName: "EntityPictures/PickPeara.webp", name: "PickPeara" },
+    { srcName: "EntityPictures/PointyHatWitch.webp", name: "PointyHatWitch" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },

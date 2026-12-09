@@ -1205,6 +1205,16 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#5eec80",
         },
+        [EXT_MAPDICT.CAULDRON]: {
+            path: new Path2D(`
+                M ${HALF} 0
+                A ${HALF} ${HALF} 0 0 1 ${HALF} ${SIZE}
+                A ${HALF} ${HALF} 0 0 1 ${HALF} 0
+                Z
+                `
+            ),
+            color: "#737475",
+        },
     };
 
 })();
