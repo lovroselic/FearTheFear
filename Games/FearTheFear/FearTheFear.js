@@ -52,20 +52,34 @@ DEBUG.checkPoint = function () {
      
     area 4:
 
-    Scrollshop:
+    Oracles
+        - hidden scrollshop
+        - most famous wines
+
+    Scrollshop (withchut):
            
     Shrines (1999g, dungeon 35):
-                    DONE level1, 1999 all five
+                    DONE all level1, 1999 all five
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
                 DONE ManaGreenRedBootyWall (Mana) wants SilverCoin, GoldCoin (55)
-            
+                DONE HauntedSorceress (Magic) wants GoldCoin, SilverCoin (37)
+                DONE HealingHeels2 (Health) wants "GoldCoin", "CopperCoin" (53)
+                DONE DaggerNinja (Attack) "CopperCoin","CopperCoin" (39)
+    
+                
     Coins:
     CopperCoin, 
     SilverCoin
     SilverCoin, 
     GoldCoin
+    GoldCoin, 
+    SilverCoin
+    GoldCoin, 
+    CopperCoin
+    "CopperCoin",
+    "CopperCoin"
 
     Entities:
                     DONE RoyalClerk (in County manor proof that you are Princess) wants "JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"  gives GoldKey
@@ -85,18 +99,22 @@ DEBUG.checkPoint = function () {
                     DONE ApplePicker wants "Apple", "Apple", "Apple" gives Pie
                     DONE PearPicker wants "Pear", "Pear","Pear" gives PearJuice
                     DONE OrangePicker wants "Orange", "Orange","Orange" gives OrangeJuice
-    
-    
-    PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom" gives 
-    Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives
+                    DONE AlloyaKoreanGold wants "GoldOre", "GoldOre", "GoldOre", gives GoldBar
+    PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom", "ClosDeLaMortelleRecipe" gives ClosDeLaMortelle
+    Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives "RedLetherPanties"
+    VeggieBaby wants "Cabbage", "Carrot", "Potato" gives "ClosDeLaMortelleRecipe"
 
     ideas?
-    -bH cellar holds some expensive  drink
+    wants "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet"
+    
+
+    "Milk", "Egg", "Flour", "ChocolateBar" -> "ChocolateCake"
+    
 
     essenttial scrolls: 
            
     items:
-                DONE "PearJuice", PearPicker )(47)
+                DONE "PearJuice", PearPicker (47)
                 DONE "OrangeJuice", OrangePicker (45)
                 DONE "Gin", (32)
                 DONE KeyMouldBlueprint Zmija (32)
@@ -142,16 +160,22 @@ DEBUG.checkPoint = function () {
                 DONE "WolfHead", (38)
                 DONE "RexHead" (41), 
                 DONE "DeadlyCock", (48)
-    GoldBar,
+                DONE "GoldOre", (42)
+                DONE "GoldOre", (43)
+                DONE "GoldOre" (36)
+                DONE GoldBar, AlloyaKoreanGold (42)
     UraniumBar
      Diamond, 
      Amethyst, 
      Sapphire
                 DONE "RedPump", (36)
                 DONE "RedPump", (54)
+
      "RedLetherPanties", 
      "RedLeatherDress", 
      "RedLeatherBra"
+
+     ClosDeLaMortelleRecipe
 
             
     keys:
@@ -166,7 +190,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 30; //32
+    GAME.level = 32; //32
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -215,8 +239,10 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
+        //"ClosDeLaMortelleRecipe", "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet",
+        //"GoldOre", "GoldOre", "GoldOre",
         "RedMushroom", "GreenMushroom", "YellowMushroom",
-        "Pear", "Pear", "Pear",
+        //"Pear", "Pear", "Pear",
         //"Orange", "Orange", "Orange",
         "Pie", "Pizza", "ChocolateCake",
         //"PearJuice", "OrangeJuice", "Gin",
@@ -321,7 +347,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.3",
+    VERSION: "0.21.4",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

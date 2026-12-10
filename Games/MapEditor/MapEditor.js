@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.28.0",
+    VERSION: "0.28.1",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -1798,13 +1798,12 @@ const GAME = {
                         $("#error_message").html(`Shrine placement not supported on value: ${currentValue}`);
                         return;
                 }
-                dirs = GA.getDirections(grid, MAPDICT.EMPTY);
-                if (dirs.length > 1) {
-                    alert(`Bad shrine position, posible exits ${dirs.length}`);
-                    break;
+                dir = GAME.getSelectedDir();
+                if (dir.same(NOWAY)) {
+                    $("#error_message").html(`Shrine decal placement requires face/direction`);
+                    return;
                 }
-                dirIndex = dirs[0].toInt();
-                $MAP.map.shrines.push(Array(gridIndex, dirIndex, $("#shrine_type")[0].value));
+                $MAP.map.shrines.push(Array(gridIndex, dir.toInt(), $("#shrine_type")[0].value));
                 break;
 
             case "item_shrine":
@@ -1815,13 +1814,12 @@ const GAME = {
                         $("#error_message").html(`Item Shrine placement not supported on value: ${currentValue}`);
                         return;
                 }
-                dirs = GA.getDirections(grid, MAPDICT.EMPTY);
-                if (dirs.length > 1) {
-                    alert(`Bad shrine position, posible exits ${dirs.length}`);
-                    break;
+                dir = GAME.getSelectedDir();
+                if (dir.same(NOWAY)) {
+                    $("#error_message").html(`TRainer decal placement requires face/direction`);
+                    return;
                 }
-                dirIndex = dirs[0].toInt();
-                $MAP.map.trainers.push(Array(gridIndex, dirIndex, $("#item_shrine_type")[0].value));
+                $MAP.map.trainers.push(Array(gridIndex, dir.toInt(), $("#item_shrine_type")[0].value));
                 break;
 
             case "oracle":

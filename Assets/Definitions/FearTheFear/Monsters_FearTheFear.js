@@ -2168,7 +2168,17 @@ const INTERACTION_OBJECT = {
         inventorySprite: "Diamond",
         text: "Diamond? Shiny."
     },
-
+    GoldenGoblet: {
+        name: "GoldenGoblet",
+        category: "interaction_item",
+        element: "GOBLET",
+        scale: 1.0 / 2 ** 3,
+        glueToFloor: true,
+        texture: "GobletTexture",
+        material: MATERIAL.gold,
+        inventorySprite: "GoldenGoblet",
+        text: "Golden goblet? For expensive drinks."
+    },
 
     //skeletal
     Bone: {
@@ -6232,6 +6242,19 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    AlloyaKoreanGold: {
+        name: "AlloyaKoreanGold",
+        sprite: "AlloyaKoreanGold",
+        category: 'crest',
+        voice: "FemaleLow5",
+        wants: ["GoldOre", "GoldOre", "GoldOre"],
+        gives: "GoldBar",
+        text: {
+            intro: `Yes, Princess, it's hot in here. Some of that is the furnace. Bring me three lumps of gold ore and I'll smelt you a bar. Try to concentrate on the metal.`,
+            progress: `Still short of ore, Princess. Fetch the rest. My outfit stretches. My material requirements don't.`,
+            conclusion: `Here's your gold bar, Princess. Beautifully refined. I thought you might appreciate an example.`,
+        },
+    },
     PickPeara: {
         name: "PickPeara",
         sprite: "PickPeara",
@@ -6873,6 +6896,48 @@ const INTERACTION_ENTITY = {
 };
 
 const INTERACTION_SHRINE = {
+    DaggerNinja: {
+        name: "DaggerNinja",
+        sprite: "DaggerNinja",
+        category: 'crest',
+        voice: "Female5",
+        wants: ["CopperCoin", "CopperCoin"],
+        gives: "Attack",
+        level: 1,
+        text: {
+            intro: `Looking an enemy in the eye is terribly noble, Princess. Clever girls stay unseen and make their point from behind. Two copper coins, and I'll improve your attack.`,
+            progress: `The fee is still incomplete, Princess. Disappearing is a valuable skill. Returning with the rest would be even more impressive.`,
+            conclusion: `Your attack has improved, Princess. If they see you coming, you've spent far too much effort on the entrance.`,
+        },
+    },
+    HealingHeels2: {
+        name: "HealingHeels2",
+        sprite: "HealingHeels2",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["GoldCoin", "CopperCoin"],
+        gives: "HeartSkill",
+        level: 1,
+        text: {
+            intro: `Worshipping these heels will do wonders for your health, Princess. A gold coin and a copper coin will do wonders for my purse. Such a wholesome arrangement.`,
+            progress: `The offering is still incomplete, Princess. Fetch the rest. You have the gaze of a believer and the budget of a sceptic.`,
+            conclusion: `Your health has increased, Princess. A stronger heart is essential when you see what a decent pair of heels costs.`,
+        },
+    },
+    AmanitaSorceress: {
+        name: "AmanitaSorceress",
+        sprite: "AmanitaSorceress",
+        category: 'crest',
+        voice: "Female4",
+        wants: ["GoldCoin", "SilverCoin"],
+        gives: "Magic",
+        level: 1,
+        text: {
+            intro: `Shrooms inspire powerful magic, Princess. My research consists mostly of visions and enthusiastic nodding. A gold coin and a silver coin, and I'll improve your spellwork. You do look desperate enough.`,
+            progress: `Still short of coins, Princess. Fetch the rest. The mushrooms may speak to me, but none has offered to cover your fee.`,
+            conclusion: `There. Your magic hits harder now. The mushrooms were right. Do keep that to yourself. They're already insufferably smug.`,
+        },
+    },
     ManaGreenRedBootyWall: {
         name: "ManaGreenRedBootyWall",
         sprite: "ManaGreenRedBootyWall",

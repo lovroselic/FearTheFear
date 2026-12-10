@@ -65,7 +65,7 @@ LoadObjects = [
     "Amanita.obj", "Snail.obj", "Frog.obj",
     "apple.obj", "crown.obj", "dagger.obj", "mushroom.obj", "skull.obj", "Candle.obj",
     "HornedHelmet.obj", "flask.obj", "pear.obj", "fish.obj", "ErlenFlask.obj", "LongBox.obj",
-    "Goat.obj", "Pillar.obj", "owl.obj", "Stiletto.obj",
+    "Goat.obj", "Pillar.obj", "owl.obj", "Stiletto.obj", "Goblet.obj",
     "Balcony.obj", "Crennel.obj", "Arch.obj", "HalfArch.obj", "Grille.obj", "RoundBound.obj", "Pillar3.obj", "ExtrudedWedge.obj", "BigArch.obj", "CornerWedge.obj",
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
@@ -1415,6 +1415,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/AmethystTexture.webp", name: "AmethystTexture" },
     { srcName: "ObjectTextures/DiamondTexture.webp", name: "DiamondTexture" },
     { srcName: "ObjectTextures/SapphireTexture.webp", name: "SapphireTexture" },
+    { srcName: "ObjectTextures/GobletTexture.webp", name: "GobletTexture" },
 
     /** other monster textures */
     { srcName: "ObjectTextures/RedGoldBat.webp", name: "RedGoldBat" },
@@ -1642,7 +1643,11 @@ LoadSprites = [
     { srcName: "EntityPictures/PickAppler.webp", name: "PickAppler" },
     { srcName: "EntityPictures/PickOranger.webp", name: "PickOranger" },
     { srcName: "EntityPictures/PickPeara.webp", name: "PickPeara" },
+    { srcName: "EntityPictures/AmanitaSorceress.webp", name: "AmanitaSorceress" },
+    { srcName: "EntityPictures/HealingHeels2.webp", name: "HealingHeels2" },
     { srcName: "EntityPictures/PointyHatWitch.webp", name: "PointyHatWitch" },
+    { srcName: "EntityPictures/DaggerNinja.webp", name: "DaggerNinja" },
+    { srcName: "EntityPictures/AlloyaKoreanGold.webp", name: "AlloyaKoreanGold" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
