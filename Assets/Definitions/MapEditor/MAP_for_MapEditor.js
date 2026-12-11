@@ -97,6 +97,7 @@ const TEXTURE_LIST = [
     "Jungle_978", "Jungle_979", "Jungle_980", "Jungle_981", "PineForest_982", "PineForest_983", "PineForest_984", "PineForest_985", "Red_Roof",
     "MossyForest_986", "MossyForest_987", "MossyForest_988", "MossyForest_989",
     "ColdWater1", "ColdWater2", "RollingHills1", "RollingHills2", "CobblestonePavement", "DarkCastleWall1", "DarkCastleWall2",
+    "CeilingBricks_1033", "CeilingBricks_1034", "CeilingBricks_1035", "CeilingBricks_1036",
 ].sort();
 
 /** Decals */

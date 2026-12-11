@@ -53,8 +53,7 @@ DEBUG.checkPoint = function () {
     area 4:
 
     Oracles
-        - hidden scrollshop
-        - most famous wines
+
 
     Scrollshop (withchut):
            
@@ -100,20 +99,31 @@ DEBUG.checkPoint = function () {
                     DONE PearPicker wants "Pear", "Pear","Pear" gives PearJuice
                     DONE OrangePicker wants "Orange", "Orange","Orange" gives OrangeJuice
                     DONE AlloyaKoreanGold wants "GoldOre", "GoldOre", "GoldOre", gives GoldBar
-    PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom", "ClosDeLaMortelleRecipe" gives ClosDeLaMortelle
-    Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives "RedLetherPanties"
-    VeggieBaby wants "Cabbage", "Carrot", "Potato" gives "ClosDeLaMortelleRecipe"
+                    DONE PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom", "ClosDeLaMortelleRecipe" gives ClosDeLaMortelle
+                    DONE Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives "RedLetherPanties"
+                    DONE VeggieBaby wants "Cabbage", "Carrot", "Potato" gives "ClosDeLaMortelleRecipe"
+                    DONE ChocoBaker "Milk", "Egg", "Flour", "ChocolateBar" -> "ChocolateCake"
+                    DONE VisitingEmpress wants "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet" gives RedLeatherBra
+                    DONE Pizzaz wants "Cheese", "Dough", "Ham" gives "Pizza"
+
 
     ideas?
-    wants "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet"
+    
     
 
-    "Milk", "Egg", "Flour", "ChocolateBar" -> "ChocolateCake"
+    
     
 
     essenttial scrolls: 
            
     items:
+                DONE "ChateuCreepVintage70",  (51)
+    "HauntessasTears", 
+                DONE "ClosDeLaMortelle", PointyHatWitch (32)
+    "GoldenGoblet"
+    "Cabbage", 
+    "Carrot", 
+    "Potato", 
                 DONE "PearJuice", PearPicker (47)
                 DONE "OrangeJuice", OrangePicker (45)
                 DONE "Gin", (32)
@@ -133,8 +143,8 @@ DEBUG.checkPoint = function () {
                 DONE "Pear", (40)
                 DONE "Pear" (33)
                 DONE "Pie", ApplePicker (46)
-    "Pizza", 
-    "ChocolateCake"
+                DONE "Pizza", Pizzaz (56)
+                DONE "ChocolateCake" ChocoBaker (50)
                 DONE "BabySheep", (39)
                 DONE "Chicken", (30)
                 DONE "LittlePiggy" (37)
@@ -170,13 +180,21 @@ DEBUG.checkPoint = function () {
      Sapphire
                 DONE "RedPump", (36)
                 DONE "RedPump", (54)
-
-     "RedLetherPanties", 
+                DONE "RedLetherPanties", Hostess (56)
      "RedLeatherDress", 
-     "RedLeatherBra"
+                DONE "RedLeatherBra" VisitingEmpress(50)
 
-     ClosDeLaMortelleRecipe
-
+     "RedMushroom", 
+     "GreenMushroom", 
+     "YellowMushroom", 
+                DONE "ClosDeLaMortelleRecipe" VeggieBaby (56)
+    "Milk", 
+    "Egg", 
+    "Flour", 
+    "ChocolateBar"
+    "Cheese", 
+    "Dough", 
+    "Ham"
             
     keys:
                 DONE Red: RedLockMistress
@@ -190,7 +208,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 32; //32
+    GAME.level = 50; //32
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -239,12 +257,15 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
-        //"ClosDeLaMortelleRecipe", "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet",
+        //"Pizza", "Cheese", "Dough", "Ham",
+        //"Milk", "Egg", "Flour", "ChocolateBar",
+        //"ClosDeLaMortelleRecipe", 
+        //"ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet",
         //"GoldOre", "GoldOre", "GoldOre",
-        "RedMushroom", "GreenMushroom", "YellowMushroom",
+        //"RedMushroom", "GreenMushroom", "YellowMushroom",
         //"Pear", "Pear", "Pear",
         //"Orange", "Orange", "Orange",
-        "Pie", "Pizza", "ChocolateCake",
+        //"Pie", "Pizza", "ChocolateCake",
         //"PearJuice", "OrangeJuice", "Gin",
         //"RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",
         //"RoyalDecree",
@@ -347,7 +368,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.4",
+    VERSION: "0.21.5",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

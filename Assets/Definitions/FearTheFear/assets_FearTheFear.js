@@ -164,6 +164,10 @@ LoadTextures = [
     { srcName: "Wall/IceTexture.webp", name: "IceTexture" },
 
     //wall, floor, ceiling
+    { srcName: "Wall/CeilingBricks_1033.webp", name: "CeilingBricks_1033" },
+    { srcName: "Wall/CeilingBricks_1034.webp", name: "CeilingBricks_1034" },
+    { srcName: "Wall/CeilingBricks_1035.webp", name: "CeilingBricks_1035" },
+    { srcName: "Wall/CeilingBricks_1036.webp", name: "CeilingBricks_1036" },
     { srcName: "Wall/DarkCastleWall1.webp", name: "DarkCastleWall1" },
     { srcName: "Wall/DarkCastleWall2.webp", name: "DarkCastleWall2" },
     { srcName: "Wall/CobblestonePavement.webp", name: "CobblestonePavement" },
@@ -1648,6 +1652,15 @@ LoadSprites = [
     { srcName: "EntityPictures/PointyHatWitch.webp", name: "PointyHatWitch" },
     { srcName: "EntityPictures/DaggerNinja.webp", name: "DaggerNinja" },
     { srcName: "EntityPictures/AlloyaKoreanGold.webp", name: "AlloyaKoreanGold" },
+    { srcName: "EntityPictures/VeggieBaby.webp", name: "VeggieBaby" },
+    { srcName: "EntityPictures/TheHostess.webp", name: "TheHostess" },
+    { srcName: "EntityPictures/ChocoBaker.webp", name: "ChocoBaker" },
+    { srcName: "EntityPictures/VisitingEmpress.webp", name: "VisitingEmpress" },
+    { srcName: "EntityPictures/Pizzaz.webp", name: "Pizzaz" },
+    { srcName: "EntityPictures/Islander.webp", name: "Islander" },
+    { srcName: "EntityPictures/CorriDory.webp", name: "CorriDory" },
+    { srcName: "EntityPictures/Lacy2.webp", name: "Lacy2" },
+    { srcName: "EntityPictures/Circula.webp", name: "Circula" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2094,7 +2107,13 @@ LoadSprites = [
     { srcName: "Items/PearJuice.webp", name: "PearJuice" },
     { srcName: "Items/ChocolateCake.webp", name: "ChocolateCake" },
     { srcName: "Items/PieceOfChocolateCake.webp", name: "PieceOfChocolateCake" },
-    { srcName: "Items/Pizza.webp", name: "Pizza" },
+    { srcName: "Items/Pizza2.webp", name: "Pizza" },
+    { srcName: "Items/ChateuCreepVintage70.webp", name: "ChateuCreepVintage70" },
+    { srcName: "Items/ChocolateBar.webp", name: "ChocolateBar" },
+    { srcName: "Items/ClosDeLaMortelle.webp", name: "ClosDeLaMortelle" },
+    { srcName: "Items/ClosDeLaMortelleRecipe.webp", name: "ClosDeLaMortelleRecipe" },
+    { srcName: "Items/Flour.webp", name: "Flour" },
+    { srcName: "Items/HauntessasTears.webp", name: "HauntessasTears" },
 
     //leather fashion
     { srcName: "Items/BlackLeatherBoots2.png", name: "BlackLeatherBoots" },
@@ -2164,6 +2183,9 @@ LoadSprites = [
     { srcName: "Items/Cabbage.webp", name: "Cabbage" },
     { srcName: "Items/Carrot.webp", name: "Carrot" },
     { srcName: "Items/Potato.webp", name: "Potato" },
+    { srcName: "Items/Cheese.webp", name: "Cheese" },
+    { srcName: "Items/Dough.webp", name: "Dough" },
+    { srcName: "Items/Ham.webp", name: "Ham" },
 
     //books
     { srcName: "Items/YoniBook.webp", name: "YoniBook" },

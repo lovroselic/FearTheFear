@@ -207,6 +207,38 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    Circula: {
+        name: "Circula",
+        sprite: "Circula",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        text: `Clos De La Mortelle? Only Veggie Baby knows how to make it.`,
+        interactionCategory: "oracle",
+    },
+     Lacy2: {
+        name: "Lacy2",
+        sprite: "Lacy2",
+        category: 'crest',
+        voice: "FemaleHigh6",
+        text: `Remember. Most famous wines in this country are Chateu Creep Vintage 70", Hauntessas Tears, and  Clos De La Mortelle.`,
+        interactionCategory: "oracle",
+    },
+    CorriDory: {
+        name: "CorriDory",
+        sprite: "CorriDory",
+        category: 'crest',
+        voice: "Female",
+        text: `Rumor has it that there is a bottle of Chateu Creep Vintage 70 hidden in the cellar of BeerHub.`,
+        interactionCategory: "oracle",
+    },
+    Islander: {
+        name: "Islander",
+        sprite: "Islander",
+        category: 'crest',
+        voice: "FemaleVeryLow6",
+        text: `Did you hear that there is a secret scroll shop in the Witch Hut?`,
+        interactionCategory: "oracle",
+    },
     BlondeChickDeadlyCock: {
         name: "BlondeChickDeadlyCock",
         sprite: "BlondeChickDeadlyCock",
@@ -3095,7 +3127,55 @@ const INTERACTION_ITEM = {
         name: "Potato",
         category: "interaction_item",
         inventorySprite: "Potato",
-        text: "Potato. we could bake it?"
+        text: "Potato. We could bake it?"
+    },
+    ChocolateBar: {
+        name: "ChocolateBar",
+        category: "interaction_item",
+        inventorySprite: "ChocolateBar",
+        text: "Chocolate Bar. Amazing."
+    },
+    ClosDeLaMortelle: {
+        name: "ClosDeLaMortelle",
+        category: "interaction_item",
+        inventorySprite: "ClosDeLaMortelle",
+        text: "ClosDeLaMortelle. The most expensive and disgusting wine ever. Practically a poison."
+    },
+    HauntessasTears: {
+        name: "HauntessasTears",
+        category: "interaction_item",
+        inventorySprite: "HauntessasTears",
+        text: "Hauntessas Tears. Very expensive legendary wine. The rumor has it that the Hauntessa herself had. No. I must not say it loud."
+    },
+    ChateuCreepVintage70: {
+        name: "ChateuCreepVintage70",
+        category: "interaction_item",
+        inventorySprite: "ChateuCreepVintage70",
+        text: "Chateu Creep. Vintage 1970. Very expensive legendary wine."
+    },
+    Flour: {
+        name: "Flour",
+        category: "interaction_item",
+        inventorySprite: "Flour",
+        text: "Flour. I am not a baking girl myself."
+    },
+    Cheese: {
+        name: "Cheese",
+        category: "interaction_item",
+        inventorySprite: "Cheese",
+        text: "Cheese."
+    },
+    Dough: {
+        name: "Dough",
+        category: "interaction_item",
+        inventorySprite: "Dough",
+        text: "Dough."
+    },
+    Ham: {
+        name: "Ham",
+        category: "interaction_item",
+        inventorySprite: "Ham",
+        text: "Ham."
     },
 
     //hair, face, beauty
@@ -3771,6 +3851,12 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "KeyMouldBlueprint",
         text: "Detailed instructions how to make mould for key.",
+    },
+    ClosDeLaMortelleRecipe: {
+        name: "ClosDeLaMortelleRecipe",
+        category: "interaction_item",
+        inventorySprite: "ClosDeLaMortelleRecipe",
+        text: "Detailed instructions how to make ClosDeLaMortelle.",
     },
 
     //weapons, armor, shields
@@ -6242,6 +6328,84 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    Pizzaz: {
+        name: "Pizzaz",
+        sprite: "Pizzaz",
+        category: 'crest',
+        voice: "FemaleHigh",
+        wants: ["Cheese", "Dough", "Ham"],
+        gives: "Pizza",
+        text: {
+            intro: `Feeling hungry, Princess? Bring me dough, cheese and ham. I like a firm base, a generous topping and an oven hot enough to make you blush.`,
+            progress: `I'm still waiting for the rest, darling. You're very good at getting me heated up. Let's see if you can get dinner on the table.`,
+            conclusion: `Here's your pizza, Princess. Hot, cheesy and best eaten with your hands. If you lick your fingers, I'll take it as a compliment.`,
+        },
+    },
+    VisitingEmpress: {
+        name: "VisitingEmpress",
+        sprite: "VisitingEmpress",
+        category: 'crest',
+        voice: "FemaleLow5",
+        wants: ["ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet"],
+        gives: "RedLeatherBra",
+        text: {
+            intro: `Be useful, Princess. I require your country's legendary wines. Red, gold and green. And a golden goblet, naturally. I represent an empire. Kindly arrange something worth toasting.`,
+            progress: `My order remains incomplete, Princess. Attend to it. At home, this sort of service ends careers. Occasionally dynasties.`,
+            conclusion: `Prinshess... shplendid wines. Bit warm, though. Off with this wretched red leather bra! Here, keep it. An imperial decoration. Don't tell the ambassador.`,
+        },
+    },
+    ChocoBaker: {
+        name: "ChocoBaker",
+        sprite: "ChocoBaker",
+        category: 'crest',
+        voice: "FemaleLow2",
+        wants: ["Milk", "Egg", "Flour", "ChocolateBar"],
+        gives: "ChocolateCake",
+        text: {
+            intro: `Do you want to dip your tongue in my chocolate beauty, Princess? Bring me ingredients. I'll bake you one of your own. Then that eager tongue can stop making promises.`,
+            progress: `Still missing ingredients, darling. Fetch the rest. You've shown plenty of appetite. Now impress me with a little follow through.`,
+            conclusion: `Here's your chocolate cake, Princess. Get that tongue to work. I'll look away while you pretend you still have table manners.`,
+        },
+    },
+    TheHostess: {
+        name: "TheHostess",
+        sprite: "TheHostess",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["Pie", "Pizza", "ChocolateCake"],
+        gives: "RedLetherPanties",
+        text: {
+            intro: `The kitchen at Rest and Rant is in chaos, Princess. We run out of food. Bring me a pie, a pizza and a chocolate cake. I'll even give you my own red leather panties. Dignity isn't on tonight's menu.`,
+            progress: `Still short of food, Princess. Fetch the rest. The customers are taking the 'Rant' part of our name far too seriously.`,
+            conclusion: `Here are my red leather panties, Princess. You've saved dinner. I'll record this as a catering expense and pray nobody asks for an itemised receipt.`,
+        },
+    },
+    PointyHatWitch: {
+        name: "PointyHatWitch",
+        sprite: "PointyHatWitch",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["RedMushroom", "GreenMushroom", "YellowMushroom", "ClosDeLaMortelleRecipe"],
+        gives: "ClosDeLaMortelle",
+        text: {
+            intro: `Vile brews are my speciality, Princess. Bring me the Clos de la Mortelle recipe and mushrooms in red, green and yellow. The hat makes me qualified. The recipe makes me accurate.`,
+            progress: `Still missing supplies, Princess. Fetch the rest. Improvisation is how a promising vintage becomes a village incident.`,
+            conclusion: `Here's your Clos de la Mortelle, Princess. A remarkable bouquet. Let it breathe. If it breathes back, consider that a sign of quality.`,
+        },
+    },
+    VeggieBaby: {
+        name: "VeggieBaby",
+        sprite: "VeggieBaby",
+        category: 'crest',
+        voice: "FemaleLow6",
+        wants: ["Cabbage", "Carrot", "Potato"],
+        gives: "ClosDeLaMortelleRecipe",
+        text: {
+            intro: `Help with dinner, Princess. Cabbage, carrot and potato, please. In return, I'll share my recipe for Clos de la Mortelle. Vile green things are my speciality. Some of them are even vegetables.`,
+            progress: `Still missing vegetables, love. Fetch the rest. I can't keep passing an unfinished shopping list off as a tasting menu.`,
+            conclusion: `Here's the recipe for Clos de la Mortelle. Guard it carefully, Princess. Our little circle of living experts has just doubled.`,
+        },
+    },
     AlloyaKoreanGold: {
         name: "AlloyaKoreanGold",
         sprite: "AlloyaKoreanGold",
