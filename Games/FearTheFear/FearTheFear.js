@@ -105,8 +105,12 @@ DEBUG.checkPoint = function () {
                     DONE ChocoBaker "Milk", "Egg", "Flour", "ChocolateBar" -> "ChocolateCake"
                     DONE VisitingEmpress wants "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet" gives RedLeatherBra
                     DONE Pizzaz wants "Cheese", "Dough", "Ham" gives "Pizza"
-
-
+                    DONE HornyCowGirl wants "HayBale", "HayBale", "HayBale" gives "Milk"
+                    DONE BlackandBlondeChick "CornPile", "CornPile", "CornPile" gives "Egg"
+                    DONE RedHeadVenus wants "RedLeatherHat","RedSandals", "SunGlasses", "SunScreen", "Towel" gives "Sapphire"
+                    DONE AmethystVenus wants "BlueSwimsuit", "GreenSwimsuit", "MagentaSwimsuit", "RedSwimsuit", "YellowSwimsuit" gives  "Amethyst"
+                    DONE NordicIceGoddess wants  "WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2",  gives "Diamond"
+DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
     ideas?
     
     
@@ -117,13 +121,18 @@ DEBUG.checkPoint = function () {
     essenttial scrolls: 
            
     items:
+    "Beer", 
+    "Beer", 
+    "Beer"
                 DONE "ChateuCreepVintage70",  (51)
     "HauntessasTears", 
                 DONE "ClosDeLaMortelle", PointyHatWitch (32)
     "GoldenGoblet"
-    "Cabbage", 
-    "Carrot", 
-    "Potato", 
+
+                DONE "Cabbage", (40)
+                DONE "Carrot", (54)
+                DONE "Potato", (52)
+                
                 DONE "PearJuice", PearPicker (47)
                 DONE "OrangeJuice", OrangePicker (45)
                 DONE "Gin", (32)
@@ -175,26 +184,29 @@ DEBUG.checkPoint = function () {
                 DONE "GoldOre" (36)
                 DONE GoldBar, AlloyaKoreanGold (42)
     UraniumBar
-     Diamond, 
-     Amethyst, 
-     Sapphire
+                DONE Diamond, NordicIceGoddess (36)
+                DONE Amethyst, AmethystVenus (45)
+                DONE Sapphire RedHeadVenus(45)
                 DONE "RedPump", (36)
                 DONE "RedPump", (54)
                 DONE "RedLetherPanties", Hostess (56)
-     "RedLeatherDress", 
+                DONE "RedLeatherDress", DesertRuberella (44)
                 DONE "RedLeatherBra" VisitingEmpress(50)
 
      "RedMushroom", 
      "GreenMushroom", 
      "YellowMushroom", 
                 DONE "ClosDeLaMortelleRecipe" VeggieBaby (56)
-    "Milk", 
-    "Egg", 
+                DONE cow "Milk", (47)
+                DONE "Egg", BlackandBlondeChick (47)
     "Flour", 
     "ChocolateBar"
     "Cheese", 
     "Dough", 
     "Ham"
+                DONE "HayBale", (44)
+                DONE "HayBale", (57)
+                DONE "HayBale" (49)
             
     keys:
                 DONE Red: RedLockMistress
@@ -208,7 +220,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 50; //32
+    GAME.level = 44; //32
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -257,6 +269,12 @@ DEBUG.checkPoint = function () {
     TITLE.scrolls();
 
     let invItems = [
+        "Beer", "Beer", "Beer",
+        //"WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2",
+        //"BlueSwimsuit", "GreenSwimsuit", "MagentaSwimsuit", "RedSwimsuit", "YellowSwimsuit",
+        //"CornPile", "CornPile", "CornPile",
+        //"HayBale", "HayBale", "HayBale",
+        //"RedLeatherHat","RedSandals", "SunGlasses", "SunScreen", "Towel",
         //"Pizza", "Cheese", "Dough", "Ham",
         //"Milk", "Egg", "Flour", "ChocolateBar",
         //"ClosDeLaMortelleRecipe", 
@@ -368,7 +386,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.5",
+    VERSION: "0.21.6",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

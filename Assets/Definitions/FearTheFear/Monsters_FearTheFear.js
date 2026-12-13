@@ -215,7 +215,7 @@ const ORACLE_TYPE = {
         text: `Clos De La Mortelle? Only Veggie Baby knows how to make it.`,
         interactionCategory: "oracle",
     },
-     Lacy2: {
+    Lacy2: {
         name: "Lacy2",
         sprite: "Lacy2",
         category: 'crest',
@@ -3739,6 +3739,30 @@ const INTERACTION_ITEM = {
         inventorySprite: "WhiteLatexPanties",
         text: "Wow, that's hot."
     },
+    WhiteLatexPanties2: {
+        name: "WhiteLatexPanties2",
+        category: "interaction_item",
+        inventorySprite: "WhiteLatexPanties2",
+        text: "Wow, that's hot."
+    },
+    WhiteRubberPanties1: {
+        name: "WhiteRubberPanties1",
+        category: "interaction_item",
+        inventorySprite: "WhiteRubberPanties1",
+        text: "Wow, that's hot."
+    },
+    WhiteRubberPanties2: {
+        name: "WhiteRubberPanties2",
+        category: "interaction_item",
+        inventorySprite: "WhiteRubberPanties2",
+        text: "Wow, that's hot."
+    },
+    WhiteLeatherPanties2: {
+        name: "WhiteLeatherPanties2",
+        category: "interaction_item",
+        inventorySprite: "WhiteLeatherPanties2",
+        text: "Wow, that's hot."
+    },
     WhitePanties: {
         name: "WhitePanties",
         category: "interaction_item",
@@ -4556,6 +4580,18 @@ const INTERACTION_ITEM = {
         category: "interaction_item",
         inventorySprite: "Ink",
         text: "Ink. Needs quill to write something."
+    },
+    CornPile: {
+        name: "CornPile",
+        category: "interaction_item",
+        inventorySprite: "CornPile",
+        text: "Pile of corn kernels. Chicks adore that."
+    },
+    HayBale: {
+        name: "HayBale",
+        category: "interaction_item",
+        inventorySprite: "HayBale",
+        text: "A bale of hay. A food for proper vegetarian."
     },
 
     //scrolls
@@ -6328,6 +6364,85 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    DesertRuberella: {
+        name: "DesertRuberella",
+        sprite: "DesertRuberella",
+        category: 'crest',
+        voice: "FemaleHigh6",
+        wants: ["Beer", "Beer", "Beer"],
+        gives: "RedLeatherDress",
+        text: {
+            intro: `Overdressed? In a latex catsuit and nylon stockings? In the desert? Don't be ridiculous, honey. A girl's gotta do what a girl's gotta do. 
+            Bring me three beers, would you? I'm uncharacteristically thirsty. Must be the weather.`,
+            progress: `I'm still thirsty, honey. Bring the rest. The sun can keep staring, but it could at least buy me a drink.`,
+            conclusion: `Much better. Now, where did I put... ah! A red leather dress. You didn't see a pocket? Darling, that's the point of a hidden pocket. I stole it years ago. Still sexy, though. Take it.`,
+        },
+    },
+    NordicIceGoddess: {
+        name: "NordicIceGoddess",
+        sprite: "NordicIceGoddess",
+        category: 'crest',
+        voice: "FemaleHigh4",
+        wants: ["WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2"],
+        gives: "Diamond",
+        text: {
+            intro: `I'm done with my dip, Princess. Fetch my clothes. All in white, naturally. That dull, colourless rock? You can have it once I'm dressed.`,
+            progress: `I'm still waiting on the rest, darling. I said I was done with the cold. The cold appears to have misunderstood.`,
+            conclusion: `Much better. Take the rock. A diamond? I suppose it's rather pretty if you've never seen an icicle.`,
+        },
+    },
+    AmethystVenus: {
+        name: "AmethystVenus",
+        sprite: "AmethystVenus",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["BlueSwimsuit", "GreenSwimsuit", "MagentaSwimsuit", "RedSwimsuit", "YellowSwimsuit"],
+        gives: "Amethyst",
+        text: {
+            intro: `Blue, green, magenta, red or yellow? How am I supposed to choose without trying them all on? Bring me all five, darling. That boring purple stone? You can have it when I've got my swimsuits.`,
+            progress: `I'm still waiting on the rest, darling. I intend to make a thoroughly informed snap decision.`,
+            conclusion: `There. Take the amethyst. I've decided on red. I knew it would be red, but I wanted to be difficult with confidence.`,
+        },
+    },
+    RedHeadVenus: {
+        name: "RedHeadVenus",
+        sprite: "RedHeadVenus",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        wants: ["RedLeatherHat", "RedSandals", "SunGlasses", "SunScreen", "Towel"],
+        gives: "Sapphire",
+        text: {
+            intro: `I need some bitch stuff. Beach stuff, Princess. A red leather hat and red sandals to match my mane, plus sunglasses, sunscreen and a towel. I'll trade you this dull blue pebble I found in the sand.`,
+            progress: `I'm still missing some beach gear, darling. Fetch the rest. My hair is supposed to be the only thing here that looks like it's on fire.`,
+            conclusion: `Perfect. Take the blue pebble. A sapphire, you say? Still the wrong colour.`,
+        },
+    },
+    BlackandBlondeChick: {
+        name: "BlackandBlondeChick",
+        sprite: "BlackandBlondeChick",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        wants: ["CornPile", "CornPile", "CornPile"],
+        gives: "Egg",
+        text: {
+            intro: `Lay an egg for you? Don't be ridiculous, Princess. Bring me three piles of corn to peck at and I'll give you an egg. I have my sources.`,
+            progress: `Still feeling peckish, Princess. Bring the rest. The egg and I are both waiting.`,
+            conclusion: `Here's your egg, as promised. I said I had my sources. I never said I'd name the hen.`,
+        },
+    },
+    HornyCowGirl: {
+        name: "HornyCowGirl",
+        sprite: "HornyCowGirl",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        wants: ["HayBale", "HayBale", "HayBale"],
+        gives: "Milk",
+        text: {
+            intro: `I'm a strict vegetarian, Princess. Very strict. The menu is hay. Bring me three bales, and once I've had my fill, you can milk me.`,
+            progress: `I'm still hungry, darling. Bring the rest. You can't rush a lady through dinner just because you're thirsty.`,
+            conclusion: `Here's your milk, Princess. Fresh as promised. I'd tell you what gives it that lovely grassy finish, but you've already carried it here.`,
+        },
+    },
     Pizzaz: {
         name: "Pizzaz",
         sprite: "Pizzaz",

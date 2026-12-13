@@ -1661,6 +1661,12 @@ LoadSprites = [
     { srcName: "EntityPictures/CorriDory.webp", name: "CorriDory" },
     { srcName: "EntityPictures/Lacy2.webp", name: "Lacy2" },
     { srcName: "EntityPictures/Circula.webp", name: "Circula" },
+    { srcName: "EntityPictures/HornyCowGirl.webp", name: "HornyCowGirl" },
+    { srcName: "EntityPictures/BlackandBlondeChick.webp", name: "BlackandBlondeChick" },
+    { srcName: "EntityPictures/RedHeadVenus.webp", name: "RedHeadVenus" },
+    { srcName: "EntityPictures/AmethystVenus.webp", name: "AmethystVenus" },
+    { srcName: "EntityPictures/NordicIceGoddess.webp", name: "NordicIceGoddess" },
+    { srcName: "EntityPictures/DesertRuberella.webp", name: "DesertRuberella" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1942,6 +1948,8 @@ LoadSprites = [
     { srcName: "Items/RedCertificate.webp", name: "RedCertificate" },
 
     //items
+    { srcName: "Items/CornPile.webp", name: "CornPile" },
+    { srcName: "Items/HayBale.webp", name: "HayBale" },
     { srcName: "Items/GoldCoin2.webp", name: "GoldCoin" },
     { srcName: "Items/SilverCoin.webp", name: "SilverCoin" },
     { srcName: "Items/CopperCoin.webp", name: "CopperCoin" },
@@ -2168,6 +2176,10 @@ LoadSprites = [
     { srcName: "Items/OrangeThongs.webp", name: "OrangeThongs" },
     { srcName: "Items/RedLeatherBra.webp", name: "RedLeatherBra" },
     { srcName: "Items/RedLetherPanties.webp", name: "RedLetherPanties" },
+    { srcName: "Items/WhiteLatexPanties2.webp", name: "WhiteLatexPanties2" },
+    { srcName: "Items/WhiteLeatherPanties2.webp", name: "WhiteLeatherPanties2" },
+    { srcName: "Items/WhiteRubberPanties1.webp", name: "WhiteRubberPanties1" },
+    { srcName: "Items/WhiteRubberPanties2.webp", name: "WhiteRubberPanties2" },
 
     //fruit, food
     { srcName: "Items/Apple.webp", name: "Apple" },
