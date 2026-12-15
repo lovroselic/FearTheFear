@@ -1824,7 +1824,7 @@ const MAP = {
     ,
     59: {
         name: "Hidden Scroll Shop",
-        data: '{"width":"15","height":"15","depth":3,"map":"BB3AA3BABB3AA18BB2䂂AA2BAA4BB2AA2BB3AA12BAA2BAA3BAA16BAA2BB2AA18BAA3BAA6BAA2BB9AA2BB3AA3BB14䂂BB4ABB8ABB5AA4BAA3BB9ABABB2AA3BB2AA2BB6䂂BB38ÁÁ2BB46䁢BB56ÁBB38ABB7$BÁÁ8BB2ÁÁ6BB39䂂BB2ÁBB39ABB4ÁÁ10BB20ÁÁ67BÁÁ5BÁÁ10BÁBB4ÁBB4ÁÁ4BB11ÁÁ24BB8ABB2","extendedMap":"AA96ࡎࡎ3AA192$AA204㡎㡎3AA153ᡎᡎ3AA6⡎⡎3AA12"}',
+        data: '{"width":"15","height":"15","depth":3,"map":"BB3AA3BABB3AA18BB2䂂AA2BAA4BB2AA2䂂BAA9BAA3BAA2BAA11BAA8BB2AA7BAA11BAA2BAA6BAA5BB9AA2BB2AA3BB9䂂BB4䂂BB3AB䂂BB11AA2BAA3BB9ABABB2AA3BB2AA2BB6䂂BB38ÁÁ2BB46䁢BB56ÁBB38ABB7$BÁÁ8BB2ÁÁ6BB39䂂BB2ÁBB39AA2BB4ÁÁ10BB21ÁÁ67BÁÁ5BÁÁ10BÁBB4ÁBB4ÁÁ4BB11ÁÁ24BB9AA3BB2","extendedMap":"AA96ࡎࡎ3AA192$AA204㡎㡎3AA153ᡎᡎ3AA6⡎⡎3AA12"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1840,11 +1840,11 @@ const MAP = {
         backPanorama: "",
         bottomPanorama: "",
         skyPanorama: "",
-        start: '[33,3]',
+        start: '[182,3]',
         decals: '[[35,7,"FemDommes_17197","picture"],[35,3,"Sconce_6","crest"],[185,3,"Sconce_6","crest"],[190,5,"Sconce_6","crest"],[39,5,"Sconce_6","crest"]]',
         lights: '[[322,1,"Candle56","candle",["1.0","10.0","1.0"]],[352,7,"WallCandle_898","candle",["1.0","10.0","1.0"]],[336,3,"WallCandle_895","candle",["1.0","10.0","1.0"]],[338,5,"Candle71","candle",["1.0","10.0","1.0"]]]',
         gates: '[[222,1,"59.1","32.2","Up"]]',
-        shrines: '[[105,5,"OrangeHalfLifeScrollSeller"],[119,3,"BlackDaggerScrollSeller"],[7,7,"RedShieldScrollSeller"],[217,1,"GreenLuckScrollSeller"],[30,5,"BlueInvisibleScrollSeller"]]',
+        shrines: '[[105,5,"OrangeHalfLifeScrollSeller"],[119,3,"BlackDaggerScrollSeller"],[7,7,"RedShieldScrollSeller"],[217,1,"GreenLuckScrollSeller"],[30,5,"BlueInvisibleScrollSeller"],[44,3,"PinkManaScrollSeller"],[194,3,"YellowBreakArmorScrollSeller"],[180,5,"SilverDestroyWeaponScrollSeller"]]',
         fires: '[[40,3,"Torch"],[191,3,"Torch"],[184,5,"Torch"],[34,5,"Torch"]]',
     }
     ,

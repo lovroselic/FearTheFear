@@ -23,6 +23,39 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    SilverDestroyWeaponScrollSeller: {
+        name: "SilverDestroyWeaponScrollSeller",
+        sprite: "SilverDestroyWeaponScrollSeller",
+        which: "DestroyWeapon",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 666,
+        text: "For a devilishly reasonable 666 gold, this scroll shatters the weapons of nearby enemies. Let them get close enough, Princess. It's much funnier when you can see their faces.",
+        introduce: true,
+        voice: "Female2",
+    },
+    YellowBreakArmorScrollSeller: {
+        name: "YellowBreakArmorScrollSeller",
+        sprite: "YellowBreakArmorScrollSeller",
+        which: "DestroyArmor",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 666,
+        text: "For a devilishly reasonable 666 gold, this scroll melts the armour of any enemy close enough, Princess. Nothing ruins a knight's composure quite like a puddle of trousers.",
+        introduce: true,
+        voice: "Female6",
+    },
+    PinkManaScrollSeller: {
+        name: "PinkManaScrollSeller",
+        sprite: "PinkManaScrollSeller",
+        which: "ReduceManaMore",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 999,
+        text: "For a mere 999 gold, this scroll makes your spells use much less mana, Princess. You can be extravagant with the fireballs and frugal with everything that powers them.",
+        introduce: true,
+        voice: "Female3",
+    },
     BlueInvisibleScrollSeller: {
         name: "BlueInvisibleScrollSeller",
         sprite: "BlueInvisibleScrollSeller",

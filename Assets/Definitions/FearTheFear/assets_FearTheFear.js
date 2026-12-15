@@ -1678,6 +1678,9 @@ LoadSprites = [
     { srcName: "EntityPictures/ManorNewsFramed.webp", name: "ManorNewsFramed" },
     { srcName: "EntityPictures/HeartTattoo.webp", name: "HeartTattoo" },
     { srcName: "EntityPictures/BlueInvisibleScrollSeller.webp", name: "BlueInvisibleScrollSeller" },
+    { srcName: "EntityPictures/PinkManaScrollSeller.webp", name: "PinkManaScrollSeller" },
+    { srcName: "EntityPictures/YellowBreakArmorScrollSeller.webp", name: "YellowBreakArmorScrollSeller" },
+    { srcName: "EntityPictures/SilverDestroyWeaponScrollSeller.webp", name: "SilverDestroyWeaponScrollSeller" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
