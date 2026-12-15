@@ -1420,6 +1420,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/DiamondTexture.webp", name: "DiamondTexture" },
     { srcName: "ObjectTextures/SapphireTexture.webp", name: "SapphireTexture" },
     { srcName: "ObjectTextures/GobletTexture.webp", name: "GobletTexture" },
+    { srcName: "ObjectTextures/UraniumTexture.webp", name: "UraniumTexture" },
 
     /** other monster textures */
     { srcName: "ObjectTextures/RedGoldBat.webp", name: "RedGoldBat" },
@@ -1667,6 +1668,16 @@ LoadSprites = [
     { srcName: "EntityPictures/AmethystVenus.webp", name: "AmethystVenus" },
     { srcName: "EntityPictures/NordicIceGoddess.webp", name: "NordicIceGoddess" },
     { srcName: "EntityPictures/DesertRuberella.webp", name: "DesertRuberella" },
+    { srcName: "EntityPictures/OrangeHalfLifeScrollSeller.webp", name: "OrangeHalfLifeScrollSeller" },
+    { srcName: "EntityPictures/BlackDaggerScrollSeller.webp", name: "BlackDaggerScrollSeller" },
+    { srcName: "EntityPictures/RedShieldScrollSeller.webp", name: "RedShieldScrollSeller" },
+    { srcName: "EntityPictures/GreenLuckScrollSeller.webp", name: "GreenLuckScrollSeller" },
+    { srcName: "EntityPictures/OrangeBeachaBig.webp", name: "OrangeBeachaBig" },
+    { srcName: "EntityPictures/SagaRubra.webp", name: "SagaRubra" },
+    { srcName: "EntityPictures/ApparitiaWine.webp", name: "ApparitiaWine" },
+    { srcName: "EntityPictures/ManorNewsFramed.webp", name: "ManorNewsFramed" },
+    { srcName: "EntityPictures/HeartTattoo.webp", name: "HeartTattoo" },
+    { srcName: "EntityPictures/BlueInvisibleScrollSeller.webp", name: "BlueInvisibleScrollSeller" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },

@@ -57,8 +57,10 @@ DEBUG.checkPoint = function () {
 
     Scrollshop (withchut):
            
-    Shrines (1999g, dungeon 35):
-                    DONE all level1, 1999 all five
+    Shrines (1999g, dungeon 35):                    DONE all level1, 1999 all five
+
+    Shrines (2500g, dungeon 60):
+         DONE Health
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -69,16 +71,16 @@ DEBUG.checkPoint = function () {
     
                 
     Coins:
-    CopperCoin, 
-    SilverCoin
-    SilverCoin, 
-    GoldCoin
-    GoldCoin, 
-    SilverCoin
-    GoldCoin, 
-    CopperCoin
-    "CopperCoin",
-    "CopperCoin"
+                DONE CopperCoin, (57)
+                DONE SilverCoin (51)
+                DONE SilverCoin, (49)
+                DONE GoldCoin (48)
+                DONE GoldCoin, (41)
+                DONE SilverCoin (38)
+                DONE GoldCoin, (40)
+                DONE CopperCoin (46)
+                DONE "CopperCoin",(44)
+                DONE "CopperCoin" (30)
 
     Entities:
                     DONE RoyalClerk (in County manor proof that you are Princess) wants "JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"  gives GoldKey
@@ -110,29 +112,24 @@ DEBUG.checkPoint = function () {
                     DONE RedHeadVenus wants "RedLeatherHat","RedSandals", "SunGlasses", "SunScreen", "Towel" gives "Sapphire"
                     DONE AmethystVenus wants "BlueSwimsuit", "GreenSwimsuit", "MagentaSwimsuit", "RedSwimsuit", "YellowSwimsuit" gives  "Amethyst"
                     DONE NordicIceGoddess wants  "WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2",  gives "Diamond"
-DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
+                    DONE DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
+                    DONE SagaRubra wants "BlueLiquid", "GreenLiquid", "RedLiquid" gives "Ink"
+                    DONE ApapritiaWine wants "PinkHighBoots", "PinkPanties", "PinkBra" gives "HauntessasTears"
+    
     ideas?
     
-    
-
-    
-    
-
     essenttial scrolls: 
            
     items:
-    "Beer", 
-    "Beer", 
-    "Beer"
+                DONE "Beer", (39)
+                DONE "Beer", (50)
+                DONE "Beer" (56)
                 DONE "ChateuCreepVintage70",  (51)
-    "HauntessasTears", 
                 DONE "ClosDeLaMortelle", PointyHatWitch (32)
-    "GoldenGoblet"
-
+                DONE "GoldenGoblet" (51)
                 DONE "Cabbage", (40)
                 DONE "Carrot", (54)
                 DONE "Potato", (52)
-                
                 DONE "PearJuice", PearPicker (47)
                 DONE "OrangeJuice", OrangePicker (45)
                 DONE "Gin", (32)
@@ -157,13 +154,24 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
                 DONE "BabySheep", (39)
                 DONE "Chicken", (30)
                 DONE "LittlePiggy" (37)
-    
                 DONE JeweledCrown Crowny (34)
                 DONE PhotoId Forgeress (50)
                 DONE "PrincessPhoto", (53)
-    "Scroll", 
-    "Quill", 
-    "Ink"
+                DONE "HauntessasTears", ApparitiaWine (43)
+                DONE "PinkHighBoots", (41)
+                DONE "PinkPanties", (38)
+                DONE "PinkBra" (42)
+                DONE UraniumBar (43)
+                DONE "Scroll", (52)
+                DONE "Quill", (31)
+                DONE "Ink" SagaRubra (32)
+                DONE "BlueLiquid", (36)
+                DONE "GreenLiquid", (53)
+                DONE "RedLiquid" (40)
+                DONE "ChocolateBar" (54)
+                DONE "Cheese", (55)
+                DONE "Dough", (48)
+                DONE "Ham" (46)
                 DONE Royaldecree RedFashionQueen (53)
                 DONE IronOre, (43)
                 DONE IronOre (43)
@@ -183,7 +191,6 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
                 DONE "GoldOre", (43)
                 DONE "GoldOre" (36)
                 DONE GoldBar, AlloyaKoreanGold (42)
-    UraniumBar
                 DONE Diamond, NordicIceGoddess (36)
                 DONE Amethyst, AmethystVenus (45)
                 DONE Sapphire RedHeadVenus(45)
@@ -192,18 +199,13 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
                 DONE "RedLetherPanties", Hostess (56)
                 DONE "RedLeatherDress", DesertRuberella (44)
                 DONE "RedLeatherBra" VisitingEmpress(50)
-
-     "RedMushroom", 
-     "GreenMushroom", 
-     "YellowMushroom", 
+                DONE "RedMushroom", (37)
+                DONE "GreenMushroom", (30)
+                DONE "YellowMushroom", (39)
                 DONE "ClosDeLaMortelleRecipe" VeggieBaby (56)
                 DONE cow "Milk", (47)
                 DONE "Egg", BlackandBlondeChick (47)
-    "Flour", 
-    "ChocolateBar"
-    "Cheese", 
-    "Dough", 
-    "Ham"
+                DONE "Flour", (46)
                 DONE "HayBale", (44)
                 DONE "HayBale", (57)
                 DONE "HayBale" (49)
@@ -220,7 +222,7 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 44; //32
+    GAME.level = 59; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -269,7 +271,9 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
     TITLE.scrolls();
 
     let invItems = [
-        "Beer", "Beer", "Beer",
+        //"PinkHighBoots", "PinkPanties", "PinkBra", "HauntessasTears",
+        //"BlueLiquid", "GreenLiquid", "RedLiquid", "Ink",
+        //"Beer", "Beer", "Beer",
         //"WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2",
         //"BlueSwimsuit", "GreenSwimsuit", "MagentaSwimsuit", "RedSwimsuit", "YellowSwimsuit",
         //"CornPile", "CornPile", "CornPile",
@@ -295,8 +299,8 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
         //"BabySheep", "Chicken", "LittlePiggy",
         //"PrincessPhoto", "Scroll", "Quill", "Ink",
         //"Diamond", "Amethyst", "Sapphire", "GoldBar", "UraniumBar",
-        "CopperCoin", "SilverCoin", "GoldCoin",
-        "CopperCoin", "SilverCoin", "GoldCoin",
+        //"CopperCoin", "SilverCoin", "GoldCoin",
+        //"CopperCoin", "SilverCoin", "GoldCoin",
         //"BabyCobra", "BabyPython", "BabyViper",
 
     ];
@@ -307,7 +311,7 @@ DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
     }
 
     let keys = [
-        "Green", "Emerald", "Gold",
+        //"Green", "Emerald", "Gold",
         //"Pink",
         //"Orange", "Cyan", "Purple",
     ];
@@ -386,7 +390,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.6",
+    VERSION: "0.21.7",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

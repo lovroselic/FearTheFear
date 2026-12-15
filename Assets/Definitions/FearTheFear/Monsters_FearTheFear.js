@@ -23,6 +23,74 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    BlueInvisibleScrollSeller: {
+        name: "BlueInvisibleScrollSeller",
+        sprite: "BlueInvisibleScrollSeller",
+        which: "Invisibility",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 999,
+        text: "Invisibility for Dummies. Just 999 gold, Princess. I'd show you a satisfied customer, but the scroll works.",
+        introduce: true,
+        voice: "FemaleVeryLow4",
+    },
+    HeartTattoo: {
+        name: "HeartTattoo",
+        sprite: "HeartTattoo",
+        which: "health",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "HeartSkill",
+        price: 2500,
+        level: 1,
+        text: "I'm so hot the glaciers have filed a complaint, Princess. For 2500 gold, I'll raise your health too. What can I say? Even my prices are warming up.",
+        introduce: true,
+        voice: "Female3",
+    },
+    GreenLuckScrollSeller: {
+        name: "GreenLuckScrollSeller",
+        sprite: "GreenLuckScrollSeller",
+        which: "VeryLucky",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 666,
+        text: "Boost your luck, for you just 666 gold.",
+        introduce: true,
+        voice: "FemaleVeryLow4",
+    },
+    RedShieldScrollSeller: {
+        name: "RedShieldScrollSeller",
+        sprite: "RedShieldScrollSeller",
+        which: "BoostArmor",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 666,
+        text: "Boost your defences, for you just 666 gold.",
+        introduce: true,
+        voice: "FemaleHigh5",
+    },
+    BlackDaggerScrollSeller: {
+        name: "BlackDaggerScrollSeller",
+        sprite: "BlackDaggerScrollSeller",
+        which: "BoostWeapon",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 999,
+        text: "Boost your heel sharpness, for you just 999 gold.",
+        introduce: true,
+        voice: "FemaleLow6",
+    },
+    OrangeHalfLifeScrollSeller: {
+        name: "OrangeHalfLifeScrollSeller",
+        sprite: "OrangeHalfLifeScrollSeller",
+        which: "HalfLife",
+        category: 'crest',
+        interactionCategory: 'scrollshop',
+        price: 999,
+        text: "Melt their health? HalfLife scroll, reduced price, just for you, 999 gold.",
+        introduce: true,
+        voice: "FemaleLow3",
+    },
     RedWhipper: {
         name: "RedWhipper",
         sprite: "RedWhipper",
@@ -107,7 +175,6 @@ const SHRINE_TYPE = {
         which: "Flight",
         category: 'crest',
         interactionCategory: 'scrollshop',
-        inventorySprite: "HeartSkill",
         price: 500,
         text: `In case you need a spare, you can buy a Flight scroll for a mere 500 gold.`,
         introduce: true,
@@ -207,6 +274,23 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    ManorNewsFramed: {
+        name: "ManorNewsFramed",
+        sprite: "ManorNewsFramed",
+        category: 'crest',
+        voice: "News",
+        text: `Breaking news from Dungeon Network: All contact with Castle Creep has been lost. We fear the worst. Please let it be anything but DeMonique Scariette McFear. 
+    The kingdom's hopes now rest at the Princess's feet. Her heels, to be precise. May she return swiftly and deliver us from badly dressed evil.`,
+        interactionCategory: "oracle",
+    },
+    OrangeBeachaBig: {
+        name: "OrangeBeachaBig",
+        sprite: "OrangeBeachaBig",
+        category: 'crest',
+        voice: "FemaleHigh2",
+        text: `Hey! Move on. Stop blocking the sun!`,
+        interactionCategory: "oracle",
+    },
     Circula: {
         name: "Circula",
         sprite: "Circula",
@@ -2348,7 +2432,7 @@ const INTERACTION_OBJECT = {
         glueToFloor: true,
         texture: "RedMetal",
         inventorySprite: "RedBar",
-        material: MATERIAL.standard,
+        material: MATERIAL.metal,
         text: "Wow. Infernal red metal."
     },
     SilverBar: {
@@ -2361,6 +2445,17 @@ const INTERACTION_OBJECT = {
         inventorySprite: "SilverBar",
         material: MATERIAL.silver,
         text: "Silver. Malleable."
+    },
+    UraniumBar: {
+        name: "UraniumBar",
+        category: "interaction_item",
+        element: "BAR",
+        scale: 1.2 / 2 ** 4,
+        glueToFloor: true,
+        texture: "UraniumTexture",
+        inventorySprite: "UraniumBar",
+        material: MATERIAL.metal,
+        text: "Uranium. My radio will be active again."
     },
 
     //books
@@ -6364,6 +6459,33 @@ const MONSTER_TYPE = {
 };
 
 const INTERACTION_ENTITY = {
+    ApparitiaWine: {
+        name: "ApparitiaWine",
+        sprite: "ApparitiaWine",
+        category: 'crest',
+        voice: "Apparitia",
+        wants: ["PinkHighBoots", "PinkPanties", "PinkBra"],
+        gives: "HauntessasTears",
+        text: {
+            intro: `I had to leg it when you and Hauntessa went to war, didn't I? 
+            Now I fancy lookin' pretty in pink. Bring us the boots, bra and knickers, all pink, and you can 'ave one of the last bottles of Hauntessa's Tears. Fair trade, innit?`,
+            progress: `Still short of pink, love. Go on, fetch the rest. I've done enough makin' do since the war.`,
+            conclusion: `Look at me. Pretty in pink at last! 'Ere, take the Hauntessa's Tears. One of the last bottles in the world, that is. Go easy with the cork. I've survived enough bangs for one lifetime.`,
+        },
+    },
+    SagaRubra: {
+        name: "SagaRubra",
+        sprite: "SagaRubra",
+        category: 'crest',
+        voice: "FemaleLow3",
+        wants: ["BlueLiquid", "GreenLiquid", "RedLiquid"],
+        gives: "Ink",
+        text: {
+            intro: `Red, green and blue make white? What a crock of shit. Bring me all three colours in bottles, Princess. I'll show you what happens when you mix things you can actually spill.`,
+            progress: `I'm still waiting on the rest, Princess. I intend to make ink dark enough to redact the argument.`,
+            conclusion: `There. Black as midnight. Proper ink. If anyone still insists it should be white, invite them to test it on their best shirt.`,
+        },
+    },
     DesertRuberella: {
         name: "DesertRuberella",
         sprite: "DesertRuberella",
