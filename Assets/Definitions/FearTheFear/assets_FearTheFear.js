@@ -44,6 +44,7 @@ ElementsToCompile = [
     { shapeName: "TREE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "PALM", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "CAULDRON", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.95 },
+    { shapeName: "STATIC_WARDROBE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
 ];
 
 // assets 
@@ -70,7 +71,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Cauldron.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Cauldron.obj", "StaticWardrobe.obj",
 ];
 
 LoadModels = [
@@ -1421,6 +1422,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/SapphireTexture.webp", name: "SapphireTexture" },
     { srcName: "ObjectTextures/GobletTexture.webp", name: "GobletTexture" },
     { srcName: "ObjectTextures/UraniumTexture.webp", name: "UraniumTexture" },
+    { srcName: "ObjectTextures/StaticWarderobeTexture.webp", name: "StaticWarderobeTexture" },
 
     /** other monster textures */
     { srcName: "ObjectTextures/RedGoldBat.webp", name: "RedGoldBat" },
@@ -1681,6 +1683,8 @@ LoadSprites = [
     { srcName: "EntityPictures/PinkManaScrollSeller.webp", name: "PinkManaScrollSeller" },
     { srcName: "EntityPictures/YellowBreakArmorScrollSeller.webp", name: "YellowBreakArmorScrollSeller" },
     { srcName: "EntityPictures/SilverDestroyWeaponScrollSeller.webp", name: "SilverDestroyWeaponScrollSeller" },
+    { srcName: "EntityPictures/ChainTeetz.webp", name: "ChainTeetz" },
+    { srcName: "EntityPictures/DaggerTattoo.webp", name: "DaggerTattoo" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },

@@ -23,6 +23,32 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    DaggerTattoo: {
+        name: "DaggerTattoo",
+        sprite: "DaggerTattoo",
+        which: "attack",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "SkillKick",
+        price: 2500,
+        level: 1,
+        text: "Daggers make a fine point, Princess. So do stilettos. For 2500 gold, I'll teach you to get yours across.",
+        introduce: true,
+        voice: "Female6",
+    },
+    ChainTeetz: {
+        name: "ChainTeetz",
+        sprite: "ChainTeetz",
+        which: "defense",
+        category: "crest",
+        interactionCategory: "shrine",
+        inventorySprite: "SkillShield",
+        price: 2500,
+        level: 1,
+        text: "Chain mail from head to toe, Princess. I jingle when I walk, but I've never had to apologise for being underdressed at an ambush. For 2500 gold, I'll teach you to improve your defence. Beginner's rate.",
+        introduce: true,
+        voice: "Female5",
+    },
     SilverDestroyWeaponScrollSeller: {
         name: "SilverDestroyWeaponScrollSeller",
         sprite: "SilverDestroyWeaponScrollSeller",
@@ -2655,6 +2681,15 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "CauldronTexture",
         material: MATERIAL.metal,
+    },
+    STATIC_WARDROBE: {
+        name: "Static_wardrobe",
+        category: "static_object",
+        element: "STATIC_WARDROBE",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "StaticWarderobeTexture",
+        material: MATERIAL.wood,
     },
 };
 

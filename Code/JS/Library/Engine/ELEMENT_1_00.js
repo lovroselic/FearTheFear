@@ -1215,6 +1215,12 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#737475",
         },
+        [EXT_MAPDICT.STATIC_WARDROBE]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
+            ),
+            color: "#d34f32",
+        },
     };
 
 })();

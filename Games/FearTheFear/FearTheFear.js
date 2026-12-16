@@ -60,7 +60,8 @@ DEBUG.checkPoint = function () {
     Shrines (1999g, dungeon 35):                    DONE all level1, 1999 all five
 
     Shrines (2500g, dungeon 60):
-         DONE Health
+         DONE Health;
+         DONE Defense;
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -222,7 +223,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 59; //30, 60, 59
+    GAME.level = 60; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -390,7 +391,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.8",
+    VERSION: "0.21.9",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

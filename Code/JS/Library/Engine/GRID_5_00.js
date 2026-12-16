@@ -108,6 +108,7 @@ const EXT_MAPDICT = {
     //ROUNDBOUND: 7, //duplicated
     PALM: 8,
     CAULDRON: 9,
+    STATIC_WARDROBE: 10,
 
 
     //flags
@@ -209,6 +210,7 @@ const EXT_TO_STATIC_OBJECT = {
     [EXT_MAPDICT.TREE]: "TREE",
     [EXT_MAPDICT.PALM]: "PALM",
     [EXT_MAPDICT.CAULDRON]: "CAULDRON",
+    [EXT_MAPDICT.STATIC_WARDROBE]: "STATIC_WARDROBE",
 
 };
 
