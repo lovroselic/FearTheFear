@@ -222,11 +222,18 @@ DEBUG.checkPoint = function () {
                 DONE Gold: RoyalClerk (53)
 
 
+    current stats
+    HERO.magic = 17;
+    HERO.attack = 19;
+    HERO.defense = 14;
+    HERO.maxMana = 122;
+    HERO.maxHealth = 216;
+
      */
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 60; //30, 60, 59
+    GAME.level = 30; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -394,7 +401,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.12",
+    VERSION: "0.21.13",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

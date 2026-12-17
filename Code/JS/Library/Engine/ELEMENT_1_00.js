@@ -1221,6 +1221,16 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#d34f32",
         },
+        [EXT_MAPDICT.FERN]: {
+            path: new Path2D(`
+                M ${HALF} 0
+                A ${HALF} ${HALF} 0 0 1 ${HALF} ${SIZE}
+                A ${HALF} ${HALF} 0 0 1 ${HALF} 0
+                Z
+                `
+            ),
+            color: "#12dd12",
+        },
     };
 
 })();

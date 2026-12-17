@@ -2717,6 +2717,15 @@ const STATIC_OBJECT = {
         texture: "StaticWarderobeTexture",
         material: MATERIAL.wood,
     },
+    FERN: {
+        name: "Fern",
+        category: "static_object",
+        element: "FERN",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "FernTexture",
+        material: MATERIAL.standard,
+    },
 };
 
 const MOVABLE_INTERACTION_OBJECT = {
