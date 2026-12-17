@@ -1984,7 +1984,7 @@ LoadSprites = [
     { srcName: "Items/Milk.png", name: "Milk" },
     { srcName: "Items/Acorn.png", name: "Acorn" },
     { srcName: "Items/Chestnut.png", name: "Chestnut" },
-    { srcName: "Items/Walnut.png", name: "Walnut" },
+    { srcName: "Items/Walnut2.png", name: "Walnut" },
     { srcName: "Items/Crown.webp", name: "Crown" },
     { srcName: "Items/GoldenScepter.webp", name: "GoldenScepter" },
     { srcName: "Items/Document.webp", name: "Document" },
