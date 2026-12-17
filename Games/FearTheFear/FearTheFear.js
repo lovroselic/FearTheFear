@@ -62,6 +62,9 @@ DEBUG.checkPoint = function () {
     Shrines (2500g, dungeon 60):
          DONE Health;
          DONE Defense;
+         DONE MAGIC
+         DONE Attack;
+         DONE Mana
             
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
@@ -391,7 +394,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.9",
+    VERSION: "0.21.10",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

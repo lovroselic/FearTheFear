@@ -1685,6 +1685,8 @@ LoadSprites = [
     { srcName: "EntityPictures/SilverDestroyWeaponScrollSeller.webp", name: "SilverDestroyWeaponScrollSeller" },
     { srcName: "EntityPictures/ChainTeetz.webp", name: "ChainTeetz" },
     { srcName: "EntityPictures/DaggerTattoo.webp", name: "DaggerTattoo" },
+    { srcName: "EntityPictures/PentagramTattoo.webp", name: "PentagramTattoo" },
+    { srcName: "EntityPictures/FumingNylony.webp", name: "FumingNylony" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },

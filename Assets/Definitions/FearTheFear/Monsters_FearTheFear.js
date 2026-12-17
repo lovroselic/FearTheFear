@@ -23,6 +23,32 @@ const SCROLL_TYPE = [
 ];
 
 const SHRINE_TYPE = {
+    FumingNylony: {
+        name: "FumingNylony",
+        sprite: "FumingNylony",
+        which: "mana",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "ManaSkill",
+        price: 2500,
+        level: 1,
+        text: "Admire the nylons, Princess. Ignore the fumes. For 2500 gold, this vile green brew will increase your mana capacity. If it tasted nice, I'd charge extra.",
+        introduce: true,
+        voice: "Female3",
+    },
+    PentagramTattoo: {
+        name: "PentagramTattoo",
+        sprite: "PentagramTattoo",
+        which: "magic",
+        category: 'crest',
+        interactionCategory: 'shrine',
+        inventorySprite: "SkillFireball",
+        price: 2500,
+        level: 1,
+        text: "For 2500 gold, Princess, I'll teach you to throw a fireball that does more than set the mood.",
+        introduce: true,
+        voice: "Female4",
+    },
     DaggerTattoo: {
         name: "DaggerTattoo",
         sprite: "DaggerTattoo",

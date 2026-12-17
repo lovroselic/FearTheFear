@@ -1850,7 +1850,7 @@ const MAP = {
     ,
     60: {
         name: "Temple of Vajayay",
-        data: '{"width":"23","height":"13","depth":2,"map":"BB2AA2BAA4BB2AA8BAA20BAA24BAA21BB2ABB2ABAA5BAA20BB4AA6BB13AA2BB15AA3BB8ABB7ABB2ABABB8AA2BB2ABB8ABB7ABB18ABB20ABB16ABB9ABB2䁢BB50Á䂂BB74ÁBB6$BB2ÁBB11ÁBÁBB5ÁÁ2BB18䂂ABB9䂂BB23ÁÁ43BÁÁ24BÁÁ19BÁBÁÁ5BB7","extendedMap":"AA95㡆ࡖAA97$AA83㡆AA27ోAA131ᡆAA5ࡖAࡖAA5ࡖAA51㡆AA2㡆AA3ࡖAࡖAA7ᡆAA4ᡆAA9ࡖAA47ᡆAA12ࡖA"}',
+        data: '{"width":"23","height":"13","depth":2,"map":"BB2AA2BAA4BB2AA8BAA20BAA24BAA21BB2ABB2ABAA5BAA20BB4AA6BB13AA2BB15AA3BB8ABB7ABB2ABABB8AA2BB2ABB8ABB7ABB18ABB20ABB16ABB9ABB2䁢BB50Á䂂BB69ÁBB6$BB2ÁBB11ÁBÁBB5ÁÁ2BB18䂂䂂2ABB10䂂BB25ÁÁ43BÁÁ24BÁÁ19BÁBÁÁ5BB8","extendedMap":"AA95㡆ࡖAA97$AA83㡆AA27ోAA131ᡆAA5ࡖAࡖAA5ࡖAA51㡆AA2㡆AA3ࡖAࡖAA7ᡆAA4ᡆAA9ࡖAA47ᡆAA12ࡖA"}',
         dungeonAmbience: 0,
         sg: 0,
         maxSpawned: 6,
@@ -1866,11 +1866,11 @@ const MAP = {
         backPanorama: "",
         bottomPanorama: "",
         skyPanorama: "",
-        start: '[190,1]',
+        start: '[223,7]',
         decals: '[[163,7,"WallSconce_662","crest"],[205,7,"WallSconce_662","crest"]]',
         lights: '[[356,7,"Candle68","dimCandle",["1.0","10.0","1.0"]],[374,7,"WallCandle_899","dimCandle",["1.0","10.0","1.0"]],[384,7,"WallCandle_910","dimCandle",["1.0","10.0","1.0"]]]',
         gates: '[[11,7,"60.1","57.3","Up"]]',
-        shrines: '[[287,1,"HeartTattoo"],[278,1,"ChainTeetz"],[282,1,"DaggerTattoo"]]',
+        shrines: '[[287,1,"HeartTattoo"],[278,1,"ChainTeetz"],[282,1,"DaggerTattoo"],[292,1,"PentagramTattoo"],[296,1,"FumingNylony"]]',
         fires: '[[186,1,"Torch"],[228,1,"Torch"]]',
         static_objects: '[[98,10,0]]',
     }
