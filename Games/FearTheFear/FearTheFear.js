@@ -33,8 +33,8 @@ DEBUG.INF_MANA = false;
 DEBUG.checkPoint = function () {
     /**
      * level reqs
-     * - entity, oracle, shrine
-     * - item, object
+            * - entity, oracle, shrine
+            * - item, object
      * - light
      * - gold
      * - container
@@ -46,6 +46,7 @@ DEBUG.checkPoint = function () {
      * - monster
      * - trigger
      */
+
     /**
      * 
      * 
@@ -233,7 +234,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 30; //30, 60, 59
+    GAME.level = 35; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -401,7 +402,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.14",
+    VERSION: "0.21.15",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

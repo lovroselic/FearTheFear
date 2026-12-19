@@ -1465,6 +1465,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/DeadlyCock.webp", name: "DeadlyCock" },
     { srcName: "ObjectTextures/GreatChick.webp", name: "GreatChick" },
     { srcName: "ObjectTextures/SheepTexture.webp", name: "SheepTexture" },
+    { srcName: "ObjectTextures/VikingTexrure.webp", name: "VikingTexrure" },
 ];
 
 LoadAudio = [
@@ -1690,6 +1691,10 @@ LoadSprites = [
     { srcName: "EntityPictures/DaggerTattoo.webp", name: "DaggerTattoo" },
     { srcName: "EntityPictures/PentagramTattoo.webp", name: "PentagramTattoo" },
     { srcName: "EntityPictures/FumingNylony.webp", name: "FumingNylony" },
+    { srcName: "EntityPictures/FetishBabe2.webp", name: "FetishBabe2" },
+    { srcName: "EntityPictures/NewDarka1.webp", name: "NewDarka1" },
+    { srcName: "EntityPictures/RubberThongDomme.webp", name: "RubberThongDomme" },
+    { srcName: "EntityPictures/BlackTransaBlackBoots.webp", name: "BlackTransaBlackBoots" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },

@@ -359,6 +359,38 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    BlackTransaBlackBoots: {
+        name: "BlackTransaBlackBoots",
+        sprite: "BlackTransaBlackBoots",
+        category: 'crest',
+        voice: "FemaleLow2",
+        text: `I am trans, Princess. Can you see? I have trans parent outfit.`,
+        interactionCategory: "oracle",
+    },
+    RubberThongDomme: {
+        name: "RubberThongDomme",
+        sprite: "RubberThongDomme",
+        category: 'crest',
+        voice: "FemaleLow3",
+        text: `Some scrolls work best when a whole crowd has you cornered, Princess. Monsters, darling. I meant monsters.`,
+        interactionCategory: "oracle",
+    },
+    NewDarka1: {
+        name: "NewDarka1",
+        sprite: "NewDarka1",
+        category: 'crest',
+        voice: "FemaleLow4",
+        text: `Mind your mana, Princess. Once it runs out, that fireball is just a rude gesture.`,
+        interactionCategory: "oracle",
+    },
+    FetishBabe2: {
+        name: "FetishBabe2",
+        sprite: "FetishBabe2",
+        category: 'crest',
+        voice: "FemaleLow6",
+        text: `Mind your health, Princess. Running out is terribly bad for you.`,
+        interactionCategory: "oracle",
+    },
     ManorNewsFramed: {
         name: "ManorNewsFramed",
         sprite: "ManorNewsFramed",
@@ -4639,7 +4671,7 @@ const INTERACTION_ITEM = {
         name: "Quill",
         category: "interaction_item",
         inventorySprite: "Quill",
-        text: "Quill? For writing, I guess?."
+        text: "Quill? For writing, I guess?"
     },
 
     //holy symbols
@@ -5382,6 +5414,7 @@ const MONSTER_TYPE = {
     },
     Viking: {
         name: "Viking",
+        texture: "VikingTexrure",
         model: "Viking",
         scale: 1.1 / 2 ** 8,
         rotateToNorth: Math.PI,
