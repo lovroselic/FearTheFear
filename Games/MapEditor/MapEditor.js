@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.28.1",
+    VERSION: "0.28.2",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
