@@ -372,6 +372,7 @@ const SPAWN_TOOLS = {
             const grid = GA.indexToGrid(S[0]);
             GA.addShrine(grid);
             const face = DirectionToFace(Vector.fromInt(S[1]));
+            console.warn("S[2]", S[2]);
             INTERACTIVE_DECAL3D.add(new Oracle(grid, face, ORACLE_TYPE[S[2]]));
         }
     },

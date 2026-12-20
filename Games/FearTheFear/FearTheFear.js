@@ -42,6 +42,7 @@ DEBUG.checkPoint = function () {
      * - scroll
      * - mana/health
      * - decal
+     * static obj
      * - lair
      * - monster
      * - trigger
@@ -234,7 +235,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 36; //30, 60, 59
+    GAME.level = 40; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -402,7 +403,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.17",
+    VERSION: "0.21.18",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

@@ -359,6 +359,22 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    OrangeBitch2: {
+        name: "OrangeBitch2",
+        sprite: "OrangeBitch2",
+        category: 'crest',
+        voice: "FemaleLow6",
+        text: `I'm on holiday, Princess. If it's urgent, tell the tide. It might come back to you.`,
+        interactionCategory: "oracle",
+    },
+    OrangeBitch1: {
+        name: "OrangeBitch1",
+        sprite: "OrangeBitch1",
+        category: 'crest',
+        voice: "FemaleLow5",
+        text: `I'm enjoying the beach, Princess. If you need a quest, try getting out of my sunlight.`,
+        interactionCategory: "oracle",
+    },
     BlackTransaBlackBoots: {
         name: "BlackTransaBlackBoots",
         sprite: "BlackTransaBlackBoots",
