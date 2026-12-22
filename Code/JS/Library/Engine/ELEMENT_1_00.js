@@ -1231,6 +1231,18 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#12dd12",
         },
+        [EXT_MAPDICT.BREEN_DESK]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
+            ),
+            color: "#b79910",
+        },
+        [EXT_MAPDICT.DRESSER]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
+            ),
+            color: "#f6cb0b",
+        },
     };
 
 })();

@@ -136,6 +136,15 @@ const MATERIAL = {
         0.0,                // metallic
         0.03                // fresnelStrength
     ),
+    polishedWood: new Material(
+        [0.20, 0.12, 0.06], // ambientColor
+        [0.45, 0.35, 0.18], // diffuseColor
+        LIGHT_COLORS.weakNeutral,
+        0.10,               // shininess: becomes 12.8
+        0.15,               // roughness
+        0.0,                // metallic
+        0.33                // fresnelStrength
+    ),
     metal: new Material(
         [0.20, 0.20, 0.20], // ambientColor
         LIGHT_COLORS.mediumNeutral,

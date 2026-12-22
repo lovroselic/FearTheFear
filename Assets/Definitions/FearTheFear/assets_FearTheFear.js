@@ -46,6 +46,8 @@ ElementsToCompile = [
     { shapeName: "CAULDRON", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.95 },
     { shapeName: "STATIC_WARDROBE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "FERN", collisionMode: "NONE", occlusionType: "PASS", passable: true },
+    { shapeName: "BREEN_DESK", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "DRESSER", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
 ];
 
 // assets 
@@ -73,7 +75,7 @@ LoadObjects = [
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
     "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj",
 ];
 
 LoadModels = [
@@ -86,7 +88,7 @@ LoadModels = [
     "Astro.gltf", "Basilisk.gltf", "Raptor.gltf", "DinoAir.gltf", "Hulk.gltf", "GhostFace.gltf",
     "Rex.gltf", "Drax.gltf", "MissWhite.gltf", "Skeleton.gltf", "Devilla.gltf",
     "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf",
-    "Lion.gltf", "Serpent.gltf",
+    "Lion.gltf", "Serpent.gltf", "BlackWidow.gltf", "Revenant.gltf",
 ];
 
 LoadTextures = [
@@ -1358,6 +1360,9 @@ LoadTextures = [
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
     { srcName: "ObjectTextures/DarkPainWoodenTexture.webp", name: "DarkPainWoodenTexture" },
+    { srcName: "ObjectTextures/BreenDeskTexture.webp", name: "BreenDeskTexture" },
+    { srcName: "ObjectTextures/DresserTexture.webp", name: "DresserTexture" },
+
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
@@ -1697,7 +1702,10 @@ LoadSprites = [
     { srcName: "EntityPictures/BlackTransaBlackBoots.webp", name: "BlackTransaBlackBoots" },
     { srcName: "EntityPictures/OrangeBitch1.webp", name: "OrangeBitch1" },
     { srcName: "EntityPictures/OrangeBitch2.webp", name: "OrangeBitch2" },
-    
+    { srcName: "EntityPictures/JungleCyanGroin.webp", name: "JungleCyanGroin" },
+    { srcName: "EntityPictures/JungleGreyGroin.webp", name: "JungleGreyGroin" },
+    { srcName: "EntityPictures/BootLick.webp", name: "BootLick" },
+
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
     { srcName: "EntityPictures/SnakeSlytheress2.webp", name: "SnakeSlytheress2" },
@@ -2819,6 +2827,26 @@ LoadSprites = [
     { srcName: "ObjDecals/CountyManor.webp", name: "CountyManor" },
 
     //objdecals
+    { srcName: "ObjDecals/Cream_Edged_Ivy.webp", name: "Cream_Edged_Ivy" },
+    { srcName: "ObjDecals/Dense_Deep_Green_Ivy.webp", name: "Dense_Deep_Green_Ivy" },
+    { srcName: "ObjDecals/Dense_Side_Ivy_Left.webp", name: "Dense_Side_Ivy_Left" },
+    { srcName: "ObjDecals/Dense_Side_Ivy_Right.webp", name: "Dense_Side_Ivy_Right" },
+    { srcName: "ObjDecals/Light_Side_Ivy_Left.webp", name: "Light_Side_Ivy_Left" },
+    { srcName: "ObjDecals/Light_Side_Ivy_Right.webp", name: "Light_Side_Ivy_Right" },
+    { srcName: "ObjDecals/SkeleWallDecal_1037.webp", name: "SkeleWallDecal_1037" },
+    { srcName: "ObjDecals/SkeleWallDecal_1038.webp", name: "SkeleWallDecal_1038" },
+    { srcName: "ObjDecals/SkeleWallDecal_1039.webp", name: "SkeleWallDecal_1039" },
+    { srcName: "ObjDecals/SkeleWallDecal_1040.webp", name: "SkeleWallDecal_1040" },
+    { srcName: "ObjDecals/SkeleWallDecal_1041.webp", name: "SkeleWallDecal_1041" },
+    { srcName: "ObjDecals/SkeleWallDecal_1042.webp", name: "SkeleWallDecal_1042" },
+    { srcName: "ObjDecals/SkeleWallDecal_1043.webp", name: "SkeleWallDecal_1043" },
+    { srcName: "ObjDecals/SkeleWallDecal_1044.webp", name: "SkeleWallDecal_1044" },
+    { srcName: "ObjDecals/SkullDecal_1045.webp", name: "SkullDecal_1045" },
+    { srcName: "ObjDecals/SkullDecal_1046.webp", name: "SkullDecal_1046" },
+    { srcName: "ObjDecals/SkullDecal_1047.webp", name: "SkullDecal_1047" },
+    { srcName: "ObjDecals/SkullDecal_1048.webp", name: "SkullDecal_1048" },
+    { srcName: "ObjDecals/Sparse_Trailing_Ivy.webp", name: "Sparse_Trailing_Ivy" },
+    { srcName: "ObjDecals/Weathered_Ivy.webp", name: "Weathered_Ivy" },
     { srcName: "ObjDecals/Tree_1003.webp", name: "Tree_1003" },
     { srcName: "ObjDecals/Tree_1004.webp", name: "Tree_1004" },
     { srcName: "ObjDecals/Tree_1005.webp", name: "Tree_1005" },

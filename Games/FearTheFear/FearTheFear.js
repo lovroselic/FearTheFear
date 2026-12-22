@@ -235,7 +235,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 40; //30, 60, 59
+    GAME.level = 37; //30, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -403,7 +403,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.18",
+    VERSION: "0.21.19",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
@@ -506,7 +506,6 @@ const PRG = {
         TITLE.startTitle();
     }
 };
-
 
 /**
  * *******************************************************************************************
@@ -1051,7 +1050,10 @@ const GAME = {
         GAME.level = 1;
         GAME.gold = 13;
 
-        const storeList = ["DECAL3D", "LIGHTS3D", "GATE3D", "VANISHING3D", "ITEM3D", "MISSILE3D", "INTERACTIVE_DECAL3D", "INTERACTIVE_BUMP3D", "ENTITY3D", "EXPLOSION3D", "DYNAMIC_ITEM3D", "LAIR", "FIRE3D"];
+        const storeList = [
+            "DECAL3D", "LIGHTS3D", "GATE3D", "VANISHING3D", "ITEM3D", "MISSILE3D", "INTERACTIVE_DECAL3D",
+            "INTERACTIVE_BUMP3D", "ENTITY3D", "EXPLOSION3D", "DYNAMIC_ITEM3D", "LAIR", "FIRE3D", "STATIC_OBJECT3D",
+        ];
         GAME.STORE = new Store(storeList);
 
         HERO.construct();
