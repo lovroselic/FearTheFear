@@ -2077,7 +2077,9 @@ const DECAL_CRESTS = [
     "GhostWindow_1020", "GhostWindow_1021", "GhostWindow_1022", "GhostWindow_1023", "GhostWindow_1024", "GhostWindow_1025", "GhostWindow_1026", "GhostWindow_1027", "GhostWindow_1028", "GhostWindow_1029", "GhostWindow_1030", "GhostWindow_1031",
     "GhostWindow_1032",
     "Cream_Edged_Ivy", "Dense_Deep_Green_Ivy", "Dense_Side_Ivy_Left", "Dense_Side_Ivy_Right", "Light_Side_Ivy_Left", "Light_Side_Ivy_Right", "SkeleWallDecal_1037", "SkeleWallDecal_1038", "SkeleWallDecal_1039", "SkeleWallDecal_1040", "SkeleWallDecal_1041", "SkeleWallDecal_1042",
-    "SkeleWallDecal_1043", "SkeleWallDecal_1044", "SkullDecal_1045", "SkullDecal_1046", "SkullDecal_1047", "SkullDecal_1048", "Sparse_Trailing_Ivy", "Weathered_Ivy"
+    "SkeleWallDecal_1043", "SkeleWallDecal_1044", "SkullDecal_1045", "SkullDecal_1046", "SkullDecal_1047", "SkullDecal_1048", "Sparse_Trailing_Ivy", "Weathered_Ivy",
+    "Amethyst_Obsidian_Shield", "Bronze_Shield_Knight", "Cathedral_Oak_Bookshelf", "Crimson_Gilded_Knight", "Emerald_Bronze_Shield", "Haunted_Ash_Bookshelf", "Occult_Walnut_Bookshelf", "Onyx_Halberd_Knight", "Ruby_Iron_Shield", "Sapphire_Steel_Shield", "Silver_Oath_Knight", "Skullcarved_Ebony_Bookshelf",
+    
 
 ].sort();
 

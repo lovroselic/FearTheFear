@@ -359,6 +359,22 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    ForbiddenBabe2: {
+        name: "ForbiddenBabe2",
+        sprite: "ForbiddenBabe2",
+        category: 'crest',
+        voice: "Female2",
+        text: `Didn't I see you somewhere before?`,
+        interactionCategory: "oracle",
+    },
+    ForbiddenBabe: {
+        name: "ForbiddenBabe",
+        sprite: "ForbiddenBabe",
+        category: 'crest',
+        voice: "Female",
+        text: `You mean, what Forbidden in Forbidden Forest means? I guess you will found out. Sharpen your heels.`,
+        interactionCategory: "oracle",
+    },
     BootLick: {
         name: "BootLick",
         sprite: "BootLick",
@@ -2807,6 +2823,15 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "DresserTexture",
         material: MATERIAL.polishedWood,
+    },
+    PALM2: {
+        name: "Palm2",
+        category: "static_object",
+        element: "PALM2",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "Palm2Texture",
+        material: MATERIAL.standard,
     },
 };
 
@@ -5516,7 +5541,7 @@ const MONSTER_TYPE = {
         name: "Revenant",
         model: "REVENANT",
         scale: 1.0 / 2 ** 0,
-        rotateToNorth: Math.PI/2,
+        rotateToNorth: Math.PI / 2,
         midHeight: 0.3,
         fly: 0.1,
         deathType: "BloodExplosion",

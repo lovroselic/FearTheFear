@@ -43,6 +43,7 @@ ElementsToCompile = [
     { shapeName: "BARREL_STATIC_HORIZONTAL", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "TREE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "PALM", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "PALM2", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "CAULDRON", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.95 },
     { shapeName: "STATIC_WARDROBE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "FERN", collisionMode: "NONE", occlusionType: "PASS", passable: true },
@@ -74,7 +75,7 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Cauldron.obj", "StaticWardrobe.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
     "Fern.obj", "BreenDesk.obj", "Dresser.obj",
 ];
 
@@ -1356,13 +1357,13 @@ LoadTextures = [
     { srcName: "ObjectTextures/TreeTexture.webp", name: "TreeTexture" },
     { srcName: "ObjectTextures/PalmbaseColor.webp", name: "PalmbaseColor" },
     { srcName: "ObjectTextures/CauldronTexture.webp", name: "CauldronTexture" },
+    { srcName: "ObjectTextures/FernTexture.webp", name: "FernTexture" },
 
     //static objects
     { srcName: "ObjectTextures/TableTexture.webp", name: "TableTexture" },
     { srcName: "ObjectTextures/DarkPainWoodenTexture.webp", name: "DarkPainWoodenTexture" },
     { srcName: "ObjectTextures/BreenDeskTexture.webp", name: "BreenDeskTexture" },
-    { srcName: "ObjectTextures/DresserTexture.webp", name: "DresserTexture" },
-
+    { srcName: "ObjectTextures/Palm2Texture.webp", name: "Palm2Texture" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
@@ -1705,6 +1706,8 @@ LoadSprites = [
     { srcName: "EntityPictures/JungleCyanGroin.webp", name: "JungleCyanGroin" },
     { srcName: "EntityPictures/JungleGreyGroin.webp", name: "JungleGreyGroin" },
     { srcName: "EntityPictures/BootLick.webp", name: "BootLick" },
+    { srcName: "EntityPictures/ForbiddenBabe.webp", name: "ForbiddenBabe" },
+    { srcName: "EntityPictures/ForbiddenBabe2.webp", name: "ForbiddenBabe2" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
@@ -2787,6 +2790,18 @@ LoadSprites = [
 
 
     //directions, signs, trophys
+    { srcName: "ObjDecals/Amethyst_Obsidian_Shield.webp", name: "Amethyst_Obsidian_Shield" },
+    { srcName: "ObjDecals/Bronze_Shield_Knight.webp", name: "Bronze_Shield_Knight" },
+    { srcName: "ObjDecals/Cathedral_Oak_Bookshelf.webp", name: "Cathedral_Oak_Bookshelf" },
+    { srcName: "ObjDecals/Crimson_Gilded_Knight.webp", name: "Crimson_Gilded_Knight" },
+    { srcName: "ObjDecals/Emerald_Bronze_Shield.webp", name: "Emerald_Bronze_Shield" },
+    { srcName: "ObjDecals/Haunted_Ash_Bookshelf.webp", name: "Haunted_Ash_Bookshelf" },
+    { srcName: "ObjDecals/Occult_Walnut_Bookshelf.webp", name: "Occult_Walnut_Bookshelf" },
+    { srcName: "ObjDecals/Onyx_Halberd_Knight.webp", name: "Onyx_Halberd_Knight" },
+    { srcName: "ObjDecals/Ruby_Iron_Shield.webp", name: "Ruby_Iron_Shield" },
+    { srcName: "ObjDecals/Sapphire_Steel_Shield.webp", name: "Sapphire_Steel_Shield" },
+    { srcName: "ObjDecals/Silver_Oath_Knight.webp", name: "Silver_Oath_Knight" },
+    { srcName: "ObjDecals/Skullcarved_Ebony_Bookshelf.webp", name: "Skullcarved_Ebony_Bookshelf" },
     { srcName: "ObjDecals/OrnateCastleCreepPrincessDecal.webp", name: "OrnateCastleCreepPrincessDecal" },
     { srcName: "ObjDecals/RestAndRantTavernPlaque.webp", name: "RestAndRantTavernPlaque" },
     { srcName: "ObjDecals/DarkForestTable.webp", name: "DarkForestTable" },
