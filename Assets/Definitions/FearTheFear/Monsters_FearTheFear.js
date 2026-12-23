@@ -359,6 +359,30 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    ForestBeerDirndlBabe: {
+        name: "ForestBeerDirndlBabe",
+        sprite: "ForestBeerDirndlBabe",
+        category: 'crest',
+        voice: "Female6",
+        text: `Come to the pub. Let's have a beer together.`,
+        interactionCategory: "oracle",
+    },
+    DarkForestLeoCat: {
+        name: "DarkForestLeoCat",
+        sprite: "DarkForestLeoCat",
+        category: 'crest',
+        voice: "Female4",
+        text: `Next time we will see each other, I am going to send you to fetch my pumps.`,
+        interactionCategory: "oracle",
+    },
+    DarkForestBabe: {
+        name: "DarkForestBabe",
+        sprite: "DarkForestBabe",
+        category: 'crest',
+        voice: "Female3",
+        text: `One dungeon, then another, then back to the first. In these heels. How do you manage, Princess? Do your boots hold a grudge too?`,
+        interactionCategory: "oracle",
+    },
     ForbiddenBabe2: {
         name: "ForbiddenBabe2",
         sprite: "ForbiddenBabe2",
@@ -372,7 +396,7 @@ const ORACLE_TYPE = {
         sprite: "ForbiddenBabe",
         category: 'crest',
         voice: "Female",
-        text: `You mean, what Forbidden in Forbidden Forest means? I guess you will found out. Sharpen your heels.`,
+        text: `You mean, what Forbidden in Forbidden Forest means? I guess you will find out. Sharpen your heels.`,
         interactionCategory: "oracle",
     },
     BootLick: {
@@ -1872,7 +1896,466 @@ const CONTAINER_ITEM_TYPE = {
         material: MATERIAL.wood,
         rotateToNorth: Math.PI,
     },
-
+    WoodenContainer_1049: {
+        name: "WoodenContainer_1049",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.17 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1049",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1050: {
+        name: "WoodenContainer_1050",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.26 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1050",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1051: {
+        name: "WoodenContainer_1051",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.08 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1051",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1052: {
+        name: "WoodenContainer_1052",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.22 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1052",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1053: {
+        name: "WoodenContainer_1053",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.14 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1053",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1054: {
+        name: "WoodenContainer_1054",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.29 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1054",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1055: {
+        name: "WoodenContainer_1055",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.06 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1055",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1056: {
+        name: "WoodenContainer_1056",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.20 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1056",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1057: {
+        name: "WoodenContainer_1057",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.11 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1057",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1058: {
+        name: "WoodenContainer_1058",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.24 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1058",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1059: {
+        name: "WoodenContainer_1059",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.16 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1059",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1060: {
+        name: "WoodenContainer_1060",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.28 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1060",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1061: {
+        name: "WoodenContainer_1061",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.09 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1061",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1062: {
+        name: "WoodenContainer_1062",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.19 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1062",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1063: {
+        name: "WoodenContainer_1063",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.30 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1063",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1064: {
+        name: "WoodenContainer_1064",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.13 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1064",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1065: {
+        name: "WoodenContainer_1065",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.25 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1065",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenContainer_1066: {
+        name: "WoodenContainer_1066",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.07 / (2 ** 4),
+        glueToFloor: true,
+        texture: "WoodenContainer_1066",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1067: {
+        name: "WoodenBarrellContainer_1067",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.14 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1067",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1068: {
+        name: "WoodenBarrellContainer_1068",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.93 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1068",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1069: {
+        name: "WoodenBarrellContainer_1069",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.08 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1069",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1070: {
+        name: "WoodenBarrellContainer_1070",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.23 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1070",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1071: {
+        name: "WoodenBarrellContainer_1071",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.89 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1071",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1072: {
+        name: "WoodenBarrellContainer_1072",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.01 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1072",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1073: {
+        name: "WoodenBarrellContainer_1073",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.19 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1073",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1074: {
+        name: "WoodenBarrellContainer_1074",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.97 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1074",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1075: {
+        name: "WoodenBarrellContainer_1075",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.12 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1075",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1076: {
+        name: "WoodenBarrellContainer_1076",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.86 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1076",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1077: {
+        name: "WoodenBarrellContainer_1077",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.05 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1077",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1078: {
+        name: "WoodenBarrellContainer_1078",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.25 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1078",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1079: {
+        name: "WoodenBarrellContainer_1079",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.16 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1079",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1080: {
+        name: "WoodenBarrellContainer_1080",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.91 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1080",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1081: {
+        name: "WoodenBarrellContainer_1081",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.99 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1081",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1082: {
+        name: "WoodenBarrellContainer_1082",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.21 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1082",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1083: {
+        name: "WoodenBarrellContainer_1083",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.10 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1083",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1084: {
+        name: "WoodenBarrellContainer_1084",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.85 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1084",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1085: {
+        name: "WoodenBarrellContainer_1085",
+        category: "chest",
+        element: "BARREL",
+        scale: 1.03 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1085",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    WoodenBarrellContainer_1086: {
+        name: "WoodenBarrellContainer_1086",
+        category: "chest",
+        element: "BARREL",
+        scale: 0.95 / (2 ** 1),
+        glueToFloor: true,
+        texture: "WoodenBarrellContainer_1086",
+        material: MATERIAL.wood,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1087: {
+        name: "MetalCrateContainer_1087",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.34 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1087",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1088: {
+        name: "MetalCrateContainer_1088",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.07 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1088",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1089: {
+        name: "MetalCrateContainer_1089",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.46 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1089",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1090: {
+        name: "MetalCrateContainer_1090",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.22 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1090",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1091: {
+        name: "MetalCrateContainer_1091",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.39 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1091",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1092: {
+        name: "MetalCrateContainer_1092",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.16 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1092",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1093: {
+        name: "MetalCrateContainer_1093",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.50 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1093",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
+    MetalCrateContainer_1094: {
+        name: "MetalCrateContainer_1094",
+        category: "chest",
+        element: "FRAGILE_CRATE",
+        scale: 1.28 / (2 ** 4),
+        glueToFloor: true,
+        texture: "MetalCrateContainer_1094",
+        material: MATERIAL.metal,
+        rotateToNorth: 0
+    },
 };
 
 const DOOR_TYPE = {

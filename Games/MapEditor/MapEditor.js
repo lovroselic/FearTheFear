@@ -94,7 +94,7 @@ const $MAP = {
 };
 
 const PRG = {
-    VERSION: "0.28.2",
+    VERSION: "0.28.3",
     NAME: "MapEditor",
     YEAR: "2026",
     CSS: "color: #239AFF;",
@@ -1168,6 +1168,7 @@ const GAME = {
                     GAME.randomCrest();
                     GAME.randomLight();
                     GAME.randomMaskDecal();
+                    GAME.randomContainer();
                     break;
                 default:
                     break;

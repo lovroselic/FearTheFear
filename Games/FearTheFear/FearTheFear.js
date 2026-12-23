@@ -71,7 +71,7 @@ DEBUG.checkPoint = function () {
     Trainers:
                 DONE KnightLore (Defense) wants CopperCoin, SilverCoin (31)
                 DONE ManaGreenRedBootyWall (Mana) wants SilverCoin, GoldCoin (55)
-                DONE HauntedSorceress (Magic) wants GoldCoin, SilverCoin (37)
+                DONE AmanitaSorceress (Magic) wants GoldCoin, SilverCoin (37)
                 DONE HealingHeels2 (Health) wants "GoldCoin", "CopperCoin" (53)
                 DONE DaggerNinja (Attack) "CopperCoin","CopperCoin" (39)
     
@@ -102,13 +102,13 @@ DEBUG.checkPoint = function () {
                     DONE PhotoPainter wants "EmptyPainting", "PaintBrush", "Palette" gives PrincessPhoto
                     DONE Farmuosa wants "BabySheep", "Chicken", "LittlePiggy" gives PinkKey
                     DONE RedFashionQueen "RedPump", "RedPump","RedLetherPanties", "RedLeatherDress", "RedLeatherBra",  gives RoyalDecree (of fetish fashion competence)
-                    DONE BarMaiden wants "PearJuice", "OrangeJuice", "Gin" gives GreenKey
-                    DONE ApplePicker wants "Apple", "Apple", "Apple" gives Pie
-                    DONE PearPicker wants "Pear", "Pear","Pear" gives PearJuice
-                    DONE OrangePicker wants "Orange", "Orange","Orange" gives OrangeJuice
+                    DONE BeerMaid wants "PearJuice", "OrangeJuice", "Gin" gives GreenKey
+                    DONE PickAppler wants "Apple", "Apple", "Apple" gives Pie
+                    DONE PickPeara wants "Pear", "Pear","Pear" gives PearJuice
+                    DONE PickOranger wants "Orange", "Orange","Orange" gives OrangeJuice
                     DONE AlloyaKoreanGold wants "GoldOre", "GoldOre", "GoldOre", gives GoldBar
                     DONE PointyHatWitch wants "RedMushroom", "GreenMushroom", "YellowMushroom", "ClosDeLaMortelleRecipe" gives ClosDeLaMortelle
-                    DONE Hostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives "RedLetherPanties"
+                    DONE TheHostess (restaurant) wants "Pie", "Pizza", "ChocolateCake"  gives "RedLetherPanties"
                     DONE VeggieBaby wants "Cabbage", "Carrot", "Potato" gives "ClosDeLaMortelleRecipe"
                     DONE ChocoBaker "Milk", "Egg", "Flour", "ChocolateBar" -> "ChocolateCake"
                     DONE VisitingEmpress wants "ChateuCreepVintage70", "HauntessasTears", "ClosDeLaMortelle", "GoldenGoblet" gives RedLeatherBra
@@ -120,7 +120,7 @@ DEBUG.checkPoint = function () {
                     DONE NordicIceGoddess wants  "WhiteBoots", "WhiteDress", "WhiteLatexBra", "WhiteRubberPanties2",  gives "Diamond"
                     DONE DesertRuberella wants "Beer", "Beer", "Beer" gives RedLeatherDress
                     DONE SagaRubra wants "BlueLiquid", "GreenLiquid", "RedLiquid" gives "Ink"
-                    DONE ApapritiaWine wants "PinkHighBoots", "PinkPanties", "PinkBra" gives "HauntessasTears"
+                    DONE ApparitiaWine wants "PinkHighBoots", "PinkPanties", "PinkBra" gives "HauntessasTears"
     
     ideas?
     
@@ -162,7 +162,7 @@ DEBUG.checkPoint = function () {
                 DONE "LittlePiggy" (37)
                 DONE JeweledCrown Crowny (34)
                 DONE PhotoId Forgeress (50)
-                DONE "PrincessPhoto", (53)
+                DONE "PrincessPhoto", (52) PhotoPainter
                 DONE "HauntessasTears", ApparitiaWine (43)
                 DONE "PinkHighBoots", (41)
                 DONE "PinkPanties", (38)
@@ -183,11 +183,11 @@ DEBUG.checkPoint = function () {
                 DONE IronOre (43)
                 DONE "Emerald", (37)
                 DONE "Emerald", (39)
-                DONE "Emerald" (40)
+                DONE "Emerald" (39) lost in 40
                 DONE "Ruby", (40)
                 DONE "Ruby", (37)
                 DONE "Ruby" (33)
-                DONE "BabyCobra", (40)
+                DONE "BabyCobra", (46)
                 DONE "BabyPython", (39)
                 DONE "BabyViper", (40)
                 DONE "WolfHead", (38)
@@ -215,6 +215,28 @@ DEBUG.checkPoint = function () {
                 DONE "HayBale", (44)
                 DONE "HayBale", (57)
                 DONE "HayBale" (49)
+
+                forgotten:
+    "EmptyPainting", 
+    "PaintBrush", 
+    "Palette",
+    CornPile
+    CornPile
+    CornPile
+    "BlueSwimsuit", 
+    "GreenSwimsuit", 
+    "MagentaSwimsuit", 
+    "RedSwimsuit", "
+    YellowSwimsuit",
+    "RedLeatherHat",
+    "RedSandals", 
+    "SunGlasses", 
+    "SunScreen", 
+    "Towel"
+    "WhiteBoots", 
+    "WhiteDress", 
+    "WhiteLatexBra", 
+    "WhiteRubberPanties2"
             
     keys:
                 DONE Red: RedLockMistress
@@ -223,19 +245,11 @@ DEBUG.checkPoint = function () {
                 DONE Green BarMaiden (50)
                 DONE Gold: RoyalClerk (53)
 
-
-    current stats
-    HERO.magic = 17;
-    HERO.attack = 19;
-    HERO.defense = 14;
-    HERO.maxMana = 122;
-    HERO.maxHealth = 216;
-
      */
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 37; //37, 60, 59
+    GAME.level = 46; //37, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -403,7 +417,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.20",
+    VERSION: "0.21.21",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
