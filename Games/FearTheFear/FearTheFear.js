@@ -91,7 +91,7 @@ DEBUG.checkPoint = function () {
     Entities:
                     DONE RoyalClerk (in County manor proof that you are Princess) wants "JeweledCrown", "PhotoId", "RoyalDecree", "BrownLeatherBoots"  gives GoldKey
                     DONE EmeraldLockMistress wants KeyMould, EmeraldIngots,    gives EmeraldKey (to county manor)
-                    DONE RedLockMistress wants KeyMould, RubIngots, gives RedKEy (to Mines)
+                    DONE RedLockMistress wants KeyMould, RubyIngots, gives RedKEy (to Mines)
                     DONE Huntress wants WolfHead, RexHead, DeadlyCock gives BrownLeatherBoots
                     DONE EmeraldCollector wants "Emerald","Emerald","Emerald", -> EmeraldIngots
                     DONE RubyCollector wants "Ruby", "Ruby", "Ruby" ->"RubyIngots"
@@ -216,27 +216,26 @@ DEBUG.checkPoint = function () {
                 DONE "HayBale", (57)
                 DONE "HayBale" (49)
 
-                forgotten:
-    "EmptyPainting", 
-    "PaintBrush", 
-    "Palette",
-    CornPile
-    CornPile
-    CornPile
-    "BlueSwimsuit", 
-    "GreenSwimsuit", 
-    "MagentaSwimsuit", 
-    "RedSwimsuit", "
-    YellowSwimsuit",
-    "RedLeatherHat",
-    "RedSandals", 
-    "SunGlasses", 
-    "SunScreen", 
-    "Towel"
-    "WhiteBoots", 
-    "WhiteDress", 
-    "WhiteLatexBra", 
-    "WhiteRubberPanties2"
+                DONE "EmptyPainting", (47)
+                DONE "PaintBrush", (48)
+                DONE "Palette", (50)
+                DONE CornPile (46)
+                DONE CornPile (44)
+                DONE CornPile (45)
+                DONE "BlueSwimsuit", (46)
+                DONE "GreenSwimsuit", (51)
+                DONE "MagentaSwimsuit", (53)
+                DONE "RedSwimsuit", (56)
+                DONE YellowSwimsuit", (57)
+                DONE "RedLeatherHat", (38)
+                DONE "RedSandals", (41)
+                DONE "SunGlasses", (43)
+                DONE "SunScreen", (46)
+                DONE "Towel" (48)
+                DONE "WhiteBoots", (49)
+                DONE "WhiteDress", (53)
+                DONE "WhiteLatexBra", (54)
+                DONE "WhiteRubberPanties2" (34)
             
     keys:
                 DONE Red: RedLockMistress
@@ -417,7 +416,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.21",
+    VERSION: "0.21.22",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
