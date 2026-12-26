@@ -942,6 +942,12 @@ const SHAPE_PATH = (() => {
             ),
             color: "#999",
         },
+        [EXT_MAPDICT.TOPCORNERWEDGE]: {
+            path: new Path2D(
+                `M 0 0 L ${HALF} 0 L 0 ${HALF} Z`
+            ),
+            color: "#FBB",
+        },
         [EXT_MAPDICT.BALCONY]: {
             path: new Path2D(
                 `M 0 0 L ${SIZE} ${OFF} L ${SIZE} ${SIZE - OFF} L 0 ${SIZE} Z`

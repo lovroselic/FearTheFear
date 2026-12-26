@@ -34,6 +34,7 @@ ElementsToCompile = [
     { shapeName: "BOTTOMHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.85 },
     { shapeName: "TOPHALFROOFWEDGE", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.70 },
     { shapeName: "TINYTOP", collisionMode: "CONVEX", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
+    { shapeName: "TOPCORNERWEDGE", collisionMode: "CONVEX", occlusionType: "PASS", passable: true },
 
     //static objects
     { shapeName: "TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
@@ -76,7 +77,7 @@ LoadObjects = [
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
     "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj", "BreenDesk.obj", "Dresser.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj",
 ];
 
 LoadModels = [
