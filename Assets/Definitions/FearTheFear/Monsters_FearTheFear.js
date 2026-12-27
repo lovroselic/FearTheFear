@@ -20,6 +20,7 @@ const SCROLL_TYPE = [
     "Invisibility", "Cripple", "HalfLife", "Explode", "Luck", "Flight", "BoostWeapon", "BoostArmor", "MagicBoost",
     "DestroyWeapon", "DestroyArmor", "DrainMana", "FeatherFall", "Radar", "VeryLucky", "Death",
     "ReduceMana", "ReduceManaMore", "DestroyOrbs", "Light",
+    "Petrify", "FreeMagic", "DoubleAttack", "DoubleArmor", "StealHealth", "StealMana", "Fear", "Might",
 ];
 
 const SHRINE_TYPE = {
@@ -359,6 +360,22 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    RedShepardGirl: {
+        name: "RedShepardGirl",
+        sprite: "RedShepardGirl",
+        category: 'crest',
+        voice: "FemaleLow4",
+        text: `Some monsters, especially bosses, are immune to certain scrolls, Princess. Reading louder won't help.`,
+        interactionCategory: "oracle",
+    },
+    Metallica3: {
+        name: "Metallica3",
+        sprite: "Metallica3",
+        category: 'crest',
+        voice: "FemaleLow6",
+        text: `Having park in the middle of a dungeon is a new trend.`,
+        interactionCategory: "oracle",
+    },
     ForestBeerDirndlBabe: {
         name: "ForestBeerDirndlBabe",
         sprite: "ForestBeerDirndlBabe",
@@ -3315,6 +3332,15 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "Palm2Texture",
         material: MATERIAL.standard,
+    },
+    WRITING_TABLE: {
+        name: "WritingTable",
+        category: "static_object",
+        element: "WRITING_TABLE",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "WritingTabableTexture",
+        material: MATERIAL.polishedWood,
     },
 };
 
@@ -7216,8 +7242,8 @@ const INTERACTION_ENTITY = {
         wants: ["PinkHighBoots", "PinkPanties", "PinkBra"],
         gives: "HauntessasTears",
         text: {
-            intro: `I had to leg it when you and Hauntessa went to war, didn't I? 
-            Now I fancy lookin' pretty in pink. Bring us the boots, bra and knickers, all pink, and you can 'ave one of the last bottles of Hauntessa's Tears. Fair trade, innit?`,
+            intro: `I had to leg it when you and Hauntessa went to war, didn't I? Now I fancy lookin' pretty in pink. 
+            Bring us the boots, bra and knickers, all pink, and you can 'ave one of the last bottles of Hauntessa's Tears. Fair trade, innit?`,
             progress: `Still short of pink, love. Go on, fetch the rest. I've done enough makin' do since the war.`,
             conclusion: `Look at me. Pretty in pink at last! 'Ere, take the Hauntessa's Tears. One of the last bottles in the world, that is. Go easy with the cork. I've survived enough bangs for one lifetime.`,
         },

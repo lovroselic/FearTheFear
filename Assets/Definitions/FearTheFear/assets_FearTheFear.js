@@ -50,6 +50,7 @@ ElementsToCompile = [
     { shapeName: "FERN", collisionMode: "NONE", occlusionType: "PASS", passable: true },
     { shapeName: "BREEN_DESK", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "DRESSER", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "WRITING_TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
 ];
 
 // assets 
@@ -77,7 +78,7 @@ LoadObjects = [
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
     "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj",
 ];
 
 LoadModels = [
@@ -1412,6 +1413,8 @@ LoadTextures = [
     { srcName: "ObjectTextures/PalmbaseColor.webp", name: "PalmbaseColor" },
     { srcName: "ObjectTextures/CauldronTexture.webp", name: "CauldronTexture" },
     { srcName: "ObjectTextures/FernTexture.webp", name: "FernTexture" },
+    { srcName: "ObjectTextures/StaticWarderobeTexture.webp", name: "StaticWarderobeTexture" },
+    { srcName: "ObjectTextures/WritingTabableTexture.webp", name: "WritingTabableTexture" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
@@ -1478,8 +1481,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/SapphireTexture.webp", name: "SapphireTexture" },
     { srcName: "ObjectTextures/GobletTexture.webp", name: "GobletTexture" },
     { srcName: "ObjectTextures/UraniumTexture.webp", name: "UraniumTexture" },
-    { srcName: "ObjectTextures/StaticWarderobeTexture.webp", name: "StaticWarderobeTexture" },
-    { srcName: "ObjectTextures/FernTexture.webp", name: "FernTexture" },
+
 
     /** other monster textures */
     { srcName: "ObjectTextures/RedGoldBat.webp", name: "RedGoldBat" },
@@ -1526,6 +1528,7 @@ LoadAudio = [
     { srcName: "Fear The Fear - LaughingSkull.mp3", name: "Title" },
 
     //action sounds
+    { srcName: "Break.mp3", name: "Break" },
     { srcName: "UseScroll.mp3", name: "PickBox" },
     { srcName: "Scream.mp3", name: "Scream" },
     { srcName: "SqueekyDoorOpen.mp3", name: "OpenGate" },
@@ -1759,11 +1762,15 @@ LoadSprites = [
     { srcName: "EntityPictures/DarkForestBabe.webp", name: "DarkForestBabe" },
     { srcName: "EntityPictures/DarkForestLeoCat.webp", name: "DarkForestLeoCat" },
     { srcName: "EntityPictures/ForestBeerDirndlBabe.webp", name: "ForestBeerDirndlBabe" },
+    { srcName: "EntityPictures/Metallica3.webp", name: "Metallica3" },
+    { srcName: "EntityPictures/RedShepardGirl.webp", name: "RedShepardGirl" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
     { srcName: "EntityPictures/SnakeSlytheress2.webp", name: "SnakeSlytheress2" },
     { srcName: "EntityPictures/GoldeJewelress.webp", name: "GoldeJewelress" },
+
+    { srcName: "EntityPictures/Metallica4.webp", name: "Metallica4" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2339,6 +2346,14 @@ LoadSprites = [
     { srcName: "Scrolls/SCR_ReduceMana.webp", name: "SCR_ReduceMana" },
     { srcName: "Scrolls/SCR_ReduceManaMore.webp", name: "SCR_ReduceManaMore" },
     { srcName: "Scrolls/SCR_Light.webp", name: "SCR_Light" },
+    { srcName: "Scrolls/SCR_DoubleArmor.webp", name: "SCR_DoubleArmor" },
+    { srcName: "Scrolls/SCR_DoubleAttack.webp", name: "SCR_DoubleAttack" },
+    { srcName: "Scrolls/SCR_FreeMAgic.webp", name: "SCR_FreeMagic" },
+    { srcName: "Scrolls/SCR_Petrify2.webp", name: "SCR_Petrify" },
+    { srcName: "Scrolls/SCR_StealHealth.webp", name: "SCR_StealHealth" },
+    { srcName: "Scrolls/SCR_StealMana.webp", name: "SCR_StealMana" },
+    { srcName: "Scrolls/SCR_Fear.webp", name: "SCR_Fear" },
+    { srcName: "Scrolls/SCR_Might.webp", name: "SCR_Might" },
 
     //lights
     { srcName: "Lights/AlpineLight_153.webp", name: "AlpineLight_153" },

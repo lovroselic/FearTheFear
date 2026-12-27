@@ -6779,6 +6779,7 @@ class $3D_Entity {
         this.directMagicDamage = false;
         this.shooter = false;
         this.caster = false;
+        this.petrified = false;
         this.preventRotation = false;
         ImportTypeToConstructor(this, type);
         if (this.texture) this.changeTexture(TEXTURE[this.texture]);                //superseed from model, if forced
@@ -6812,7 +6813,7 @@ class $3D_Entity {
         this.canAttack = true;
         this.canShoot = false;
 
-        if (this.magic > 0 && this.mana > 0) this.mana = (this.mana * this.missile.calcMana(this.magic)) * 1.1; //10% surplus to support random cost
+        if (this.magic > 0 && this.mana > 0) this.mana = Math.round((this.mana * this.missile.calcMana(this.magic)) * 1.1); //10% surplus to support random cost
         this.petrified = false;
         if (!this.static) this.behaviour = new Behaviour(...this.behaviourArguments);
         this.guardPosition = null;
@@ -6862,7 +6863,10 @@ class $3D_Entity {
 
         if (!node) {
             this[prop] = null;
-            if (groundMap && !(this.fly > 0)) return this.die("magic", 0);
+            if (groundMap && !(this.fly > 0)) {
+                console.error("i don't like this to happen to", this);
+                return this.die("magic", 0);
+            }
             return;
         }
 
@@ -7062,8 +7066,10 @@ class $3D_Entity {
         this.kill();
         this.dropInventory();
         this.IAM.hero.incExp(exp, expType);
-        AUDIO.MonsterDeath.volume = RAY.volume(this.distance);
-        AUDIO.MonsterDeath.play();
+        if (!this.petrified) {
+            AUDIO.MonsterDeath.volume = RAY.volume(this.distance);
+            AUDIO.MonsterDeath.play();
+        }
         this.IAM.map.killCount++;
         this.IAM.map.totalKills++;
     }
@@ -7169,6 +7175,19 @@ class $3D_Entity {
         }
 
         return [...indices];
+    }
+    petrify() {
+        this.moveSpeed = 0;
+        this.canAttack = false;
+        this.magic = 0;
+        this.petrified = true;
+        this.defense = 0;
+        this.health = 1;
+        this.inventory = null;
+        this.xp = 1;
+        this.hurtSound = "Break";
+        this.changeTexture(TEXTURE.Marble);
+        this.material = MATERIAL.marble;
     }
 }
 

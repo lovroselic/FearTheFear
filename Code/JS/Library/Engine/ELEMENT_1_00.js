@@ -1259,6 +1259,12 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#f6cb0b",
         },
+        [EXT_MAPDICT.WRITING_TABLE]: {
+            path: new Path2D(
+                `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
+            ),
+            color: "#f5cf28e0",
+        },
     };
 
 })();

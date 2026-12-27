@@ -6,7 +6,9 @@
 "use strict";
 
 /**
- * expeczs INI settings in GAME
+ * expects INI settings in GAME
+ * expects HERO functions
+ * expects AI
  */
 
 const DungeonCrawlerClasses = {
@@ -80,6 +82,19 @@ class Scroll {
         let count = 0;
         const luckyTimerId = "luckyTimer";
         switch (this.type) {
+            case "Petrify":
+                //console.warn("Petrify");
+                for (let enemy of ENTITY3D.POOL) {
+                    if (enemy === null) continue;
+                    if (enemy.fly) continue;
+                    if (enemy.final_boss) continue;
+                    if (enemy.petrified) continue;
+                    if (enemy.distance === null) continue;
+                    if (enemy.distance <= INI.SCROLL_RANGE) {
+                        enemy.petrify();
+                    }
+                }
+                break;
             case "Cripple":
                 for (let enemy of ENTITY3D.POOL) {
                     if (enemy === null) continue;
@@ -258,9 +273,17 @@ class Scroll {
                     TITLE.keys();
                 }
                 break;
+            case "Might":
+                Scroll.boost("attack");
+                Scroll.boost("defense");
+                break;
+            case "DoubleAttack":
+                Scroll.boost("attack");
             case "BoostWeapon":
                 Scroll.boost("attack");
                 break;
+            case "DoubleArmor":
+                Scroll.boost("defense");
             case "BoostArmor":
                 Scroll.boost("defense");
                 break;
@@ -300,6 +323,8 @@ class Scroll {
                     TITLE.keys();
                 }
                 break;
+            case "FreeMagic":
+                HERO.setManaDiscount(INI.FREE_MANA_FACTOR);
             case "ReduceManaMore":
                 HERO.setManaDiscount(INI.MANA_DISCOUNT_FACTOR);
             case "ReduceMana":
@@ -330,6 +355,52 @@ class Scroll {
                     let status = new Status("Light", "Light");
                     HERO.inventory.status.push(status);
                     TITLE.keys();
+                }
+                break;
+            case "StealHealth":
+                let health = 0;
+                for (let enemy of ENTITY3D.POOL) {
+                    if (enemy === null) continue;
+                    if (enemy.final_boss) continue;
+                    if (enemy.distance === null) continue;
+                    if (enemy.distance <= INI.SCROLL_RANGE && enemy.distance <= INI.STEAL_RANGE) {
+                        let healthSteal = Math.min(INI.STEAL_AMOUNT, enemy.health - 1);
+                        enemy.health -= healthSteal;
+                        health += healthSteal;
+                        //console.info("..+", health, healthSteal);
+                        if (health > INI.STEAL_AMOUNT) break;
+                    }
+
+                }
+                HERO._incHealth(Math.min(health, INI.STEAL_AMOUNT));
+                break;
+            case "StealMana":
+                let mana = 0;
+                for (let enemy of ENTITY3D.POOL) {
+                    if (enemy === null) continue;
+                    if (enemy.final_boss) continue;
+                    if (enemy.distance === null) continue;
+                    if (enemy.distance <= INI.SCROLL_RANGE && enemy.distance <= INI.STEAL_RANGE) {
+                        let manaSteal = Math.min(INI.MANA_STEAL_AMOUNT, enemy.mana);
+                        enemy.mana -= manaSteal;
+                        mana += manaSteal;
+                        //console.info("..+", mana, manaSteal);
+                        if (mana > INI.MANA_STEAL_AMOUNT) break;
+                    }
+                }
+                HERO._incMana(Math.min(mana, INI.MANA_STEAL_AMOUNT));
+                break;
+            case "Fear":
+                for (let enemy of ENTITY3D.POOL) {
+                    if (enemy === null) continue;
+                    if (enemy.final_boss) continue;
+                    if (enemy.distance === null) continue;
+                    if (enemy.distance <= INI.SCROLL_RANGE) {
+                        if (enemy.defense < HERO.attack) {
+                            //console.error("FEAR!");
+                            enemy.behaviour.set("active", "runAway");
+                        }
+                    }
                 }
                 break;
             default:

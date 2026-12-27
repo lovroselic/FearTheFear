@@ -114,6 +114,7 @@ const EXT_MAPDICT = {
     BREEN_DESK: 12,
     DRESSER: 13,
     PALM2: 14,
+    WRITING_TABLE: 15,
 
     //flags
     STATIC_OBJECT: 2 ** 10,         // 1024 1 STATIC_OBJECT used, 0 not used
@@ -220,6 +221,7 @@ const EXT_TO_STATIC_OBJECT = {
     [EXT_MAPDICT.FERN]: "FERN",
     [EXT_MAPDICT.BREEN_DESK]: "BREEN_DESK",
     [EXT_MAPDICT.DRESSER]: "DRESSER",
+    [EXT_MAPDICT.WRITING_TABLE]: "WRITING_TABLE",
 
 };
 
@@ -990,7 +992,7 @@ const GRID = {
                 if (nextNode.distance <= node.distance + 1) continue;
 
                 nextNode.distance = node.distance + 1;
-                nextNode.prev = node.grid;
+                nextNode.prev = node.exclusion ? null : node.grid;
                 nextNode.goto = node.exclusion ? NOWAY3 : D.mirror();                 // Preserve combined horizontal/vertical stair directions.
 
                 Q.queueSimple(nextNode);
@@ -2986,9 +2988,11 @@ class ExtendedGridArray3D extends GridArray3D {
         }
 
         // Remove nodes occupied by impassable EGA shapes.
+        // shapes based on passable
+        // static object basd on collision mode
         if (this.extendedColliders) {
-            for (const [index, placedElement] of this.extendedColliders.entries()) {
-                if (placedElement?.element.passable !== false) continue;
+            for (const [index] of this.extendedColliders.entries()) {
+                if (!this.blocksMonsterCell(index)) continue;
 
                 const grid = this.indexToGrid(index);
                 map[grid.x][grid.y][grid.z] = null;
@@ -3129,6 +3133,16 @@ class ExtendedGridArray3D extends GridArray3D {
         }
 
         return null;
+    }
+    blocksMonsterCell(index) {
+        const placed = this.extendedColliders?.[index];
+        if (!placed) return false;
+
+        if (placed.isStaticObject) {
+            return placed.element.collisionMode !== COLLISION_MODE.NONE;
+        }
+
+        return placed.element.passable === false;
     }
 }
 

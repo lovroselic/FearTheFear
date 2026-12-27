@@ -248,7 +248,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 43; //37, 60, 59
+    GAME.level = 46; //37, 60, 59
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -283,6 +283,8 @@ DEBUG.checkPoint = function () {
     }
 
     let scrollTypes = [
+        "Might",
+        "StealHealth", "StealMana", "Fear",
         "FeatherFall", "Flight", "Radar", "Flight", "Invisibility", "Light", "Light", "Light", "Light",
         "DestroyOrbs",
         "Explode",
@@ -389,6 +391,9 @@ const INI = {
     },
     HEALTH_INC: 8,
     MANA_INC: 7,
+    STEAL_RANGE: 3,                        // how close the monster need to be to steal its' magic or health
+    STEAL_AMOUNT: 50,                      // how much health could be stolen at once
+    MANA_STEAL_AMOUNT: 100,                // how much mana could be stolen at once
     SCROLL_RANGE: 30,
     CRIPPLE_SPEED: 0.1,
     INVISIBILITY_TIME: 60,
@@ -404,6 +409,7 @@ const INI = {
     MINIMAP_W: 80,
     MINIMAP_H: 80,
     MANA_TIME: 59, //59
+    FREE_MANA_FACTOR: 0.3,
     MANA_DISCOUNT_FACTOR: 0.7,
     WINDOW_SCALE: 0.90,
     HELP_PRICE: 10,
@@ -416,7 +422,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.24",
+    VERSION: "0.21.25",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
@@ -783,9 +789,12 @@ const HERO = {
     },
     incHealth(sprite) {
         let incValue = INI.HEALTH[sprite];
-        HERO.health += incValue;
-        HERO.health = Math.min(HERO.health, HERO.maxHealth);
+        HERO._incHealth(incValue);
         AUDIO.Eating.play();
+    },
+    _incHealth(value) {
+        HERO.health += value;
+        HERO.health = Math.min(HERO.health, HERO.maxHealth);
         TITLE.health();
     },
     incMana(sprite) {
