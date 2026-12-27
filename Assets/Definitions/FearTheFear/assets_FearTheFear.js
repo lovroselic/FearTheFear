@@ -1764,6 +1764,7 @@ LoadSprites = [
     { srcName: "EntityPictures/ForestBeerDirndlBabe.webp", name: "ForestBeerDirndlBabe" },
     { srcName: "EntityPictures/Metallica3.webp", name: "Metallica3" },
     { srcName: "EntityPictures/RedShepardGirl.webp", name: "RedShepardGirl" },
+    { srcName: "EntityPictures/GreenShepardGirl.webp", name: "GreenShepardGirl" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },

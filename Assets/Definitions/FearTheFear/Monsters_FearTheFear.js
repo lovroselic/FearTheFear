@@ -360,6 +360,14 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    GreenShepardGirl: {
+        name: "GreenShepardGirl",
+        sprite: "GreenShepardGirl",
+        category: 'crest',
+        voice: "FemaleLow4",
+        text: `Arey you managing your save games properly, girl? Mind that you don't save youur imminent death.`,
+        interactionCategory: "oracle",
+    },
     RedShepardGirl: {
         name: "RedShepardGirl",
         sprite: "RedShepardGirl",
