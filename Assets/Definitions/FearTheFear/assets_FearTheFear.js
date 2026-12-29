@@ -51,6 +51,7 @@ ElementsToCompile = [
     { shapeName: "BREEN_DESK", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "DRESSER", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "WRITING_TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "CABINET3", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
 ];
 
 // assets 
@@ -78,7 +79,7 @@ LoadObjects = [
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
     "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj","Cabinet3.obj",
 ];
 
 LoadModels = [
@@ -91,7 +92,7 @@ LoadModels = [
     "Astro.gltf", "Basilisk.gltf", "Raptor.gltf", "DinoAir.gltf", "Hulk.gltf", "GhostFace.gltf",
     "Rex.gltf", "Drax.gltf", "MissWhite.gltf", "Skeleton.gltf", "Devilla.gltf",
     "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf",
-    "Lion.gltf", "Serpent.gltf", "BlackWidow.gltf", "Revenant.gltf",
+    "Lion.gltf", "Serpent.gltf", "BlackWidow.gltf", "Revenant.gltf", "MidnightSister.gltf", "Goat.gltf",
 ];
 
 LoadTextures = [
@@ -1415,6 +1416,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/FernTexture.webp", name: "FernTexture" },
     { srcName: "ObjectTextures/StaticWarderobeTexture.webp", name: "StaticWarderobeTexture" },
     { srcName: "ObjectTextures/WritingTabableTexture.webp", name: "WritingTabableTexture" },
+    { srcName: "ObjectTextures/DarkerCabinet.webp", name: "DarkerCabinet" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
@@ -1494,7 +1496,8 @@ LoadTextures = [
     { srcName: "ObjectTextures/BlueMissGalaxy.webp", name: "MissGalaxyBrighter" },
     { srcName: "ObjectTextures/WolfSpideGreen.webp", name: "WolfSpideGreen" },
     { srcName: "ObjectTextures/RedDragon.webp", name: "RedDragon" },
-    { srcName: "ObjectTextures/PurpleGalaxy.webp", name: "PurpleGalaxy" },
+    //{ srcName: "ObjectTextures/PurpleGalaxy.webp", name: "PurpleGalaxy" },
+    { srcName: "ObjectTextures/PurpleGalaxyTexture_GlossyLatex.webp", name: "PurpleGalaxy" },
     { srcName: "ObjectTextures/GreenWolf.webp", name: "GreenWolf" },
     { srcName: "ObjectTextures/Fish.webp", name: "FishTexture" },
     { srcName: "ObjectTextures/GreenBasilisk.webp", name: "GreenBasilisk" },
@@ -1522,6 +1525,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/GreatChick.webp", name: "GreatChick" },
     { srcName: "ObjectTextures/SheepTexture.webp", name: "SheepTexture" },
     { srcName: "ObjectTextures/VikingTexrure.webp", name: "VikingTexrure" },
+    { srcName: "ObjectTextures/Light_brown_goat.webp", name: "Light_brown_goat" },
 ];
 
 LoadAudio = [
@@ -1595,6 +1599,8 @@ LoadAudio = [
     { srcName: "RatHurt.mp3", name: "RatHurt" },
     { srcName: "RatAttack.mp3", name: "RatAttack" },
     { srcName: "LionRoar.mp3", name: "LionRoar" },
+    { srcName: "CockAttack.mp3", name: "CockAttack" },
+    { srcName: "GoatAttack.mp3", name: "GoatAttack" },
 ];
 
 LoadShaders = [
@@ -1765,6 +1771,9 @@ LoadSprites = [
     { srcName: "EntityPictures/Metallica3.webp", name: "Metallica3" },
     { srcName: "EntityPictures/RedShepardGirl.webp", name: "RedShepardGirl" },
     { srcName: "EntityPictures/GreenShepardGirl.webp", name: "GreenShepardGirl" },
+    { srcName: "EntityPictures/BeigeShepardGirl.webp", name: "BeigeShepardGirl" },
+    { srcName: "EntityPictures/OasisGirl.webp", name: "OasisGirl" },
+    { srcName: "EntityPictures/RedOasisGirl.webp", name: "RedOasisGirl" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },

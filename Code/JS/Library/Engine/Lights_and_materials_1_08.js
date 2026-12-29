@@ -155,8 +155,8 @@ const MATERIAL = {
         0.50                // fresnelStrength
     ),
     leather: new Material(
-        [0.02, 0.02, 0.02], // ambientColor
-        [0.05, 0.05, 0.05], // diffuseColor: near black
+        [0.3, 0.3, 0.3],    // ambientColor
+        [0.15, 0.15, 0.15], // diffuseColor: near black
         LIGHT_COLORS.mediumNeutral,
         0.90,               // shininess: becomes 76.8
         0.20,               // roughness

@@ -115,6 +115,7 @@ const EXT_MAPDICT = {
     DRESSER: 13,
     PALM2: 14,
     WRITING_TABLE: 15,
+    CABINET3: 16,
 
     //flags
     STATIC_OBJECT: 2 ** 10,         // 1024 1 STATIC_OBJECT used, 0 not used
@@ -222,7 +223,7 @@ const EXT_TO_STATIC_OBJECT = {
     [EXT_MAPDICT.BREEN_DESK]: "BREEN_DESK",
     [EXT_MAPDICT.DRESSER]: "DRESSER",
     [EXT_MAPDICT.WRITING_TABLE]: "WRITING_TABLE",
-
+    [EXT_MAPDICT.CABINET3]: "CABINET3",
 };
 
 /****************************************************** */

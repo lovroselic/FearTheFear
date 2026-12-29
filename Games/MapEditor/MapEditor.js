@@ -666,9 +666,10 @@ const GAME = {
         GAME.updateTextures();                  //common to textures and panorama
 
         /** shapes */
-        //ElementsToCompile exist always
-        for (const shape of ElementsToCompile) {
+        //ElementsToCompile exist always, but has also static objects
+        for (const [index, shape] of ElementsToCompile.entries()) {
             const name = shape.shapeName;
+            if (name === "TABLE") break;
             $("#shape_type").append(`<option value="${name}">${name}</option>`);
         }
 
