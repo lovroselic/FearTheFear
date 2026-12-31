@@ -1201,6 +1201,16 @@ const STATIC_OBJECT_PATH = (() => {
             ),
             color: "#0b8628",
         },
+        [EXT_MAPDICT.TREE2]: {
+            path: new Path2D(`
+                M ${HALF} ${QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${SIZE - QUATER}
+                A ${QUATER} ${QUATER} 0 0 1 ${HALF} ${QUATER}
+                Z
+                `
+            ),
+            color: "#a8d70d",
+        },
         [EXT_MAPDICT.PALM]: {
             path: new Path2D(`
                 M ${HALF} ${QUATER}
@@ -1270,6 +1280,17 @@ const STATIC_OBJECT_PATH = (() => {
                 `M 0 0 L ${SIZE} 0 L ${SIZE} ${HALF} L 0 ${HALF} Z`
             ),
             color: "#d69c14e0",
+        },
+        [EXT_MAPDICT.STATUE]: {
+            path: new Path2D(`
+                M 0 0                       
+                A ${HALF} ${HALF} 
+                0 0 0 
+                ${SIZE} 0
+                Z
+                `
+            ),
+            color: "#76df39",
         },
     };
 

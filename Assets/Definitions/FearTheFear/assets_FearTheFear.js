@@ -43,6 +43,7 @@ ElementsToCompile = [
     { shapeName: "BARREL_STATIC_UPRIGHT", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "BARREL_STATIC_HORIZONTAL", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
     { shapeName: "TREE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "TREE2", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "PALM", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "PALM2", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "CAULDRON", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.95 },
@@ -52,6 +53,7 @@ ElementsToCompile = [
     { shapeName: "DRESSER", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "WRITING_TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "CABINET3", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
+    { shapeName: "STATUE", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
 ];
 
 // assets 
@@ -78,8 +80,8 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj","Cabinet3.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Tree2.obj","Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj", "Cabinet3.obj", "Statue.obj",
 ];
 
 LoadModels = [
@@ -1256,7 +1258,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/Closet1b.webp", name: "Closet1b" },
     { srcName: "ObjectTextures/BookShelf2.webp", name: "BookShelf2" },
     { srcName: "ObjectTextures/BarrelMedieval2.webp", name: "BarrelMedieval2" },
-    { srcName: "ObjectTextures/Barrel3b.webp", name: "Barrel3b" },
+    { srcName: "ObjectTextures/Barrel3b.webp", name: "Barrell3b" },
     { srcName: "ObjectTextures/Wardrobe2.webp", name: "Wardrobe2" },
     { srcName: "ObjectTextures/Barell2b.webp", name: "Barell2b" },
     { srcName: "ObjectTextures/BarrelTexture_1001.webp", name: "BarrelTexture_1001" },
@@ -1417,6 +1419,8 @@ LoadTextures = [
     { srcName: "ObjectTextures/StaticWarderobeTexture.webp", name: "StaticWarderobeTexture" },
     { srcName: "ObjectTextures/WritingTabableTexture.webp", name: "WritingTabableTexture" },
     { srcName: "ObjectTextures/DarkerCabinet.webp", name: "DarkerCabinet" },
+    { srcName: "ObjectTextures/StatueTexture.webp", name: "StatueTexture" },
+    { srcName: "ObjectTextures/AutumnTreeTexture.webp", name: "AutumnTreeTexture" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },
@@ -1774,13 +1778,18 @@ LoadSprites = [
     { srcName: "EntityPictures/BeigeShepardGirl.webp", name: "BeigeShepardGirl" },
     { srcName: "EntityPictures/OasisGirl.webp", name: "OasisGirl" },
     { srcName: "EntityPictures/RedOasisGirl.webp", name: "RedOasisGirl" },
+    { srcName: "EntityPictures/RedHungoverGirl.webp", name: "RedHungoverGirl" },
+    { srcName: "EntityPictures/CornerDommeBarefoot.webp", name: "CornerDommeBarefoot" },
+    { srcName: "EntityPictures/DrunkaNamManka2.webp", name: "DrunkaNamManka2" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
     { srcName: "EntityPictures/SnakeSlytheress2.webp", name: "SnakeSlytheress2" },
     { srcName: "EntityPictures/GoldeJewelress.webp", name: "GoldeJewelress" },
-
+    { srcName: "EntityPictures/HungoverGirl.webp", name: "HungoverGirl" },
     { srcName: "EntityPictures/Metallica4.webp", name: "Metallica4" },
+    { srcName: "EntityPictures/BarefootNylonCornerDomme.webp", name: "BarefootNylonCornerDomme" },
+    { srcName: "EntityPictures/DrunkaNamManka.webp", name: "DrunkaNamManka" },
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -2916,6 +2925,7 @@ LoadSprites = [
     { srcName: "ObjDecals/BeerHubHome1.webp", name: "BeerHubHome1" },
     { srcName: "ObjDecals/BeerHubHome2.webp", name: "BeerHubHome2" },
     { srcName: "ObjDecals/CountyManor.webp", name: "CountyManor" },
+    { srcName: "ObjDecals/TempleOfVajajayTable.webp", name: "TempleOfVajajayTable" },
 
     //objdecals
     { srcName: "ObjDecals/Cream_Edged_Ivy.webp", name: "Cream_Edged_Ivy" },

@@ -172,6 +172,15 @@ const MATERIAL = {
         0.5,                // metallic
         0.2                // fresnelStrength
     ),
+    rock: new Material(
+        LIGHT_COLORS.standard, // ambientColor
+        LIGHT_COLORS.standard, // diffuseColor:
+        LIGHT_COLORS.mediumNeutral,
+        0.20,               // shininess: becomes 76.8
+        0.60,               // roughness
+        0.01,                // metallic
+        0.05                // fresnelStrength
+    ),
 };
 
 console.log(`%cMATERIAL v${MATERIAL.VERSION} loaded.`, "color: #888");

@@ -360,6 +360,30 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    DrunkaNamManka2: {
+        name: "DrunkaNamManka2",
+        sprite: "DrunkaNamManka2",
+        category: 'crest',
+        voice: "FemaleHigh4",
+        text: `Princess, I'd sweep you off your feet, but I'm having enough trouble with my own. Come sit with me. I've got a much better chance from here.`,
+        interactionCategory: "oracle",
+    },
+    CornerDommeBarefoot: {
+        name: "CornerDommeBarefoot",
+        sprite: "CornerDommeBarefoot",
+        category: 'crest',
+        voice: "FemaleHigh3",
+        text: `Get all the training you can before you set foot in Castle Creep, Princess. You haven't a clue what's waiting inside, and I doubt it'll give you time to practice.`,
+        interactionCategory: "oracle",
+    },
+    RedHungoverGirl: {
+        name: "RedHungoverGirl",
+        sprite: "RedHungoverGirl",
+        category: 'crest',
+        voice: "FemaleLow5",
+        text: `Too much beer at BeerHub, Princess. Now my head hurts and the code I wrote last night has bugs. It compiled beautifully at the time.`,
+        interactionCategory: "oracle",
+    },
     RedOasisGirl: {
         name: "RedOasisGirl",
         sprite: "RedOasisGirl",
@@ -1317,7 +1341,7 @@ const CONTAINER_ITEM_TYPE = {
         element: "BARELL3",
         scale: 1.0 / 2 ** 8,
         glueToFloor: true,
-        texture: "Barell3b",
+        texture: "Barrell3b",
         material: MATERIAL.wood,
         rotateToNorth: 0,
     },
@@ -3397,6 +3421,24 @@ const STATIC_OBJECT = {
         glueToFloor: true,
         texture: "DarkerCabinet",
         material: MATERIAL.polishedWood,
+    },
+    STATUE: {
+        name: "Statue",
+        category: "static_object",
+        element: "STATUE",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "StatueTexture",
+        material: MATERIAL.rock,
+    },
+    TREE2: {
+        name: "AutumnTree",
+        category: "static_object",
+        element: "TREE2",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "AutumnTreeTexture",
+        material: MATERIAL.standard,
     },
 };
 
