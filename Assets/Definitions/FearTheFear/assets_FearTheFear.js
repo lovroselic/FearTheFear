@@ -1784,14 +1784,17 @@ LoadSprites = [
     { srcName: "EntityPictures/DrunkaNamManka2.webp", name: "DrunkaNamManka2" },
     { srcName: "EntityPictures/DrunkaNamManka.webp", name: "DrunkaNamManka" },
     { srcName: "EntityPictures/SleepingDrunkBeauty.webp", name: "SleepingDrunkBeauty" },
+    { srcName: "EntityPictures/SnakeSlytheress2.webp", name: "SnakeSlytheress2" },
+{ srcName: "EntityPictures/GoldeJewelress.webp", name: "GoldeJewelress" },
+{ srcName: "EntityPictures/HungoverGirl.webp", name: "HungoverGirl" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
-    { srcName: "EntityPictures/SnakeSlytheress2.webp", name: "SnakeSlytheress2" },
-    { srcName: "EntityPictures/GoldeJewelress.webp", name: "GoldeJewelress" },
-    { srcName: "EntityPictures/HungoverGirl.webp", name: "HungoverGirl" },
+    
+    
     { srcName: "EntityPictures/Metallica4.webp", name: "Metallica4" },
     { srcName: "EntityPictures/BarefootNylonCornerDomme.webp", name: "BarefootNylonCornerDomme" },
+    
 
 
     //action movables

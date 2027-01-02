@@ -4570,7 +4570,7 @@ class $3D_player {
         /**
          * if elevation == 0.8 we might ascend to depth++, EXIT climbing upward
          */
-        if (elevation >= 0.789 && (this.depth + 1 <= this.GA.maxZ)) {
+        if (elevation >= 0.775 && (this.depth + 1 <= this.GA.maxZ)) {
             let climbOutCheck = this.GA.singleForwardPositionIsEmpty(nextPos, Dir2D, this.r, this.depth + 1);
 
             if (climbOutCheck.length > 0) {
