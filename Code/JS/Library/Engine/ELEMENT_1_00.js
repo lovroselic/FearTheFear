@@ -1139,6 +1139,7 @@ const STATIC_OBJECT_PATH = (() => {
     const HALF = SIZE / 2;
     const QUATER = SIZE / 4;
     const OFF = 8;
+    const OFF2 = OFF * 2;
     const LEFT = HALF - OFF;
     const RIGHT = HALF + OFF;
     const T = OFF / 2;
@@ -1291,6 +1292,13 @@ const STATIC_OBJECT_PATH = (() => {
                 `
             ),
             color: "#76df39",
+        },
+        [EXT_MAPDICT.STOOL]: {
+            path: new Path2D(
+                `M ${OFF2} ${OFF} L ${SIZE - OFF2} ${OFF} 
+                L ${SIZE - OFF2} ${SIZE - OFF - HALF} L ${OFF2} ${SIZE - OFF - HALF} Z`
+            ),
+            color: "#3b2603",
         },
     };
 

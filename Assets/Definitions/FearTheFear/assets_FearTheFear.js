@@ -54,6 +54,7 @@ ElementsToCompile = [
     { shapeName: "WRITING_TABLE", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "CABINET3", collisionMode: "BOUNDS", occlusionType: "PASS", passable: false },
     { shapeName: "STATUE", collisionMode: "BOUNDS", occlusionType: "BLOCK", passable: false, rayTargetBias: 0.90 },
+    { shapeName: "STOOL", collisionMode: "NONE", occlusionType: "PASS", passable: true },
 ];
 
 // assets 
@@ -81,7 +82,7 @@ LoadObjects = [
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
     "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Tree2.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
-    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj", "Cabinet3.obj", "Statue.obj",
+    "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj", "Cabinet3.obj", "Statue.obj", "Stool.obj",
 ];
 
 LoadModels = [
@@ -1423,6 +1424,7 @@ LoadTextures = [
     { srcName: "ObjectTextures/DarkerCabinet.webp", name: "DarkerCabinet" },
     { srcName: "ObjectTextures/StatueTexture.webp", name: "StatueTexture" },
     { srcName: "ObjectTextures/AutumnTreeTexture.webp", name: "AutumnTreeTexture" },
+    { srcName: "ObjectTextures/StoolTexture.webp", name: "StoolTexture" },
 
     //common items
     { srcName: "ObjectTextures/FireballTexture2.webp", name: "FireballTexture" },

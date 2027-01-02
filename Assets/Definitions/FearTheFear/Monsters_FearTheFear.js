@@ -3458,6 +3458,15 @@ const STATIC_OBJECT = {
         texture: "AutumnTreeTexture",
         material: MATERIAL.standard,
     },
+    STOOL: {
+        name: "Stool",
+        category: "static_object",
+        element: "STOOL",
+        scale: 1.0,
+        glueToFloor: true,
+        texture: "StoolTexture",
+        material: MATERIAL.wood,
+    },
 };
 
 const MOVABLE_INTERACTION_OBJECT = {

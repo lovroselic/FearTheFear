@@ -425,7 +425,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.30",
+    VERSION: "0.21.31",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",
