@@ -124,7 +124,15 @@ const MATERIAL = {
     orangeShine: new Material(LIGHT_COLORS.orange, LIGHT_COLORS.orange, LIGHT_COLORS.orange, 0.99, 0.10, 0.99, 0.5),
     pinkShine: new Material(LIGHT_COLORS.pink, LIGHT_COLORS.pink, LIGHT_COLORS.pink, 0.99, 0.10, 0.99, 0.5),
     steel: new Material(LIGHT_COLORS.steelAmbient, LIGHT_COLORS.steelDiffuse, LIGHT_COLORS.steelSpecular, 0.85, 0.10, 0.99, 0.5),
-    princess: new Material(LIGHT_COLORS.standard, LIGHT_COLORS.standard, LIGHT_COLORS.standard, 0.15, 0.10, 0, 0.3),
+    princess: new Material(
+        LIGHT_COLORS.standard,  // ambientColor
+        LIGHT_COLORS.standard,  // diffuseColor
+        LIGHT_COLORS.standard,  // specularColor
+        0.25,                   // shininess:
+        0.08,                   // roughness      
+        0,                      // metallic       
+        0.3                     // fresnelStrength
+    ),
 
     // other
     wood: new Material(

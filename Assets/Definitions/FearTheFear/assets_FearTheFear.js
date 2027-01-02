@@ -80,11 +80,12 @@ LoadObjects = [
     "Tit.obj", "RoundWedge.obj", "TopHorizontalWedge.obj", "HalfRoof.obj", "RoundBoundCorner.obj", "TopDoorWedge.obj", "TopDoorWedge2.obj",
     "Cabinet2.obj", "BookShelf3.obj", "Book.obj", "ClimbWall.obj", "Pyramid.obj", "RoofWedge.obj", "RoofTop.obj",
     "BottomHalfRoofWedge.obj", "TopHalfRoofWedge.obj", "TinyTop.obj",
-    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Tree2.obj","Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
+    "Table.obj", "Ladder.obj", "Sofa.obj", "BarrelUpright.obj", "BarrelHorizontal.obj", "Tree.obj", "Tree2.obj", "Palm.obj", "Palm2.obj", "Cauldron.obj", "StaticWardrobe.obj",
     "Fern.obj", "BreenDesk.obj", "Dresser.obj", "TopCornerWedge.obj", "WritingTable.obj", "Cabinet3.obj", "Statue.obj",
 ];
 
 LoadModels = [
+    "ThePrincessNew.gltf",
     "AnimatedPrincess.gltf",
     "Chicken.gltf", "Pig.gltf", "Sheep.gltf",
     "Bat.gltf", "MissGalaxy.gltf", "Spider.gltf", "Dragon.gltf",
@@ -94,7 +95,8 @@ LoadModels = [
     "Astro.gltf", "Basilisk.gltf", "Raptor.gltf", "DinoAir.gltf", "Hulk.gltf", "GhostFace.gltf",
     "Rex.gltf", "Drax.gltf", "MissWhite.gltf", "Skeleton.gltf", "Devilla.gltf",
     "Rat.gltf", "Fly.gltf", "whiteWidow.gltf", "Fox.gltf", "Eagle.gltf", "Snail.gltf", "Frog.gltf", "Rogue.gltf",
-    "Lion.gltf", "Serpent.gltf", "BlackWidow.gltf", "Revenant.gltf", "MidnightSister.gltf", "Goat.gltf",
+    "Lion.gltf", "Serpent.gltf", "BlackWidow.gltf", "Revenant.gltf", "MidnightSister.gltf", "Goat.gltf", "Owl3.gltf",
+    "Duck.gltf", "Rabbit.gltf", "Fawn.gltf",
 ];
 
 LoadTextures = [
@@ -1622,9 +1624,6 @@ LoadSprites = [
     //reserved
     { srcName: "Reserved/DeathPlace.webp", name: "DeathPlace" },
 
-    //editor
-    //{ srcName: "Editor/Table.webp", name: "Table" },
-
     //entities
     { srcName: "EntityPictures/PrincessHotelBed.webp", name: "PrincessHotelBed" },
     { srcName: "EntityPictures/HotelNews.webp", name: "HotelNews" },
@@ -1781,6 +1780,8 @@ LoadSprites = [
     { srcName: "EntityPictures/RedHungoverGirl.webp", name: "RedHungoverGirl" },
     { srcName: "EntityPictures/CornerDommeBarefoot.webp", name: "CornerDommeBarefoot" },
     { srcName: "EntityPictures/DrunkaNamManka2.webp", name: "DrunkaNamManka2" },
+    { srcName: "EntityPictures/DrunkaNamManka.webp", name: "DrunkaNamManka" },
+    { srcName: "EntityPictures/SleepingDrunkBeauty.webp", name: "SleepingDrunkBeauty" },
 
     //unused
     { srcName: "EntityPictures/MoonWorshipper.webp", name: "MoonWorshipper" },
@@ -1789,7 +1790,7 @@ LoadSprites = [
     { srcName: "EntityPictures/HungoverGirl.webp", name: "HungoverGirl" },
     { srcName: "EntityPictures/Metallica4.webp", name: "Metallica4" },
     { srcName: "EntityPictures/BarefootNylonCornerDomme.webp", name: "BarefootNylonCornerDomme" },
-    { srcName: "EntityPictures/DrunkaNamManka.webp", name: "DrunkaNamManka" },
+
 
     //action movables
     { srcName: "ActionMovables/GreenSpider.webp", name: "BabyGreenSpider" },
@@ -1820,6 +1821,10 @@ LoadSprites = [
     { srcName: "Items/Steak.webp", name: "RareSteak" },
     { srcName: "Items/RoastChicken.webp", name: "RoastChicken" },
     { srcName: "Items/RoastPig.webp", name: "RoastPig" },
+
+    { srcName: "Items/RoastedDuckDrumstick.webp", name: "RoastedDuckDrumstick" },
+    { srcName: "Items/RoastedFawn.webp", name: "RoastedFawn" },
+    { srcName: "Items/RoastedRabbit.webp", name: "RoastedRabbit" },
 
     //mana items
     { srcName: "Items/Amanita.webp", name: "Amanita" },

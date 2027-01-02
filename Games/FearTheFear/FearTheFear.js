@@ -248,7 +248,7 @@ DEBUG.checkPoint = function () {
 
     console.info("DEBUG::Starting from checkpoint, this may clash with LOAD");
 
-    GAME.level = 49; //37, 60, 59
+    GAME.level = 50; //50
     GAME.gold = 20000;
     //GAME.gold = 5;
     GAME.lives = 3;
@@ -370,8 +370,11 @@ const INI = {
         Cake: 40,
         Steak: 80,
         BeerHealth: 120,
+        RoastedDuckDrumstick: 125,
         Champagne: 175,
+        RoastedRabbit: 200,
         RoastChicken: 250,
+        RoastedFawn: 300,
         RoastPig: 500,
         HealthBox: 999,
     },
@@ -422,7 +425,7 @@ const INI = {
 /////////////////////////////////////////////
 
 const PRG = {
-    VERSION: "0.21.29",
+    VERSION: "0.21.30",
     NAME: "Fear The Fear",
     YEAR: "2026",
     SG: "FTF",

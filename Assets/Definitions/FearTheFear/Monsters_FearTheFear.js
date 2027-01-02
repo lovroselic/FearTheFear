@@ -360,6 +360,22 @@ const SHRINE_TYPE = {
 };
 
 const ORACLE_TYPE = {
+    SleepingDrunkBeauty: {
+        name: "SleepingDrunkBeauty",
+        sprite: "SleepingDrunkBeauty",
+        category: 'crest',
+        voice: "Princess",
+        text: `This sleeping beauty does not seem conscious. Nothing to discuss here.`,
+        interactionCategory: "oracle",
+    },
+    DrunkaNamManka: {
+        name: "DrunkaNamManka",
+        sprite: "DrunkaNamManka",
+        category: 'crest',
+        voice: "FemaleHigh6",
+        text: `Don't bother me. I am just here to drink. Piss off!`,
+        interactionCategory: "oracle",
+    },
     DrunkaNamManka2: {
         name: "DrunkaNamManka2",
         sprite: "DrunkaNamManka2",
@@ -2537,9 +2553,11 @@ const COMMON_ITEM_TYPE = {
 const HERO_TYPE = {
     ThePrincess: {
         name: "ThePrincess",
-        model: "Princess",
-        texture: "BluePrincess",
-        scale: 1.82 / 2 ** 2,
+        model: "ModernPrincess",
+        //model: "Princess",
+        //texture: "BluePrincess",
+        scale: 1 / 1.1964,
+        //scale: 1.82 / 2 ** 2,
         rotateToNorth: Math.PI,
         material: MATERIAL.princess,
         moveSpeed: 2.0
@@ -3457,6 +3475,48 @@ const MOVABLE_INTERACTION_OBJECT = {
         inventorySprite: "RoastChicken",
         text: "Yummy chick. Store for later."
     },
+    RoastedDuckDrumstick: {
+        /** health */
+        name: "RoastedDuckDrumstick",
+        category: "action_item",
+        which: "health",
+        model: "DUCK",
+        scale: 1 / 2 ** 2,
+        rotateToNorth: Math.PI,
+        moveSpeed: 1.6,
+        material: MATERIAL.standard,
+        behaviourArguments: [Infinity, ["wanderer"], -1],
+        inventorySprite: "RoastedDuckDrumstick",
+        text: "Crispy duck. Store for later."
+    },
+    RoastedRabbit: {
+        /** health */
+        name: "RoastedRabbit",
+        category: "action_item",
+        which: "health",
+        model: "RABBIT",
+        scale: 1 / 2 ** 2,
+        rotateToNorth: Math.PI,
+        moveSpeed: 1.6,
+        material: MATERIAL.standard,
+        behaviourArguments: [Infinity, ["wanderer"], -1],
+        inventorySprite: "RoastedRabbit",
+        text: "Rabbit roast. Store for later."
+    },
+    RoastedFawn: {
+        /** health */
+        name: "RoastedFawn",
+        category: "action_item",
+        which: "health",
+        model: "FAWN",
+        scale: 1 / 2 ** 2,
+        rotateToNorth: Math.PI,
+        moveSpeed: 1.6,
+        material: MATERIAL.standard,
+        behaviourArguments: [Infinity, ["wanderer"], -1],
+        inventorySprite: "RoastedFawn",
+        text: "Fawn roast. Venison for health. Store for later."
+    },
     RoastPig: {
         /** health */
         name: "RoastPig",
@@ -3707,6 +3767,22 @@ const MOVABLE_INTERACTION_OBJECT = {
         behaviourArguments: [Infinity, ["wanderer"], -1],
         inventorySprite: "ManaGoat",
         text: "Let's sacrifice it for magic."
+    },
+    Owl: {
+        /** mana */
+        name: "Owl",
+        category: "action_item",
+        which: "mana",
+        model: "TheOwl",
+        scale: 1.0 / 2 ** 2,
+        rotateToNorth: Math.PI,
+        moveSpeed: 1.10,
+        fly: 0.5,
+        midHeight: 0.0,
+        behaviourArguments: [Infinity, ["wanderer"], -1],
+        material: MATERIAL.standard,
+        inventorySprite: "Owl",
+        text: "Absorbing owl's wisdom.",
     },
     ManaFrog: {
         /** mana */
